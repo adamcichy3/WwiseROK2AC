@@ -1,0 +1,73 @@
+Event	ID	Name			Wwise Object Path	Notes
+	509318909	Pickup_ItemType			\Player\General\Pickup_ItemType	
+	958722912	Blacksmith_DialogueLine_Q3b_04			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_04	
+	958722913	Blacksmith_DialogueLine_Q3b_05			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_05	
+	958722917	Blacksmith_DialogueLine_Q3b_01			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_01	
+	958722918	Blacksmith_DialogueLine_Q3b_02			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_02	
+	958722919	Blacksmith_DialogueLine_Q3b_03			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_03	
+	1603596380	Wwizard_DialogueLine_Q3a_10			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_10	
+	1620373958	Wwizard_DialogueLine_Q3a_09			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_09	
+	1620373959	Wwizard_DialogueLine_Q3a_08			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_08	
+	1620373960	Wwizard_DialogueLine_Q3a_07			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_07	
+	1620373961	Wwizard_DialogueLine_Q3a_06			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_06	
+	1620373962	Wwizard_DialogueLine_Q3a_05			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_05	
+	1620373963	Wwizard_DialogueLine_Q3a_04			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_04	
+	1620373964	Wwizard_DialogueLine_Q3a_03			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_03	
+	1620373965	Wwizard_DialogueLine_Q3a_02			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_02	
+	1620373966	Wwizard_DialogueLine_Q3a_01			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_01	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+	3639591801	Player_Pickup_ItemType			\Player\Player_Pickup_ItemType	
+
+Switch	ID	Name	Switch Group			Notes
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+	632653906	PineCone	Player_Pickup_ItemType			
+	1183067778	Key	Player_Pickup_ItemType			
+	1761501022	Book	Player_Pickup_ItemType			
+	1941802987	Mushroom	Player_Pickup_ItemType			
+	2416868231	CrystalShard	Player_Pickup_ItemType			
+	2979801095	EvilEssence	Player_Pickup_ItemType			
+	3062523257	Misc	Player_Pickup_ItemType			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	467878330	Pickup_WeaponType_Sword	.cache\DB\{DBEB42CC-8136-EF69-43C9-0B5584F69FB2}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Sword		6817
+	472043901	BAS_Pickup_EvilEssence	.cache\98\{98310A8B-2CD6-AEE9-9274-088B06A12D83}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\BAS_Pickup_EvilEssence		146266
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	141653825	Blacksmith_DialogueLine_Q3b_01	.cache\A0\{A0A8BAA9-679C-5E10-4ABA-DEE9870C06E0}.wem	141653825.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_01	
+	141752377	Wwizard_DialogueLine_Q3a_03	.cache\BA\{BAC6ECB6-D50B-C1ED-E332-C74E3526DE6E}.wem	141752377.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_03	
+	184998337	Blacksmith_DialogueLine_Q3b_02	.cache\43\{43F9469F-29CB-0991-602A-CAC2CBC6E526}.wem	184998337.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_02	
+	367614517	Wwizard_DialogueLine_Q3a_10	.cache\87\{873B71D9-1BDA-0482-D103-454ECF5FDAED}.wem	367614517.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_10	
+	455178146	Wwizard_DialogueLine_Q3a_08	.cache\50\{50311171-55A2-1282-30CF-31267019F246}.wem	455178146.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_08	
+	469922254	Wwizard_DialogueLine_Q3a_04	.cache\18\{18EE7B2C-C41A-A3B7-EAD8-20706DE1234B}.wem	469922254.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_04	
+	499607732	Wwizard_DialogueLine_Q3a_09	.cache\C2\{C2ADD1C5-5904-259F-604F-AF9808E229CE}.wem	499607732.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_09	
+	501172588	Blacksmith_DialogueLine_Q3b_03	.cache\4F\{4FC144A2-1016-E36F-83B4-7D5BC89A9A5C}.wem	501172588.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_03	
+	533092119	Wwizard_DialogueLine_Q3a_06	.cache\C2\{C2BA4ADA-FB2A-B091-3587-BB90493DFBAC}.wem	533092119.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_06	
+	669867001	Blacksmith_DialogueLine_Q3b_05	.cache\EB\{EB594500-309E-4B2F-E2C7-565FD83A24FE}.wem	669867001.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_05	
+	784864794	Wwizard_DialogueLine_Q3a_07	.cache\33\{333F0945-A242-5E4F-E8FA-5C4256B725CE}.wem	784864794.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_07	
+	955324476	Wwizard_DialogueLine_Q3a_01	.cache\7E\{7E9D4E80-A6C6-58B7-2883-0FF9CAC264E6}.wem	955324476.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_01	
+	957684222	Wwizard_DialogueLine_Q3a_05	.cache\23\{23459CE5-231F-7363-3797-A8148077BDB1}.wem	957684222.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_05	
+	961613579	Wwizard_DialogueLine_Q3a_02	.cache\1F\{1FB6405A-66F1-2FF2-834B-52D54578F36B}.wem	961613579.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_02	
+	1030148940	Blacksmith_DialogueLine_Q3b_04	.cache\1B\{1B16B16E-D33A-4BBD-F654-E5562DA9F61F}.wem	1030148940.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_04	
+

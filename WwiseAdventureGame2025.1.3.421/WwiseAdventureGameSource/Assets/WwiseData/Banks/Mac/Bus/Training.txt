@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	2598995339	Training			\Default Work Unit\Main Audio Bus\World\AUX\Region_Village\Training	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1070542748	WAG_Exterior (Custom)	Wwise RoomVerb			
+

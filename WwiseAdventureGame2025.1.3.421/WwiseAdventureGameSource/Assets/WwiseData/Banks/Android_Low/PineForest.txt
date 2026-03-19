@@ -1,0 +1,41 @@
+Event	ID	Name			Wwise Object Path	Notes
+	808171864	Ambient_Region_PineForest			\Ambient\SoundBankSpecific\Ambient_Region_PineForest	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	207908541	Time_of_Day			\Ambient\Time_of_Day	
+	762020526	Distance_to_Camera			\Generic\Distance_to_Camera	
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	9581397	Player_Footstep_dirt_walk_01	.cache\73\{73A3F57F-E8F6-E362-52E5-ECEA5B64AF2C}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_01		4356
+	21818885	Player_Footstep_sand_run_02	.cache\BB\{BBA2F2F7-DB16-5806-5ADE-1DE879CEA8B8}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_02		2704
+	53207299	Player_Footstep_grass_run_02	.cache\18\{18191744-95EC-4657-AAF5-9A48CCEE89C1}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_run\Player_Footstep_grass_run_02		3027
+	123174017	Player_Footstep_sand_run_03	.cache\D9\{D99B88B3-5A91-4ED1-0814-94243FE82CF5}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_03		2900
+	177438976	Player_Footstep_stone_walk_03	.cache\D5\{D53DF69F-A76E-804B-438A-BECCD25F7CDF}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_03		1405
+	292620961	Player_Footstep_grass_walk_01	.cache\3A\{3A3C1643-8E1D-727C-B9F3-A36035DB0C5D}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_walk\Player_Footstep_grass_walk_01		5497
+	293050403	Player_Footstep_grass_run_01	.cache\A7\{A71375EC-4DAC-66B3-D76B-4206838A241E}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_run\Player_Footstep_grass_run_01		3366
+	325773489	Player_Footstep_sand_walk_02	.cache\0D\{0D7A18A5-3216-8A68-D4E7-6727DB7D1F30}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_02		3443
+	339750059	Player_Footstep_dirt_run_01	.cache\9E\{9EEFC81C-1D1E-8125-1318-9F96F1DAEAE2}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_01		1901
+	387841042	Player_Footstep_grass_walk_02	.cache\EA\{EA94052A-133C-8089-9687-630678A01AF8}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_walk\Player_Footstep_grass_walk_02		1451
+	407972354	Player_Footstep_dirt_walk_03	.cache\9C\{9C2A10FA-FB5F-E552-AE32-34F24378FAFD}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_03		3102
+	434501617	Player_Footstep_stone_run_02	.cache\01\{01BD0E76-21B6-7C93-AB50-545A4DF312E0}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_02		2897
+	489594571	Player_Footstep_stone_run_01	.cache\72\{72DF768A-CAE5-E3F6-3171-B603CF9C7FCD}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_01		2628
+	558246075	Player_Footstep_stone_run_03	.cache\62\{6289C1EC-B29B-61EC-B15E-62FC7F0C6FC2}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_03		2906
+	576812197	Player_Footstep_grass_run_03	.cache\51\{51207B5B-684A-319B-03E9-4C8231B96E1F}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_run\Player_Footstep_grass_run_03		2952
+	598636424	Player_Footstep_dirt_walk_02	.cache\4F\{4FF296DF-5B1A-EF55-0E86-9CB980A9DB92}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_02		3027
+	766973702	Player_Footstep_grass_walk_03	.cache\F7\{F7BAD877-B054-4DE5-0617-D13C00A69038}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Woodlands\Player_Footstep_Woodlands_walk\Player_Footstep_grass_walk_03		5162
+	769521575	Player_Footstep_dirt_run_02	.cache\1F\{1FF9A030-CF04-D20E-7F93-319F39B93FAE}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_02		1770
+	798941566	Player_Footstep_stone_walk_01	.cache\07\{07C77000-2B2D-C885-D8B6-EA2087CD9977}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_01		1397
+	844876209	Player_Footstep_stone_walk_02	.cache\DC\{DC5218D0-1559-2041-F1AA-E64CAAB66B7E}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_02		1462
+	867802082	Player_Footstep_sand_walk_03	.cache\53\{5392C7B0-1698-7BED-9676-9FF82E56FCC1}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_03		3533
+	925553325	Player_Footstep_dirt_run_03	.cache\5F\{5F59C756-D3C8-0DD9-7D8D-DFC974AED020}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_03		2714
+	1021735861	Player_Footstep_sand_run_01	.cache\C6\{C6A4E4C7-01B4-496B-F2A3-F8D0F6A83814}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_01		2890
+	1056788053	Player_Footstep_sand_walk_01	.cache\89\{8948714C-995D-616B-BB82-32A75370E180}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_01		3910
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	4132728	Ambient_Pineforest_Night_Short	.cache\DC\{DC636044-41F0-5A76-A31D-3F025185FAE1}.wem	4132728.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_PineForest\Night\Ambient_Pineforest_Night_Short	
+	369256951	Ambient_Forest_Day_Short	.cache\E6\{E6B2C6BA-E23E-01D5-0017-5570658D034A}.wem	369256951.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_PineForest\Day\Ambient_Forest_Day_Short	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.
+

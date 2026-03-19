@@ -1,0 +1,67 @@
+Event	ID	Name			Wwise Object Path	Notes
+	509318909	Pickup_ItemType			\Player\General\Pickup_ItemType	
+	878619833	Wwizard_DialogueLine_Q5b_01			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_01	
+	878619834	Wwizard_DialogueLine_Q5b_02			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_02	
+	878619835	Wwizard_DialogueLine_Q5b_03			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_03	
+	878619836	Wwizard_DialogueLine_Q5b_04			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_04	
+	2622623673	Door_TempleDoor_Open_Stop			\Objects\SoundBankSpecific\Door_TempleDoor_Open_Stop	
+	2934374888	Wwizard_DialogueLine_Q5a_05			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_05	
+	2934374889	Wwizard_DialogueLine_Q5a_04			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_04	
+	2934374890	Wwizard_DialogueLine_Q5a_07			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_07	
+	2934374891	Wwizard_DialogueLine_Q5a_06			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_06	
+	2934374892	Wwizard_DialogueLine_Q5a_01			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_01	
+	2934374894	Wwizard_DialogueLine_Q5a_03			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_03	
+	2934374895	Wwizard_DialogueLine_Q5a_02			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_02	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+	3492604883	Door_TempleDoor_Open_Play			\Objects\SoundBankSpecific\Door_TempleDoor_Open_Play	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+	3639591801	Player_Pickup_ItemType			\Player\Player_Pickup_ItemType	
+
+Switch	ID	Name	Switch Group			Notes
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+	632653906	PineCone	Player_Pickup_ItemType			
+	1183067778	Key	Player_Pickup_ItemType			
+	1761501022	Book	Player_Pickup_ItemType			
+	1941802987	Mushroom	Player_Pickup_ItemType			
+	2416868231	CrystalShard	Player_Pickup_ItemType			
+	2979801095	EvilEssence	Player_Pickup_ItemType			
+	3062523257	Misc	Player_Pickup_ItemType			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	450221518	Pickup_WeaponType_Axe	.cache\22\{22160DFB-BD40-89D7-9084-F68C505C9F4B}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Axe		8092
+	971725281	TempleDoor_Open	.cache\BA\{BA22C0E7-A683-B34F-C582-0A2A745E7ED5}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Doors\TempleDoor_Open		46789
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	60790338	Wwizard_DialogueLine_Q5a_03	.cache\0E\{0E3494BC-1E99-76BD-676C-8DCC328A18A7}.wem	60790338.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_03	
+	64488070	Wwizard_DialogueLine_Q5a_07	.cache\E7\{E71E33F9-DDE1-07F9-5A9C-F0B37B5EA376}.wem	64488070.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_07	
+	338325124	Wwizard_DialogueLine_Q5a_06	.cache\37\{37E5543E-9DA7-ABE3-AC1F-F32D13D7C123}.wem	338325124.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_06	
+	506705032	Wwizard_DialogueLine_Q5a_05	.cache\ED\{EDDD52AF-BCB0-DAB3-3769-91CD2ED2A87A}.wem	506705032.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_05	
+	613971765	Wwizard_DialogueLine_Q5b_03	.cache\09\{09C13498-B46A-66D0-2C8C-3D8F68899644}.wem	613971765.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_03	
+	745580301	Wwizard_DialogueLine_Q5a_02	.cache\88\{885F7124-BF0C-C2E7-6E6A-43B986B6480F}.wem	745580301.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_02	
+	759193162	Wwizard_DialogueLine_Q5b_02	.cache\3B\{3B5014CF-86B7-9BD4-6DBA-EE0A97550483}.wem	759193162.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_02	
+	765406834	Wwizard_DialogueLine_Q5a_01	.cache\24\{2477500F-B6AF-6D1B-9FB9-4C2186F23B65}.wem	765406834.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_01	
+	808845836	Wwizard_DialogueLine_Q5b_04	.cache\47\{4737F647-DD68-55C0-A020-85F57C394C1E}.wem	808845836.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_04	
+	1058535481	Wwizard_DialogueLine_Q5a_04	.cache\05\{052DCB8C-CBA3-224C-7995-3FBC717DF98C}.wem	1058535481.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_04	
+	1072872472	Wwizard_DialogueLine_Q5b_01	.cache\F7\{F724708F-F7C3-65CF-39A7-5389542211D9}.wem	1072872472.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_01	
+

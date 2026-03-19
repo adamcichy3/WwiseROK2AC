@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3132368115	WwizardHouse			\Default Work Unit\Main Audio Bus\World\AUX\Region_Village\WwizardHouse	
+
+Effect plug-ins	ID	Name	Type				Notes
+	705739009	Room_Large (Custom)	Wwise RoomVerb			
+

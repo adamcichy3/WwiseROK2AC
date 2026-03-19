@@ -1,0 +1,57 @@
+Event	ID	Name			Wwise Object Path	Notes
+	509318909	Pickup_ItemType			\Player\General\Pickup_ItemType	
+	863080752	Wwizard_DialogueLine_Q6_05			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_05	
+	863080753	Wwizard_DialogueLine_Q6_04			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_04	
+	863080756	Wwizard_DialogueLine_Q6_01			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_01	
+	863080758	Wwizard_DialogueLine_Q6_03			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_03	
+	863080759	Wwizard_DialogueLine_Q6_02			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_02	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+	3639591801	Player_Pickup_ItemType			\Player\Player_Pickup_ItemType	
+
+Switch	ID	Name	Switch Group			Notes
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+	632653906	PineCone	Player_Pickup_ItemType			
+	1183067778	Key	Player_Pickup_ItemType			
+	1761501022	Book	Player_Pickup_ItemType			
+	1941802987	Mushroom	Player_Pickup_ItemType			
+	2416868231	CrystalShard	Player_Pickup_ItemType			
+	2979801095	EvilEssence	Player_Pickup_ItemType			
+	3062523257	Misc	Player_Pickup_ItemType			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Modulator LFO	ID	Name			Wwise Object Path	Notes
+	397902884	Modulator LFO (Custom)				
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	190170041	Pickup_Book	.cache\4D\{4D96DFA5-2A9F-034E-1A44-773C291973FF}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Book		3393
+	474305653	Pickup_Misc	.cache\C9\{C9445234-398D-8BC7-A035-7B95E335B0F3}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Misc		3021
+	1008720031	Pickup_WeaponType_Hammer	.cache\6C\{6C69589B-E3A5-5BF7-C953-8AF4A2D5EFBE}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Hammer		7014
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	161027881	Wwizard_DialogueLine_Q6_02	.cache\B2\{B2887769-A800-5414-CBC6-7EB6B6D72851}.wem	161027881.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_02	
+	260687181	Wwizard_DialogueLine_Q6_05	.cache\5A\{5A6A93DA-307D-A454-EEFF-3D6823DA06A9}.wem	260687181.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_05	
+	414569993	Wwizard_DialogueLine_Q6_03	.cache\69\{69B74199-6EC6-32A0-4956-AB535CD0FE4D}.wem	414569993.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_03	
+	499136652	Wwizard_DialogueLine_Q6_01	.cache\D1\{D154F9D9-640B-5347-030D-610F82DD4A33}.wem	499136652.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_01	
+	859741990	Wwizard_DialogueLine_Q6_04	.cache\48\{4838D684-5292-A169-93E5-1F53B30E9BC8}.wem	859741990.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_04	
+

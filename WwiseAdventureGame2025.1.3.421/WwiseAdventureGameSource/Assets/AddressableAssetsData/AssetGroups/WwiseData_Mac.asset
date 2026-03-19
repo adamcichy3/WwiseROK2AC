@@ -1,0 +1,1378 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: WwiseData_Mac
+  m_EditorClassIdentifier: 
+  m_GroupName: WwiseData_Mac
+  m_GUID: b3360fb4595ef6947b92ade1c6d80c7c
+  m_SerializeEntries:
+  - m_GUID: 00477766e8bebef49b94d6f2aeba1f51
+    m_Address: Assets/WwiseData/Banks/Mac/Media/225760600.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 014b74fddc97e5943a481a17344e8491
+    m_Address: Assets/WwiseData/Banks/Mac/Media/929539204.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03624e4de63776a4e91f34283f1d3b33
+    m_Address: Assets/WwiseData/Banks/Mac/Media/973984296.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 066acb1d35057144baa3c93f43888943
+    m_Address: Assets/WwiseData/Banks/Mac/Media/520076757.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 077ed2c00fe82c64e97693a7864b15b6
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/727053417.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 084dd89b34802a544a3cfb0995e473da
+    m_Address: Assets/WwiseData/Banks/Mac/Media/202341787.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a15ee2373afdfc44b30ba8cad9f0e25
+    m_Address: Assets/WwiseData/Banks/Mac/Media/574240802.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d400e9a321f0424e9de84d013a29cf3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/961613579.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d46193c5e32ffe4ab5b37df343c0a6e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/325773489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d7a0c3cabc424a4a930f76feb16595d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/28925572.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d8d05bd5ea3b5f4ca0ebaa2e6eb9e86
+    m_Address: Assets/WwiseData/Banks/Mac/Media/501567712.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d97f1ccd2673024ea2bdd155df3b48a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/935099077.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e4765987e096ee4f8ba1cf5fb0cf2ac
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/952108554.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0eb72b388744ff246be5869f92ce62ca
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/741157044.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fbb83265022cb9478b1475ff08be0dc
+    m_Address: Assets/WwiseData/Banks/Mac/Media/321633064.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 119bc628154790b44b592bf8ae37062d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/166328661.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 161bf6331d0829848972099e9f0cf99f
+    m_Address: Assets/WwiseData/Banks/Mac/Desert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16bb5a657c58a654ab4158e5b21ff653
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_03.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16f0b98b3d2d9d647b6883826ce84130
+    m_Address: Assets/WwiseData/Banks/Mac/Media/200534813.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17669c3bf647ef54ea6e536d6bc7524e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/184650763.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 176e894a862537447b4fb488688e574d
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/CaveEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 190c9ceb1fab9604d9edb9bda455d237
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1062017509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19cc9e4cbcb4c6e40812e53b60672be8
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_02.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a6bef19c9edcc24388fe5631483e0bb
+    m_Address: Assets/WwiseData/Banks/Mac/Media/342576113.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1aa8c1a77209ed5478e465211b454435
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/499136652.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ab1677f9f70d294fb0c97d120ed08b1
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ac7cdafa97184940bdad20937455303
+    m_Address: Assets/WwiseData/Banks/Mac/Media/753863891.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b9b348a4a26b4f47bb49e8c5e9df2e7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/854494413.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bfed91ad8fe374439111d5770cc60a0
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/RoadToWoodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c8cf88f2b91ade4889afcc38c11d19b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/949832149.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dd692d8010bcd749916dd1e70ffc8c6
+    m_Address: Assets/WwiseData/Banks/Mac/Media/292435902.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e0baf6dc1caa3943b644d496852f5d9
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_MezzanineRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e81f6239ef70dd4a98b181e19e37132
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Desert_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21c4401118e2f6249ad4ee7db3523d08
+    m_Address: Assets/WwiseData/Banks/Mac/Media/633287397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 222c880398aac7f418c06601eb270b9d
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/WwizardHouse.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24159d1402411fa4e812f2ae9675f3cd
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_Forge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 247cf28dd78033443a4509ffce951f59
+    m_Address: Assets/WwiseData/Banks/Mac/Media/867802082.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24ccf6328ff9a344d8de5d6dac5ab18e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/337799692.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 255853d1ce2b7cb4f86a1a60924a41a3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/626177524.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2655f8e4cdf8dff4d988fa0d3026dece
+    m_Address: Assets/WwiseData/Banks/Mac/Media/561416365.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 270d7b4c618013443ba718601beb2e30
+    m_Address: Assets/WwiseData/Banks/Mac/Media/408937775.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27fe83985368bee48a5ad7fef04a6f34
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_Library_Statue.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28a95f963b4c52e4aa7a2bffaf116577
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/996135909.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29a3ee04f9a6aab4cab5579356f3ab3c
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_05.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2aa684f8800484649aedf23bf86b4437
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Village_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d01179a796c14f4b8d56adbf8ec9ce7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/731548434.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d05046343ab7f34d94b50ffd417d578
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_07.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e6fc65ed7c81014d87b3e4705fd4d6a
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_Core.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f06f8236dea2cd439157ec67c0736f8
+    m_Address: Assets/WwiseData/Banks/Mac/Media/600642428.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f8949723a0f05b4ca411e790fafa2a5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/685782540.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31778b211ff03b7488f9ee19cbd94a9a
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/SFX.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 317cb2532a0767247bf1730a4149b1a5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/689306552.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31f981543dca34a47a34da92d145f1f2
+    m_Address: Assets/WwiseData/Banks/Mac/Media/523055700.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32cccff0a411257448a4eb51a3aec52b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/533092119.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 336ba9d0ef6e34947b94e6945ac9e28b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/161027881.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36bed0a592c598a4396b741f680346be
+    m_Address: Assets/WwiseData/Banks/Mac/Media/925553325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36fdb46d09e577b4d98baf18db3ca184
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/957684222.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37ff9d21390f78a4b942959702232bd2
+    m_Address: Assets/WwiseData/Banks/Mac/Media/894401231.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38114618886dcf5428dc22c500883da2
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/808845836.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39ca4d27f2116aa40963220b22da889f
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_Library.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b9fdd6e5f297374cb4c31e251b66913
+    m_Address: Assets/WwiseData/Banks/Mac/Media/62513828.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d17d9d39d37a0b4d832737eab5195e7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/598636424.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fbb9600c7a49324586a920f6ea3c189
+    m_Address: Assets/WwiseData/Banks/Mac/Media/810693566.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4484beace1dba1d45908b072fdc517be
+    m_Address: Assets/WwiseData/Banks/Mac/Media/776655986.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 452a29fda0773a94c9b8af0ccb1f7e0b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/184998337.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46cb2bc71fd5d6c46ba51e58ec8da546
+    m_Address: Assets/WwiseData/Banks/Mac/TitleScreen.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4728e213eecc66044843efb09965d865
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/489506136.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4827300f8e16c654a965f30fb159ad69
+    m_Address: Assets/WwiseData/Banks/Mac/Media/96379148.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 494e26ea40b5a964e90cde90a6578a50
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/64488070.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 499f6e0e82d01f44282820cecf08abd6
+    m_Address: Assets/WwiseData/Banks/Mac/Media/654673517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49f3589ab72360e42815660d790a9769
+    m_Address: Assets/WwiseData/Banks/Mac/Media/458904515.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a2f9ec00660ede4495c3a15808f4636
+    m_Address: Assets/WwiseData/Banks/Mac/Media/229113548.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a844a4b4d001b1438a38137e115e3d7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1064023420.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b347496ee274bc43a7cde1f83b3bf86
+    m_Address: Assets/WwiseData/Banks/Mac/Media/798941566.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b406bf5495fd7c47baad3c2ae9d8a50
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1050040792.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b4bdc7a4d30fd94785f1b51bdb18927
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1050875340.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d2e965df09bf914487df9c8800c2c17
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/405742020.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d7bfbf5941a76044a0d419adfe10b35
+    m_Address: Assets/WwiseData/Banks/Mac/Media/827321451.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f3b5010cbe88c24e89c89e56715ddae
+    m_Address: Assets/WwiseData/Banks/Mac/Media/436811808.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 504c997d95d0326488cce8118ee18f1c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/945215000.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50907531f8586ab41a89a9c12fbafc28
+    m_Address: Assets/WwiseData/Banks/Mac/Event/Player_Footstep.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50cc40715ffabab4da6ff871ccba37ea
+    m_Address: Assets/WwiseData/Banks/Mac/Media/152211720.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51856e297fb34c146b090189c9415078
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/226571535.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5227bd58aec4acf47b628ad7c2a8771e
+    m_Address: Assets/WwiseData/Banks/Mac/PineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5282356ca5f804441a3686966ae53f8e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/489594571.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53830e823a98da9478f7c005d5b2d76e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/21818885.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56466a006a26d3a45b032deccf37d2ab
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/442213243.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58329693b30e2e9478b4e019f90edb5a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/292620961.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 58c1fb4e805c31a45b14d4322765760d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/487608963.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59c269d1140e78f4385b1cec2790cf02
+    m_Address: Assets/WwiseData/Banks/Mac/Media/810217821.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5a23dc7d6905c67488979ba72b358a80
+    m_Address: Assets/WwiseData/Banks/Mac/Media/528358999.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5bace1d15fdab024288488e4bec4fc4a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1056788053.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c6d423405dc1e44b8f0c42d1023efeb
+    m_Address: Assets/WwiseData/Banks/Mac/Media/356985616.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61158597fa6b0e64eb5196237a8c4dbd
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_08.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 615b455a42b54b049858a058b8eb5a10
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/260687181.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61a2787a17ce66041b0368896586dc9b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/21620910.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 621b67637a3345241b2778c1b11f2beb
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/501172588.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6254dd3af83e40a4cba2ba5b2f85e3c8
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/765406834.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 631340c0abd2e484cb21d92777f16c2f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/325360287.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 657eaf06c64bd3847afc7be17f0cf51f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/588650531.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 65c64e49a0e3c7e4abf8a0c1a4645184
+    m_Address: Assets/WwiseData/Banks/Mac/Media/869899100.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66412975e42d0384399a8c4f092753b3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/851719321.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66eaccf7d30b7e54d853345b94bfd364
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Reflect_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 670b41fc774bed34aad8559685e14cd3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/59818700.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 688a458aecc67bd48b89bd79c5bcf616
+    m_Address: Assets/WwiseData/Banks/Mac/Media/506839907.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 691e6964c51726445b8fb89949d25109
+    m_Address: Assets/WwiseData/Banks/Mac/Media/434501617.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 692bb52c4672901438fa38ea90554cea
+    m_Address: Assets/WwiseData/Banks/Mac/Media/9581397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6998942abc6db4b4da1a61d73d2c628e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/956779705.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b3285444d91bd745a15e9aa7f4c91e3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/363336156.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b94eb29ee199284a926e0277cbc2817
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/RoadToDesert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c40eb0ed03ec8c418b00bb1652c9f78
+    m_Address: Assets/WwiseData/Banks/Mac/Media/434167254.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d294382adf5b5848bb9471ed079612d
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_PathToForge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d40337f46a19d84e84e02ef7e7f8735
+    m_Address: Assets/WwiseData/Banks/Mac/Media/191644477.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6de975933e8323842a2f1c07d679cb23
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/RoadToPineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e236a2bbc420674bb9de6624b73e960
+    m_Address: Assets/WwiseData/Banks/Mac/Media/293050403.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f865e2647ad9a94f93c8df92c1719da
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Music_Aux.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f8db239911280348b760ee11450687f
+    m_Address: Assets/WwiseData/Banks/Mac/Village.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f90ca2a8f9a22f4d93b37abb4404933
+    m_Address: Assets/WwiseData/Banks/Mac/Media/661714509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fd90bb27f382c14cb9a3f2cf47937f7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/51080236.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7433d9c01d7603a478ee418b2682dc6d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/804366245.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 744197835fcbb504fbeb51355c1f8527
+    m_Address: Assets/WwiseData/Banks/Mac/Media/867309096.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78056e35d2ea18f41a89c8c8d605583f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/797654782.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78275a6eb2ea36346bd1f883a9df1a87
+    m_Address: Assets/WwiseData/Banks/Mac/Media/769521575.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 794400f495229074e951b0048f51ffab
+    m_Address: Assets/WwiseData/Banks/Mac/Media/558246075.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a155c191a9f371498f245a82500148a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1041065316.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7afa37d8c2cf37242ba46a22c04f9b31
+    m_Address: Assets/WwiseData/Banks/Mac/Media/667561842.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b3e65d95905df04985a430038c8e22d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/839142330.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ba5477fb8aae794c8044d1bd870293c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/424173504.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7be154b869e0a06409563bb1875b0a5c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/530205856.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c2ee333aa6db574c9824c66a03d108a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/312874557.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cba53c5e55639843acce76d8f5da809
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/466892797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e2c908d1d26b7147810735a5de34b83
+    m_Address: Assets/WwiseData/Banks/Mac/Media/340824060.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e97ffd4f3aa5f2409e19cbf56f0ea28
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/759193162.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80263ab5c3240e246bfa1224a77c4c87
+    m_Address: Assets/WwiseData/Banks/Mac/Media/927904824.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80cbefa0a886e5b48beb3b4653cd4fc3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/141752377.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 811af7b46b96f7742b695db8b421ecbf
+    m_Address: Assets/WwiseData/Banks/Mac/Media/355999611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 828d008b75764d646b3320280a4d14c0
+    m_Address: Assets/WwiseData/Banks/Mac/Media/578971414.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83dcbc1dea317e641893b71a76a8e0a7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/794996938.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87491f07481b50a4a9c96cc09aed46dc
+    m_Address: Assets/WwiseData/Banks/Mac/Media/519995291.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87a991bda149ef841bc985bf973ee51e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/368345425.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a31615708e09e345847bb28e3c0b46d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/141653825.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8c1b5c453968c444981ea97e879abf08
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/469922254.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e19667c75bee6f4dabd1509c62ff357
+    m_Address: Assets/WwiseData/Banks/Mac/Media/339750059.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e6fb45aafe07cd459da9fb1a15adf7c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/235900600.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f2129dc76d3c7f46af5edf2b7140b9c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/330905590.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90735cdca2538c743857556c1ef21828
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/PineForest_Hut.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 908a341632a420f4aa6ba69763f0b71d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/414569993.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 91ae555fbeba13e42ae2ea6e8434c30f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/509347534.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 943c9314a32351a459540d60ebc07bc0
+    m_Address: Assets/WwiseData/Banks/Mac/Media/822235487.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 944a5cfea1a8bd04988f5719cd2ae57d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/387841042.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 94ceed8e166305747bbe75c869ee217d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/130624668.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95dd4781da7e3474fb35002e7cb3add4
+    m_Address: Assets/WwiseData/Banks/Mac/Media/415219073.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96447d92fb080e94ab3a80fd85de6ce3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/951050489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97784443b29f4c445841d7aa356fc95f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/701812817.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 989f9ce863e706f469eb4387b9c56bff
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/1030148940.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98eca62112674ba46abcce3535c8491b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/999206556.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99bc54cd0ccb9d34e97abae112d4c8db
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/1008779655.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99d52acdc8e1e084792b9d9e896141c2
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_01.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a5439ae4d673d9439a3c2ff815fbd4d
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/General.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c854105c54a6db4ea5a901e9735fd38
+    m_Address: Assets/WwiseData/Banks/Mac/Media/352809797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d42d2582201e974ba90b2e1a3a8512f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1047126081.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a04990aff1b7fac499793aca6a6d2a3d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/844876209.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1918a0a37e2a674baa094dce78053b8
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Training.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1dd7b2ec39b99f4c8011dbd3a7f8efd
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/859741990.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3bab5b741044aa4f8b25f107ed6b259
+    m_Address: Assets/WwiseData/Banks/Mac/Media/886705235.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5146a72c136dc64b8f99dd2a2d17ab9
+    m_Address: Assets/WwiseData/Banks/Mac/Media/117108038.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa7fe8aabf20a0e41bf436cfd899f493
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/778893805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab2f02eee61922041a27ec65026110d4
+    m_Address: Assets/WwiseData/Banks/Mac/Media/24116040.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac63e29093a5d384eb6447259add1fb5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/782286748.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac757c841ff1c814ba8559e3cfac2ed4
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/499607732.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad9935bdd666fdc4080eb182e75960e0
+    m_Address: Assets/WwiseData/Banks/Mac/Media/388469532.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae43af2a04432af4cabc2d2b3a82f3ca
+    m_Address: Assets/WwiseData/Banks/Mac/Media/897538720.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae792ac99588cd542a2aa0385d4b5755
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/All_In_One.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af1dadb718c7e8c4a8c2a336cc73f404
+    m_Address: Assets/WwiseData/Banks/Mac/Media/34287000.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afb49df331ee7924c985b169ddb3c6f5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/177438976.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afc81952f0a6d004b9e579ffe41d8800
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/574334117.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b127cf9e51998de478e72519b8db6a5b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/75905970.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1725b91bf01ffa4690302d7f7dbb31a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/5088739.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3e6e2bf7ba29b3449d2d748fa64a655
+    m_Address: Assets/WwiseData/Banks/Mac/Media/582942783.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b51d10cb437c64e4bba88450f8d06c22
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/1072872472.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5725557ad346104a9fc02066c43fefe
+    m_Address: Assets/WwiseData/Banks/Mac/Media/229536716.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6000f243d5916a4081a90eee853dac0
+    m_Address: Assets/WwiseData/Banks/Mac/Media/690754834.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b693e32f94eaa794f9198d1347a1f91f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/302774978.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8badb95cb62188498259bd1451e2181
+    m_Address: Assets/WwiseData/Banks/Mac/Media/766973702.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9232ddc0f3eacd438372a3f9597f095
+    m_Address: Assets/WwiseData/Banks/Mac/Media/660944884.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b999c98774160c64eba8fd680f4b4fc2
+    m_Address: Assets/WwiseData/Banks/Mac/Media/324689740.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b9a800003433f044a9403d5eccf69be0
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Woodlands_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba29eb0467aa96a41888053aa792f93f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/171544410.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbad9e2c41c37ae499590c4b26d9230e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/663296838.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc7c55b90a6517940be03f5783e42903
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/1058535481.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc9fadc9893b1354dbbf40c5f6fa7f7b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/506705032.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdb9e8a0c17a82f41b59e1446f682fe9
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/971196653.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be5f590a6c6f5d5468403f43851aad35
+    m_Address: Assets/WwiseData/Banks/Mac/Media/559811686.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be790393a8402d94980b0b64f3c3d97b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/900074303.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be90431fe74adfd40899c1db2680de05
+    m_Address: Assets/WwiseData/Banks/Mac/Media/498345960.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: beb495d042440ff41a6eb3139d824a25
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1021735861.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bed35f2d05c104046b2fe0e03f1cbe6f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/613971765.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf8c7741f3a02cf4fa3efd93f8f6b397
+    m_Address: Assets/WwiseData/Banks/Mac/Media/349285968.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfecb9aa60cf2b74ca62e06158c06b14
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/338325124.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bff9f915c0841e74bb1f2d570080aeac
+    m_Address: Assets/WwiseData/Banks/Mac/Woodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c08e009777bdb734bb4692d5ba6ab2f9
+    m_Address: Assets/WwiseData/Banks/Mac/Media/219948321.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0cdd9535e2526e4b9b299584c6de540
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/267519239.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c221c4bf86ff95e4cb5e78761ab18ac5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/169317805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3f45984460d15540af92e51cd4fdfec
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/745580301.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c408f6c044e625a4c9a3cb96f008c1f7
+    m_Address: Assets/WwiseData/Banks/Mac/Media/996805326.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c44ded3361cdb14409a4995c238fe93e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/836084269.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5a664c8dd0e71d4dac1a2c226801929
+    m_Address: Assets/WwiseData/Banks/Mac/Media/686770050.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c664f8f4fbbea8541ba15313dcdf5a55
+    m_Address: Assets/WwiseData/Banks/Mac/Media/609174261.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7bde5ef09f4dd04da2633cbf269db6b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/239106325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8239c1289136a04cabbe05629a0736e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/576770370.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9249667bcb7e7447b97cf30c7a08a1b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/373474637.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca1bf4d956bcb3447b526e123f0c87d8
+    m_Address: Assets/WwiseData/Banks/Mac/Media/888712339.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbceb20f112f0a94a89fa8370b39c603
+    m_Address: Assets/WwiseData/Banks/Mac/Media/83135486.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc44ac0fd977dd140aac0ed85a320434
+    m_Address: Assets/WwiseData/Banks/Mac/Media/869329067.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd2b863b9093ebb4385ec326ac3ba252
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/60790338.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd3475266048d19409d30364e15d96b8
+    m_Address: Assets/WwiseData/Banks/Mac/Media/231527019.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce05ae8bd7c85d24fbd545bc3060fdae
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Cave_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d011de47d9ec71a408a363d82c09a6d4
+    m_Address: Assets/WwiseData/Banks/Mac/Media/533835470.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0a6a8a4c1114d144b52d704692b42c2
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_DLC_CoinRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1661a2eaf2d5f24ca0f535af8bc47c1
+    m_Address: Assets/WwiseData/Banks/Mac/Media/763842277.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d214241c6a8f5044bad78f58e428202c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/909991291.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3ba64f608a674e4898834ecd801b725
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/704786839.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d45825e139f984b409e57a834f0b1a0e
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/669867001.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d69c3d7bb64acf04f87cf617ff50d77d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/221430130.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7524948a6bf84e488938f9efa11ca0f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/716183293.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7617402535ab4f4596aaac989dc1625
+    m_Address: Assets/WwiseData/Banks/Mac/Media/112435967.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7da09703ac90384083458d5cceb3975
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/503906180.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d89e6be10ecbf364a892bcd1764dad2c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/208266426.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da11c285f366b27469774c62bbca2af3
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_06.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da401c4238e5e9d46b696d3fa1126b7d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/602505150.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da42f562f542a514a90536d1820cb1c2
+    m_Address: Assets/WwiseData/Banks/Mac/English(US)/Quest_04.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db26982f30d89454bb5b3db25de05a62
+    m_Address: Assets/WwiseData/Banks/Mac/Credits.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc0bb362425ec3b4dbeb41f72f40116d
+    m_Address: Assets/WwiseData/Banks/Mac/Media/696098400.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd5dc1dc81765a046905c43e2f916b97
+    m_Address: Assets/WwiseData/Banks/Mac/Media/53207299.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dee4511c760629e4e97f5d08e53d657c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/123174017.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e29139a9b617d074cb635ec2542938f3
+    m_Address: Assets/WwiseData/Banks/Mac/Media/130892503.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3b08d8c397ada14495a6c07e6fe9f6a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/955324476.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4869746211c4c64e9eadf018423b4e4
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/PineForest_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5422c142c1dc594cbba12ea0328dc6a
+    m_Address: Assets/WwiseData/Banks/Mac/Media/299482527.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5755302a1167c645824265bab362147
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/1065470308.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e66d579c66f251e458a496163c672641
+    m_Address: Assets/WwiseData/Banks/Mac/Media/474593415.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7b189c3b6190d149867e403202cdefe
+    m_Address: Assets/WwiseData/Banks/Mac/Media/749927517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7e76911e6d9760489f7e2f53d001851
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/367614517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8c111e6f8393bd4f90e7cd6faa15e0f
+    m_Address: Assets/WwiseData/Banks/Mac/Media/407972354.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb12b4b1514d77e44bb15621f0c035b3
+    m_Address: Assets/WwiseData/Banks/Mac/Cave.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb41ff26b3a3e54409f8adc9302ec83c
+    m_Address: Assets/WwiseData/Banks/Mac/Media/420289128.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec97a5cce8789c04b9a310f35b6e5576
+    m_Address: Assets/WwiseData/Banks/Mac/Media/288556157.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee1bce5e9f9768043a241a891cb0430b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/839389611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eff662ea5a8a571439baa3f2c7d1a72b
+    m_Address: Assets/WwiseData/Banks/Mac/Media/857167900.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0a14e49e486b314ba8c952790c0f6fe
+    m_Address: Assets/WwiseData/Banks/Mac/Media/464874071.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f10d41da04e3e5d4a89644f55e192429
+    m_Address: Assets/WwiseData/Banks/Mac/Media/846211921.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1c0649e2d1a394448e5a01198e1f954
+    m_Address: Assets/WwiseData/Banks/Mac/Media/576812197.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f24891f2f0084044e96c76c76b15e1e6
+    m_Address: Assets/WwiseData/Banks/Mac/DLC.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f47e8fb535e485a4b880a07cc1e35fc0
+    m_Address: Assets/WwiseData/Banks/Mac/Media/663196780.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4d977c647c2f9e4aae356f42143c0ff
+    m_Address: Assets/WwiseData/Banks/Mac/Media/884504216.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f51c1d03cedd77a45865b7636940fca8
+    m_Address: Assets/WwiseData/Banks/Mac/Media/670673669.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f540492f58f7e074badfedea1f69b43c
+    m_Address: Assets/WwiseData/Banks/Mac/Dungeon.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6a121909a6b02d4584a20b226e1d556
+    m_Address: Assets/WwiseData/Banks/Mac/Media/998674232.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7f97d16d50452846bcb8b52fcf0f248
+    m_Address: Assets/WwiseData/Banks/Mac/Media/1030273903.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8ffa06c351934f408245ede81b29c7e
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_DLC_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f95bc51decf6af74fb32ca16770eb808
+    m_Address: Assets/WwiseData/Banks/Mac/Media/281391147.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f973c7b26bbf88a49acd138c0e09e250
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/674148759.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9e341cfd3a6bc24baef0652e4cbd947
+    m_Address: Assets/WwiseData/Banks/Mac/Media/847242115.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa9e36f05d919d64781dd600522ee778
+    m_Address: Assets/WwiseData/Banks/Mac/Media/760983670.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faefc21059911984cbc40414e06e1723
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/784864794.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: faffd6e79f1a5914a85580096fab86e6
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_RoadToCore.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc2b2807b7bd32341a83129fc8ff6342
+    m_Address: Assets/WwiseData/Banks/Mac/Bus/Dungeon_MezzanineRoomEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fcf0d726933cf3d4882680e5db8d7de6
+    m_Address: Assets/WwiseData/Banks/Mac/Media/492864942.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd9b99f1359e462479873199ba225248
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/177080104.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff042f6545739c94f91b9ab1428ae7b5
+    m_Address: Assets/WwiseData/Banks/Mac/Media/English(US)/455178146.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffc5d3a2973b676468ad9f616c2a0e11
+    m_Address: Assets/WwiseData/Banks/Mac/Media/850164847.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 83057205c2a207a47a46e168913e29f8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 7a1d99f63b06db8448d1bf5fab0e81f4, type: 2}
+    - {fileID: 11400000, guid: f70de6ef9a6182b45a1d9719e6fd170c, type: 2}

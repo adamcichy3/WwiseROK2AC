@@ -1,0 +1,63 @@
+Event	ID	Name			Wwise Object Path	Notes
+	135068334	Blacksmith_DialogueLine_Q4b_01			\NPCs\Dialogue\Quest 4\Blacksmith_DialogueLine_Q4b_01	
+	509318909	Pickup_ItemType			\Player\General\Pickup_ItemType	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+	3210335081	Wwizard_DialogueLine_Q4a_01			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_01	
+	3210335082	Wwizard_DialogueLine_Q4a_02			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_02	
+	3210335083	Wwizard_DialogueLine_Q4a_03			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_03	
+	3210335084	Wwizard_DialogueLine_Q4a_04			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_04	
+	3210335085	Wwizard_DialogueLine_Q4a_05			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_05	
+	3210335086	Wwizard_DialogueLine_Q4a_06			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_06	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+	3639591801	Player_Pickup_ItemType			\Player\Player_Pickup_ItemType	
+
+Switch	ID	Name	Switch Group			Notes
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+	632653906	PineCone	Player_Pickup_ItemType			
+	1183067778	Key	Player_Pickup_ItemType			
+	1761501022	Book	Player_Pickup_ItemType			
+	1941802987	Mushroom	Player_Pickup_ItemType			
+	2416868231	CrystalShard	Player_Pickup_ItemType			
+	2979801095	EvilEssence	Player_Pickup_ItemType			
+	3062523257	Misc	Player_Pickup_ItemType			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Modulator LFO	ID	Name			Wwise Object Path	Notes
+	185131821	Modulator LFO (Custom)				
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	188686969	Pickup_PineCone	.cache\F4\{F46B53D5-E711-B44C-C1E7-CDBF5046CCBC}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_PineCone		27246
+	270916331	Pickup_Key	.cache\FE\{FE26A28F-9A23-5281-33E1-D0FD12AB99EF}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Key		57150
+	737856040	Pickup_Mushroom	.cache\8C\{8C93257F-B092-1244-DBBD-F478D1BA0530}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Mushroom		21568
+	754818586	Pickup_WeaponType_Pickaxe	.cache\E9\{E9BE50B9-D0A4-7CFE-7969-A6B3D587DA7C}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Pickaxe		61570
+	767754403	Pickup_CrystalShard	.cache\09\{092A2A5C-CD87-F774-434E-C64983FC791E}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_CrystalShard		50288
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	177080104	Wwizard_DialogueLine_Q4a_03	.cache\92\{9227813B-6F79-DA2D-02A0-99CFFBD31BA7}.wem	177080104.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_03	
+	239106325	Wwizard_DialogueLine_Q4a_01	.cache\E4\{E4018A00-0E2F-BD54-A763-0B693D1C343F}.wem	239106325.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_01	
+	312874557	Blacksmith_DialogueLine_Q4b_01	.cache\CC\{CCBEAFA6-838B-D0E7-49E9-C3DF640C7E91}.wem	312874557.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q4b_01	
+	405742020	Wwizard_DialogueLine_Q4a_05	.cache\E8\{E8365589-46FF-630B-FC13-9697E4F3E3EE}.wem	405742020.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_05	
+	424173504	Wwizard_DialogueLine_Q4a_02	.cache\1E\{1EF54144-DDFF-57F9-3FB6-8736FFAEC01D}.wem	424173504.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_02	
+	503906180	Wwizard_DialogueLine_Q4a_04	.cache\06\{064F2526-2788-1704-8E64-05D46217C36F}.wem	503906180.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_04	
+	778893805	Wwizard_DialogueLine_Q4a_06	.cache\63\{6342BA46-6BC8-97E7-C676-1CF028D1E52D}.wem	778893805.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_06	
+

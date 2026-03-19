@@ -1,0 +1,568 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3213ed949058a0d47826c5f3bd819e6d, type: 3}
+  m_Name: Quest_08
+  m_EditorClassIdentifier: 
+  m_dataPerPlatformList:
+  - WwisePlatform: Android_Low
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: c9651ef2c9637c14a9b0354d47ed6ff1
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: 8889695db61ea2a49be7f653f057dbd5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: 2dcfbe23c7e262e458588f2112d868c5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: bd1cb25a41223fb4ba9e9038c971b693
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: ff281b842bad08d4cbb2b4b6f07169ce
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: 5be7c2a04d52fff46a0967e32e75667f
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: ce523cb09bd453840819722d8d76e572
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: c32dc3aa433e68841840ea078b055430
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: 9b7d2b14815bc4148925f44d59b16381
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 4c77912019068024e9f2a02439761cdb
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: bebf624ae2b82974eaaba8f2b8ceeacf
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: 29a9d3a0dcd2bde4b8d86ff18e834490
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: ebb003302ffe02c43b8906c8b7a57f36
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: ac252a480ce25e043ad9178c1e9ca716
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653
+  - WwisePlatform: Windows
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 5caebfde02115fd479bfb2783b1faa16
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: 08e4bd92942f13c4780cade319295f64
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: 53010b67b1e5cb5418638046c518be6c
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: a33c1a8f34bc27243a8d134f63c6a7eb
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: 1d56200f07cafe54aabc9066710cd7c9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: ce6cd7ea4323c5f4d95a31e3cc89ad88
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: 09fe8b733e3a7ff42bc5a1c2275d75c5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: 76b8028816cdc1149922d77f5caa9b4e
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: 35a01d71877bfa047b1ae4d62832ed1d
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 24ae42d49dfcc604c9a7a8c0fe5e4311
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: e116130552dc36c43b52ffb499f6f653
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: 03b47b8c6cb6b164ca7818530a9615fc
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: f9f0124bbb9636e459758867230aadb9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: 1174111acd8a36c4cb4feb645a7ceda9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653
+  - WwisePlatform: Mac
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 61158597fa6b0e64eb5196237a8c4dbd
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: b127cf9e51998de478e72519b8db6a5b
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: c221c4bf86ff95e4cb5e78761ab18ac5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: 51856e297fb34c146b090189c9415078
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: 87a991bda149ef841bc985bf973ee51e
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: 7cba53c5e55639843acce76d8f5da809
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: 7be154b869e0a06409563bb1875b0a5c
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: afc81952f0a6d004b9e579ffe41d8800
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: 2f8949723a0f05b4ca411e790fafa2a5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 317cb2532a0767247bf1730a4149b1a5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: 077ed2c00fe82c64e97693a7864b15b6
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: 0eb72b388744ff246be5869f92ce62ca
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: c44ded3361cdb14409a4995c238fe93e
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: bdb9e8a0c17a82f41b59e1446f682fe9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653
+  - WwisePlatform: iOS
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 7fff5d551a02a6c4b953434140d78bef
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: c408a99bfb02bf04f9d405477deb3344
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: 1368045e20a80024fa6ae78a71a6495c
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: fe6eee7743162e04dad1d47a3c992476
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: 69c1a4cd4ab814745934dec9bdf86990
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: 00ea8ccbf8e259041921c91dcc835e9f
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: e371481f4a123d64f935fd47c1d6f3bd
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: 09efc702d2161b747a1aa2505519ea29
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: ce693e9ec787584488429e246b849721
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 16e2bd3968aaedb4d869f8828ef9576f
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: 515cee6a3daaa2b448072a452d8d9838
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: 42254cb55f21fa847a390e73b5052621
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: 974584bc487dfec4a8ef32b9afa63045
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: d8bc9826948ed1c449923ebd50c9dea8
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653
+  - WwisePlatform: Android_High
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 50d5a63a46256f54f8c21f330b4d93e9
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: b126d87a4cb1dee4ab785cbbfe5d66fd
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: d2dff96dfd3a5d746a5acd8c1626d0a0
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: 822097b7c37d6f848aeea3b7de754ba7
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: 342966421787dc548bbdf3efbe146b69
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: 14bc5f9ee416f5a4eaed3ca36d20fdef
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: d5f76add078b9ea4da7161014624238f
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: 36f698c74a5529a49bd1f63c30d69405
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: 048783623d42d144baa589182e486b1a
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 3e7c4ae0ec7d7494f9f8d1767679778c
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: 9120458ad2590af47a573d2e6e3679a6
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: bc5066f201cc5864c8bb80159cdab433
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: 80817c2b2502bde4eabb5de36a53a8b4
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: af468587430215f49a03aba776053ab8
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653
+  currentPlatformAssets:
+    WwisePlatform: Windows
+    LocalizedBankKeys:
+    - English(US)
+    LocalizedBanksValues:
+    - m_AssetGUID: 5caebfde02115fd479bfb2783b1faa16
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_SubObjectGUID: 
+      m_EditorAssetChanged: 0
+    LocalizedStreamingMediaKeys:
+    - English(US)
+    LocalizedStreamingMediaValues:
+      localizedMediaList:
+      - media:
+        - m_AssetGUID: 08e4bd92942f13c4780cade319295f64
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 75905970
+        - m_AssetGUID: 53010b67b1e5cb5418638046c518be6c
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 169317805
+        - m_AssetGUID: a33c1a8f34bc27243a8d134f63c6a7eb
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 226571535
+        - m_AssetGUID: 1d56200f07cafe54aabc9066710cd7c9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 368345425
+        - m_AssetGUID: ce6cd7ea4323c5f4d95a31e3cc89ad88
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 466892797
+        - m_AssetGUID: 09fe8b733e3a7ff42bc5a1c2275d75c5
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 530205856
+        - m_AssetGUID: 76b8028816cdc1149922d77f5caa9b4e
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 574334117
+        - m_AssetGUID: 35a01d71877bfa047b1ae4d62832ed1d
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 685782540
+        - m_AssetGUID: 24ae42d49dfcc604c9a7a8c0fe5e4311
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 689306552
+        - m_AssetGUID: e116130552dc36c43b52ffb499f6f653
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 727053417
+        - m_AssetGUID: 03b47b8c6cb6b164ca7818530a9615fc
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 741157044
+        - m_AssetGUID: f9f0124bbb9636e459758867230aadb9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 836084269
+        - m_AssetGUID: 1174111acd8a36c4cb4feb645a7ceda9
+          m_SubObjectName: 
+          m_SubObjectType: 
+          m_SubObjectGUID: 
+          m_EditorAssetChanged: 0
+          id: 971196653

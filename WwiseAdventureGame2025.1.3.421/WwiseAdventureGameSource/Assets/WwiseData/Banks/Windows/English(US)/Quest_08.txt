@@ -1,0 +1,97 @@
+Event	ID	Name			Wwise Object Path	Notes
+	547945861	Object_Rune_Charge_Stop			\Objects\SoundBankSpecific\Object_Rune_Charge_Stop	
+	1205412814	Ambient_Core_HorribleSound			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_HorribleSound	
+	1230192158	Magic_Blast_Impact			\Magic\SoundBankSpecific\Magic_Blast_Impact	
+	1411895808	Wwizard_DialogueLine_Q8d_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_03	
+	1411895809	Wwizard_DialogueLine_Q8d_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_02	
+	1411895810	Wwizard_DialogueLine_Q8d_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_01	
+	1817926999	Object_Rune_Charge_Play			\Objects\SoundBankSpecific\Object_Rune_Charge_Play	
+	2040456588	Wwizard_DialogueLine_Q8c_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_02	
+	2040456589	Wwizard_DialogueLine_Q8c_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_03	
+	2040456591	Wwizard_DialogueLine_Q8c_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_01	
+	2095238286	Destruction_Core_ShieldBreak			\Destruction\RegionSpecific\Destruction_Core_ShieldBreak	
+	2142579352	Wwizard_DialogueLine_Q8b_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_01	
+	2142579354	Wwizard_DialogueLine_Q8b_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_03	
+	2142579355	Wwizard_DialogueLine_Q8b_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_02	
+	2142579356	Wwizard_DialogueLine_Q8b_05			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_05	
+	2142579357	Wwizard_DialogueLine_Q8b_04			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_04	
+	2142579358	Wwizard_DialogueLine_Q8b_07			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_07	
+	2142579359	Wwizard_DialogueLine_Q8b_06			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_06	
+	2637251965	Magic_Blast			\Magic\SoundBankSpecific\Magic_Blast	
+	2689787085	Magic_Stop			\Magic\SoundBankSpecific\Magic_Stop	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+	3250765487	Destruction_Core_Explosion			\Destruction\RegionSpecific\Destruction_Core_Explosion	
+	3373889173	Magic_Charge			\Magic\General\Magic_Charge	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+
+Switch	ID	Name	Switch Group			Notes
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1744050084	Magic_ChargeIntensity			\Magic\Magic_ChargeIntensity	
+
+Modulator Time	ID	Name			Wwise Object Path	Notes
+	1014663428	Modulator Time (Custom)				
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	144235066	SoundSeed Wind	SoundSeed Air Wind		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Charge\magic_charge_wind\SoundSeed Wind	
+	848453932	Tone Generator	Wwise Tone Generator		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_ShieldBreak_Motion\Tone Generator	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	15988685	PinkShield_Impact_01	.cache\3B\{3BDF504F-E14E-5D8B-BE7E-31FF85B81456}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact\PinkShield_Impact_01		32399
+	54157530	Core_Shield_Impact_Hammer	.cache\47\{47DD5910-646F-E496-B304-3E8FD9BAF81E}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact_Hammer		22512
+	82713964	Rune_Charge_LP	.cache\20\{20CC2566-B749-54C0-D587-2491CC1AA7E5}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_LP		36340
+	102407192	PinkBall_Impact_01	.cache\5B\{5B29A8D1-9181-579E-285A-EA719E49F06E}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_01		201010
+	115882410	PinkBall_Impact_02	.cache\46\{4622F95F-ACB0-33A9-D347-6094C96B3C3B}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_02		171468
+	117550963	PinkBall_Impact_03	.cache\48\{4820EF60-3C6A-5028-4898-FC0DE788FF70}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_03		221892
+	222577091	Ambient_Core_Shield_Destroyed	.cache\F6\{F60C529A-ADE5-D88E-C385-6888B0443E15}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Ambient_Core_Shield_Destroyed		104860
+	339035677	BigBallFire	.cache\D7\{D71C4076-2479-30C7-4041-0D5A8E4B18CE}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\BigBallFire		251858
+	543249257	Rune_Charge_End_03	.cache\67\{679ADDE9-AF49-1AC6-5EEA-8C77CD51E924}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_03		19386
+	544641944	Destruction_Core_Explosion	.cache\3D\{3DA5FFF0-337F-EF2C-11C0-F18C295DECC0}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_Explosion		76605
+	616851024	PinkBall_Fire_03	.cache\C3\{C34E018F-ED8E-6848-AB90-DA63ED8B199F}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_03		170276
+	714356067	PinkBall_Fire_02	.cache\57\{57CE5C77-592C-A1D1-8D10-80A94155993C}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_02		178344
+	782804215	Rune_Charge_End_02	.cache\8F\{8F9A6DD8-EB44-B7B0-DCF0-93BFC3A2C8EA}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_02		16101
+	835763951	PinkBall_Fire_01	.cache\5A\{5A56DC33-A757-E262-E7C2-D72E93CC320B}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_01		192986
+	838527785	Creature_EarthSweetener_02	.cache\AF\{AFF9F68C-B9B8-1FB4-748E-6C18DBECE4A5}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_HorribleSound\Creature_EarthSweetener_02		94578
+	931042639	PinkShield_Impact_02	.cache\4E\{4E2AF6B3-0B56-7958-D3FA-F5AB1B25999C}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact\PinkShield_Impact_02		53590
+	931401541	Rune_Charge_End_01	.cache\6D\{6D4B24B8-E2AB-38F9-1643-9A09BD48FBBF}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_01		19236
+	1008309616	Destruction_Core_ShieldBreak	.cache\F5\{F561652E-EC2D-3F55-BBD3-489B89212659}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_ShieldBreak		98498
+	1026572653	magic_charge_debris	.cache\93\{93171508-594A-0331-B302-A067BF420350}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Charge\magic_charge_debris		1056256
+	1055916331	Core_HorribleSound	.cache\25\{25647625-1F8D-7F39-79F2-17729E4BA4FA}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_HorribleSound\Core_HorribleSound		26899
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	75905970	Wwizard_DialogueLine_Q8d_01	.cache\24\{24F9ED83-7CC9-09DF-23E0-4EDF1BC77974}.wem	75905970.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_01	
+	169317805	Wwizard_DialogueLine_Q8b_04	.cache\58\{58FAA288-BC4A-CEB8-BC85-875C70607E91}.wem	169317805.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_04	
+	226571535	Wwizard_DialogueLine_Q8d_02	.cache\7D\{7DA1868B-0835-72A7-6367-ED06D331970D}.wem	226571535.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_02	
+	368345425	Wwizard_DialogueLine_Q8d_03	.cache\6E\{6E203C41-3BFE-79EE-D339-F3E99785A16E}.wem	368345425.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_03	
+	466892797	Wwizard_DialogueLine_Q8b_02	.cache\04\{04253942-4790-1EBA-A637-FC1C53D606F7}.wem	466892797.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_02	
+	530205856	Wwizard_DialogueLine_Q8b_03	.cache\27\{27384581-747E-BCD1-5DB3-91D28ECE64CE}.wem	530205856.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_03	
+	574334117	Wwizard_DialogueLine_Q8b_05	.cache\AF\{AF1AE865-36DE-F22C-BEE4-EF4465E6D70D}.wem	574334117.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_05	
+	685782540	Wwizard_DialogueLine_Q8b_07	.cache\FF\{FF9E6791-28C7-7EB7-ED3B-5105880FFBA7}.wem	685782540.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_07	
+	689306552	Wwizard_DialogueLine_Q8b_01	.cache\66\{666E3F3B-26CD-1910-841B-02FB43CC7186}.wem	689306552.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_01	
+	727053417	Wwizard_DialogueLine_Q8b_06	.cache\7C\{7CDD8A48-29A0-69D5-983D-48BA349900AF}.wem	727053417.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_06	
+	741157044	Wwizard_DialogueLine_Q8c_03	.cache\38\{38BCC285-A94E-67C5-5CCA-4678A252597E}.wem	741157044.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_03	
+	836084269	Wwizard_DialogueLine_Q8c_01	.cache\2D\{2D393DA6-1B5E-9CAA-F0C3-2924C33167D2}.wem	836084269.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_01	
+	971196653	Wwizard_DialogueLine_Q8c_02	.cache\AE\{AE693F59-7993-96EA-730E-1388399686DF}.wem	971196653.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_02	
+

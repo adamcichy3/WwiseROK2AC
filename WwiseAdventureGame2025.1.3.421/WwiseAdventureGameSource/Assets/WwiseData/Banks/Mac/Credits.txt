@@ -1,0 +1,98 @@
+Event	ID	Name			Wwise Object Path	Notes
+	433441283	Music_Enemies			\Music\General\Music_Enemies	
+	1882971781	Music_Credits			\Music\SoundBankSpecific\Music_Credits	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3219147252	DayOrNight			\General\DayOrNight	
+
+Switch	ID	Name	Switch Group			Notes
+	311764537	Day	DayOrNight			
+	1011622525	Night	DayOrNight			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	2106907484	Music_Regions			\MusicStates\Music_Regions	
+
+State	ID	Name	State Group			Notes
+	608898761	Dungeon	Music_Regions			
+	748895195	None	Music_Regions			
+	1421251628	Woodlands	Music_Regions			
+	1850388778	Desert	Music_Regions			
+	3132368115	WwizardHouse	Music_Regions			
+	3160623154	Silent	Music_Regions			
+	3424056949	Nowhere	Music_Regions			
+	3945572659	Village	Music_Regions			
+	4122393694	Cave	Music_Regions			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	207908541	Time_of_Day			\Ambient\Time_of_Day	
+	691349574	Enemy_Music_EvilHead			\Enemies\Enemy_Music_EvilHead	
+	1475400799	Music_WoodlandsHarp			\Gameplay\Music_WoodlandsHarp	
+	1756231317	InMenu_LowPass			\Gameplay\InMenu_LowPass	
+	2322571464	Enemy_Music_EvilCrawler			\Enemies\Enemy_Music_EvilCrawler	
+	3481128293	Enemy_Music_EviSpitPlant			\Enemies\Enemy_Music_EviSpitPlant	
+	3588190939	Music_EnemyTheme_Volume			\Gameplay\Music_EnemyTheme_Volume	
+	3717892141	CombatLevel			\Enemies\CombatLevel	
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	780938204	Music_QuestComplete			\Default Work Unit\Music_QuestComplete	
+	1870078530	Adventuress_Death			\Default Work Unit\Adventuress_Death	
+	2029038382	Music_GetItem			\Default Work Unit\Music_GetItem	
+	3921957830	Music_EnemyTheme			\Default Work Unit\Music_EnemyTheme	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	24116040	Pizzicato_Strings	.cache\9A\{9AD71D15-4EEC-72A3-3F46-AD33482AA04A}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Pizzicato_Strings		14598
+	28925572	1_Tuba_mellow	.cache\80\{80FFCFDD-7E55-7BD7-9083-9FCA28953AE0}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Tuba_mellow		14334
+	152211720	EvilSpitPlant_Flutes_Battle	.cache\96\{96872571-966C-30AC-7398-E17C6EDCA28F}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Flutes_Battle		2315
+	202341787	Perc_Normal_Tamburine_Quick	.cache\D0\{D0755CE7-77B4-1E9E-246D-2F5A3409429B}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Normal_Tamburine_Quick		3036
+	225760600	EvilCrawler_Piano	.cache\7A\{7A64AAEB-4844-7CB7-3170-B333E337AD86}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Piano		612
+	231527019	Flute	.cache\F8\{F8DD8472-E45F-647D-4B26-A73D2DCAE5CF}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Flute		14317
+	355999611	Perc_Battle_Timpani	.cache\A6\{A68E62D7-5ADF-5D52-BE0D-4355ADF4FEA3}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Timpani		608
+	420289128	Pizzicato_Strings	.cache\28\{286D7C20-1CD7-96EF-CF43-6ED8C8A91F20}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Pizzicato_Strings		14722
+	487608963	Perc_Normal_Tamburine	.cache\93\{93217A7C-EB5E-CB0B-3029-EE2F4B7F4C64}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Normal_Tamburine		3029
+	492864942	1_Harp	.cache\9B\{9BED244E-BF0D-E423-2481-B33ED397C26E}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Harp		8311
+	528358999	EvilCrawler_Stacc_DoubleBass	.cache\A5\{A5B23544-356D-67CA-52EE-839DDA25AF4F}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Stacc_DoubleBass		612
+	561416365	EvilCrawler_Piano	.cache\5D\{5DAB9AD2-773D-604F-24BA-C43E96B5761C}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Piano		608
+	588650531	EvilSpitPlant_Clarinet	.cache\1A\{1A391A08-796D-6926-EC8C-8D248BF04298}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Clarinet		2055
+	633287397	EvilSpitPlant_BigPno	.cache\E6\{E6BCBDB9-AD1B-141E-6380-67F14D9D971E}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_BigPno		2364
+	661714509	Perc_Battle_Trumpets	.cache\D7\{D710D848-FFE9-FC5A-0A94-02DD72FE7FDD}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Trumpets		612
+	731548434	EvilHead_Staccato_Cello	.cache\C5\{C52A30E8-12DE-A958-C1C6-4D3CA2D0A9A1}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Staccato_Cello		2335
+	747629416	WAG_QucickStinger_Death	.cache\BB\{BB52305A-9B49-125A-D6C1-1CB332D52FFE}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_Death\WAG_QucickStinger_Death		106405
+	749927517	Perc_Battle_Cymbal	.cache\12\{12BE9D13-117A-3A7F-7AC9-D89099BD316C}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Cymbal		472
+	793060160	WAG_QucickStinger_Victory	.cache\6A\{6A27569D-7224-44A9-117A-401AB094133A}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_Victory\WAG_QucickStinger_Victory		119667
+	804366245	1_Clarinet_Rhythmic	.cache\7D\{7D5BA5FE-4547-834E-B323-AD10248EC899}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Clarinet_Rhythmic		8435
+	810217821	EvilHead_Staccato_DoubleBass	.cache\60\{609C1788-A5F8-3201-889B-198AC23DC982}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Staccato_DoubleBass		2441
+	846211921	1_Choir	.cache\12\{12A30AF6-A628-ACE9-2141-A71A712B0C35}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Choir		2218
+	847242115	EvilHead_Clarinet_and_Tuba	.cache\AF\{AF43B8DD-23F3-9A0C-104B-66690AE5CDEA}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Clarinet_and_Tuba		2767
+	850164847	Tremolo Strings	.cache\52\{52AE6490-8F3F-17B1-6C18-97C7244B494F}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Tremolo Strings		7551
+	956779705	EvilSpitPlant_Flutes	.cache\3B\{3B3B04C2-B0E3-EC3A-F90F-9A76D702051D}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Flutes		2420
+	973984296	EvilHead_Clarinet_and_Tuba	.cache\B6\{B6AED102-CD8C-7D47-A9CB-C110934C660C}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Clarinet_and_Tuba		2245
+	999206556	EvilCrawler_Clarinet	.cache\5F\{5F06BED2-C8B9-2584-602B-C1914AC8A887}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Clarinet		612
+	1031283392	WAG_QucickStinger_GetItem	.cache\65\{65CB9AE8-DEBC-07CA-F639-D54A2F6FE34B}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_GetItem\WAG_QucickStinger_GetItem		54152
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	24116040	Pizzicato_Strings	.cache\9A\{9AD71D15-4EEC-72A3-3F46-AD33482AA04A}.wem	24116040.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Pizzicato_Strings	
+	28925572	1_Tuba_mellow	.cache\80\{80FFCFDD-7E55-7BD7-9083-9FCA28953AE0}.wem	28925572.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Tuba_mellow	
+	152211720	EvilSpitPlant_Flutes_Battle	.cache\96\{96872571-966C-30AC-7398-E17C6EDCA28F}.wem	152211720.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Flutes_Battle	
+	202341787	Perc_Normal_Tamburine_Quick	.cache\D0\{D0755CE7-77B4-1E9E-246D-2F5A3409429B}.wem	202341787.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Normal_Tamburine_Quick	
+	225760600	EvilCrawler_Piano	.cache\7A\{7A64AAEB-4844-7CB7-3170-B333E337AD86}.wem	225760600.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Piano	
+	231527019	Flute	.cache\F8\{F8DD8472-E45F-647D-4B26-A73D2DCAE5CF}.wem	231527019.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Flute	
+	355999611	Perc_Battle_Timpani	.cache\A6\{A68E62D7-5ADF-5D52-BE0D-4355ADF4FEA3}.wem	355999611.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Timpani	
+	420289128	Pizzicato_Strings	.cache\28\{286D7C20-1CD7-96EF-CF43-6ED8C8A91F20}.wem	420289128.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Pizzicato_Strings	
+	487608963	Perc_Normal_Tamburine	.cache\93\{93217A7C-EB5E-CB0B-3029-EE2F4B7F4C64}.wem	487608963.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Normal_Tamburine	
+	492864942	1_Harp	.cache\9B\{9BED244E-BF0D-E423-2481-B33ED397C26E}.wem	492864942.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Harp	
+	528358999	EvilCrawler_Stacc_DoubleBass	.cache\A5\{A5B23544-356D-67CA-52EE-839DDA25AF4F}.wem	528358999.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Stacc_DoubleBass	
+	561416365	EvilCrawler_Piano	.cache\5D\{5DAB9AD2-773D-604F-24BA-C43E96B5761C}.wem	561416365.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Piano	
+	588650531	EvilSpitPlant_Clarinet	.cache\1A\{1A391A08-796D-6926-EC8C-8D248BF04298}.wem	588650531.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Clarinet	
+	633287397	EvilSpitPlant_BigPno	.cache\E6\{E6BCBDB9-AD1B-141E-6380-67F14D9D971E}.wem	633287397.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_BigPno	
+	661714509	Perc_Battle_Trumpets	.cache\D7\{D710D848-FFE9-FC5A-0A94-02DD72FE7FDD}.wem	661714509.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Trumpets	
+	731548434	EvilHead_Staccato_Cello	.cache\C5\{C52A30E8-12DE-A958-C1C6-4D3CA2D0A9A1}.wem	731548434.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Staccato_Cello	
+	749927517	Perc_Battle_Cymbal	.cache\12\{12BE9D13-117A-3A7F-7AC9-D89099BD316C}.wem	749927517.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\Perc_Battle_Cymbal	
+	804366245	1_Clarinet_Rhythmic	.cache\7D\{7D5BA5FE-4547-834E-B323-AD10248EC899}.wem	804366245.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Clarinet_Rhythmic	
+	810217821	EvilHead_Staccato_DoubleBass	.cache\60\{609C1788-A5F8-3201-889B-198AC23DC982}.wem	810217821.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Staccato_DoubleBass	
+	846211921	1_Choir	.cache\12\{12A30AF6-A628-ACE9-2141-A71A712B0C35}.wem	846211921.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\1_Choir	
+	847242115	EvilHead_Clarinet_and_Tuba	.cache\AF\{AF43B8DD-23F3-9A0C-104B-66690AE5CDEA}.wem	847242115.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Clarinet_and_Tuba	
+	850164847	Tremolo Strings	.cache\52\{52AE6490-8F3F-17B1-6C18-97C7244B494F}.wem	850164847.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Layers\Tremolo Strings	
+	956779705	EvilSpitPlant_Flutes	.cache\3B\{3B3B04C2-B0E3-EC3A-F90F-9A76D702051D}.wem	956779705.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilSpitPlant_Flutes	
+	973984296	EvilHead_Clarinet_and_Tuba	.cache\B6\{B6AED102-CD8C-7D47-A9CB-C110934C660C}.wem	973984296.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilHead_Clarinet_and_Tuba	
+	999206556	EvilCrawler_Clarinet	.cache\5F\{5F06BED2-C8B9-2584-602B-C1914AC8A887}.wem	999206556.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Layers\EvilCrawler_Clarinet	
+

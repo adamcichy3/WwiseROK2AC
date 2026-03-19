@@ -1,0 +1,14 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	3190472332	Effects_LateReverb			\Default Work Unit\Effects_LateReverb	
+
+State	ID	Name	State Group			Notes
+	748895195	None	Effects_LateReverb			
+	768281003	Disable	Effects_LateReverb			When no LateReverb should be applied. 
+	2256756024	Enable	Effects_LateReverb			When no LateReverb should be applied.  * When setting the State level, make sure not to set it to the specific value set in the e.g. RoomVerb, but instead to how much more / less compared to the old value it should be. So if Reverb Level parameter is -27, set the state 'Enable' to 0, not -27.
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	2026127448	Dungeon_MezzanineRoomEntrance			\Default Work Unit\Main Audio Bus\World\AUX\Region_Dungeon\Dungeon_MezzanineRoomEntrance	
+
+Effect plug-ins	ID	Name	Type				Notes
+	293032590	Wwise_RoomVerb_(Custom)	Wwise RoomVerb			
+

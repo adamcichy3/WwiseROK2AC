@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	4161606993	Desert_AuxBus			\Default Work Unit\Main Audio Bus\World\AUX\Region_Desert\Desert_AuxBus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1937843064	WAG_Desert	Wwise Convolution Reverb			
+

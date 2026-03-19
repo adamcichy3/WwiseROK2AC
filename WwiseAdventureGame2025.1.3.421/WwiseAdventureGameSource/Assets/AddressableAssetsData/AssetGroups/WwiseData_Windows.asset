@@ -1,0 +1,1378 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: WwiseData_Windows
+  m_EditorClassIdentifier: 
+  m_GroupName: WwiseData_Windows
+  m_GUID: 500c72c93c633014995772ab1ff4ed65
+  m_SerializeEntries:
+  - m_GUID: 014555e3ec8ed8c4aa1c6d507ffa6ac0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/458904515.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 025dbfb47c7fab94d932a5b02f025204
+    m_Address: Assets/WwiseData/Banks/Windows/Media/229113548.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02d90595488247f4d96362f723992388
+    m_Address: Assets/WwiseData/Banks/Windows/Media/363336156.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03b47b8c6cb6b164ca7818530a9615fc
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/741157044.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 056d42b9cc2ff8d4d8f9360ca0f28c77
+    m_Address: Assets/WwiseData/Banks/Windows/Media/935099077.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 088868ea1071a7b4a88fe08bb64a36b8
+    m_Address: Assets/WwiseData/Banks/Windows/Media/299482527.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08e4bd92942f13c4780cade319295f64
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/75905970.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08f7b21b445073b40983caa757bca5e0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/528358999.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 09d1665955d50ba48ade8fb44975946b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/949832149.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 09e1aaf060234704f9c6d258e852be74
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_02.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 09fe8b733e3a7ff42bc5a1c2275d75c5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/530205856.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b793aec719e15d4480312760121c715
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1050875340.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c8ef1086afc0f14e926b288049f738a
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_03.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0cc9f9a67f11308469e7b4fded899817
+    m_Address: Assets/WwiseData/Banks/Windows/Media/387841042.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d206c059e0cba84680bc291ebd327bb
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Cave_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e47da90f77b34944abe3c47ef03ce40
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/1058535481.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ed481669f0204b43b7c1c9c7f4a776b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/999206556.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ed6725249861c94db58ff902620bc2e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/288556157.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f3e9cf34e8e6b549bb641021ee3ac9f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/509347534.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fef85079b506a94ab0a28e25cd35dd9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/191644477.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1174111acd8a36c4cb4feb645a7ceda9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/971196653.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1186f639b4ef5d14ea1e6036be06b2ff
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/177080104.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1197dfdc91887e14c8de860ebce76576
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Music_Aux.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 134cc1cdaeb26bf41906efd09dd478a7
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/499607732.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14e087b6058cb2c45b3a4178ce6442a1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/957684222.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 173e30f8f71da3743b70f76b8326fe5c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/293050403.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17fea82fa5244b24e92a8103699649ea
+    m_Address: Assets/WwiseData/Banks/Windows/Media/434167254.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 181b24a0300318a40846608e426d7888
+    m_Address: Assets/WwiseData/Banks/Windows/Media/420289128.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 185ab1b16c0af4f4095e584f30bde954
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/59818700.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1867f238ab42cd747b953d5c09432b3d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/501567712.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19a050b1aefff994ea20174b2bcc6b35
+    m_Address: Assets/WwiseData/Banks/Windows/Media/731548434.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a4463cff60c2c043b3fa185054b2784
+    m_Address: Assets/WwiseData/Banks/Windows/Media/763842277.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1abc43b9f3d2ca549bcca7c847179e89
+    m_Address: Assets/WwiseData/Banks/Windows/Media/846211921.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b9a9c41275cfc345b947c72ceee7337
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_PathToForge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bb54e2969359484091913f1122047ec
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/1072872472.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1bc1949c17bb7f74b911b26179d3f0a7
+    m_Address: Assets/WwiseData/Banks/Windows/Media/661714509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c27af47d30ec6d459c37c1717812c7f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/51080236.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d56200f07cafe54aabc9066710cd7c9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/368345425.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f9874a0a2e76a14bae9d3d068907417
+    m_Address: Assets/WwiseData/Banks/Windows/Media/474593415.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 209a58a4c1d03194681518bc8780ced8
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/1030148940.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 213a78396b573d54d93ed17fc7e8c3a3
+    m_Address: Assets/WwiseData/Banks/Windows/Media/582942783.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 218930cb6e955a845a7d48b07c0c96d5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/83135486.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21ece5c24ec1f544a8326b60ab6ae09c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/292435902.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22b09d0260a441d4585b81740ef53b9c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/850164847.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2369ba48b34d50e458059c23b3e1fd46
+    m_Address: Assets/WwiseData/Banks/Windows/Media/21818885.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2431ccb657a62344ab307e0162eb9896
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_04.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24ae42d49dfcc604c9a7a8c0fe5e4311
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/689306552.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24c2d68bd63690a42abb2f79269ec67e
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/RoadToPineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24de4baba0017e945bfc95d77f6c159e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/822235487.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 258bb54289cddaf4e9583879ea143318
+    m_Address: Assets/WwiseData/Banks/Windows/Media/5088739.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25b67650143c7d94db329c2c25a8af17
+    m_Address: Assets/WwiseData/Banks/Windows/Media/769521575.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 282b5be010bb589479cce438700b9285
+    m_Address: Assets/WwiseData/Banks/Windows/Media/388469532.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28e5676d6dcb1d0439de972f56a54c49
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/716183293.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a57f0093cef0874f9161f31c5d7cdc2
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_MezzanineRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b113f7e6ae8bcb4abba1f057640662a
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Reflect_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bc16886b9216b540b46f86a2a869589
+    m_Address: Assets/WwiseData/Banks/Windows/Media/415219073.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2eb6986d1bae8794f9cd22a8437b833d
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_RoadToCore.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f10adba61b3145438274a836843eb15
+    m_Address: Assets/WwiseData/Banks/Windows/Media/884504216.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ffdab4a203da3840a56db233a446e41
+    m_Address: Assets/WwiseData/Banks/Windows/Media/749927517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30bcf03de96be4f489dc68bf7816515c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1021735861.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 311504d2dac762643a6e68cc4847ca29
+    m_Address: Assets/WwiseData/Banks/Windows/Media/753863891.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3216ad1c97cd769459c0248b33124a83
+    m_Address: Assets/WwiseData/Banks/Windows/Media/34287000.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3229df1440b79e542ace4b6dbba45da9
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Village_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3294c697dc8ad1f488ad3c5b606cef03
+    m_Address: Assets/WwiseData/Banks/Windows/Media/24116040.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 339962a713edd984396913aabff0fda5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/231527019.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33c5538bcfef1f14a8cd72c462c5bf6a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/804366245.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3486fece427464342b27dc0cee965250
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Woodlands_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3504d368a4d8c7542adbdf18111e1b0a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/292620961.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 352888f9e2b1e344b9732cf80bc47e8f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/519995291.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3578a6669b1d50945ba5935ff9d7f385
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/RoadToWoodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35a01d71877bfa047b1ae4d62832ed1d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/685782540.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 35e1aceede7a62a46b93421aa8482cf7
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_Forge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 396cf9655c27be4469d9817ca6a88223
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1041065316.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39847c2a6a7383e408842dd2743a7ee6
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/WwizardHouse.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 39d3f50c9aa7c694da1027462af3a660
+    m_Address: Assets/WwiseData/Banks/Windows/Media/208266426.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d7fbc284e7c95547bc1e2c57494e88d
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_01.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3de1a6f1fa7ceee4a8fe6852d6561f6e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/894401231.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3eba3e52a742b304582190ec3910abfc
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/854494413.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fd5dac05206e9b4992d4054a7453969
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/704786839.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40cd18d3f7207534189568f3b1b87a39
+    m_Address: Assets/WwiseData/Banks/Windows/Media/844876209.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 421d2f408c19d5549981c2e8588758ba
+    m_Address: Assets/WwiseData/Banks/Windows/Media/851719321.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4266f904f39ae8944bb0b787e5c5e598
+    m_Address: Assets/WwiseData/Banks/Windows/Media/117108038.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44e7f7b42f5a2fb43853f66ff6079710
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/859741990.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 471a99215cbda30478231aa8eb601ea5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/660944884.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 472bd77ab4fef484fa316706d42fb5cd
+    m_Address: Assets/WwiseData/Banks/Windows/Media/177438976.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 485f349f147ccf7448f1fd6962446a70
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/PineForest_Hut.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 488bb66597f9da3449614bde79676a5b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/839142330.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 491b4d9281023204b88284a09c510314
+    m_Address: Assets/WwiseData/Banks/Windows/Media/956779705.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a30a57e138b2564d94e07e49bda403c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/925553325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ab27a58d9b87344b8670b0578ea65e4
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/312874557.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b0dc466ba2d90e4f9bcd9d46c906ad0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/927904824.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d567da675fd5d1449eefab6baf96aef
+    m_Address: Assets/WwiseData/Banks/Windows/DLC.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4df6b6bd1396552498039a29f4f11396
+    m_Address: Assets/WwiseData/Banks/Windows/Credits.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4dff8ed11e7567b4b9b9abdd904b1638
+    m_Address: Assets/WwiseData/Banks/Windows/Media/847242115.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e9ff600d4b8775478e427cef006609f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/356985616.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f8366ad3039bb849bc124b336344954
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/CaveEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 501eb01008f691543b557a900baa1e58
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/338325124.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50f4f1c24917e864e9ac37f4af487073
+    m_Address: Assets/WwiseData/Banks/Windows/Media/324689740.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 523bea7fab4284a4db98dbca654d636c
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_06.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53010b67b1e5cb5418638046c518be6c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/169317805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5509c94781cc7184dae53494d2362ce1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/373474637.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 564b1b97571bf6443be8d9c25510033e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/408937775.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56a3cbdfa660a624ba0f5e5c323385ca
+    m_Address: Assets/WwiseData/Banks/Windows/Media/626177524.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 593f66945d1c8004cba72672aa8415b5
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_DLC_CoinRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59db49648b145f048850d7a8f6012065
+    m_Address: Assets/WwiseData/Banks/Windows/Media/337799692.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5caebfde02115fd479bfb2783b1faa16
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_08.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5eb70e806c14ca74ca6f310ab7f54d8c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/600642428.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f92272755766b54b82d41ae903bb9be
+    m_Address: Assets/WwiseData/Banks/Windows/Media/229536716.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 606b6adcc419be442b032995ece4f4c9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/669867001.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6221b4423f60c6f4ea4dcbcbe8a274e7
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_05.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 622e4798a7ee57b4db6b04bdaedbb7d7
+    m_Address: Assets/WwiseData/Banks/Windows/Media/340824060.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 637325ea2437150469abc9dc4b143e34
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/414569993.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63d4cc74874523343ba908319da5db52
+    m_Address: Assets/WwiseData/Banks/Windows/Media/558246075.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 672d54adc3e5ef64c94e18639349a8dc
+    m_Address: Assets/WwiseData/Banks/Windows/Cave.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 67da384452c52a84c9729e457f6204fb
+    m_Address: Assets/WwiseData/Banks/Windows/Media/576812197.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 691ba295fdfaddc4b9886ca81a2c71fb
+    m_Address: Assets/WwiseData/Banks/Windows/Media/951050489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 696cf5bb8eaf49b46a64a522b1849265
+    m_Address: Assets/WwiseData/Banks/Windows/Village.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d384f17a5aec5b45a37f7582407107d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1064023420.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e2dd41e8d267164fb57ec804d2c3616
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/455178146.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ecdeda211d91ad4da7b9b38accb6f95
+    m_Address: Assets/WwiseData/Banks/Windows/Media/909991291.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f27400874c1ff741ad6ffb119a967b5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/325360287.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f6263361933911448e5761f3a24b976
+    m_Address: Assets/WwiseData/Banks/Windows/Media/200534813.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70a5050b7a7d50d4b9f76d608640418e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/302774978.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70dba0c89fd2c5742a832ed12844dec6
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/424173504.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 726292f4317f88d40bd02022cf3d682c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/602505150.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 745ba8ee253f78942addc6ee2c23790b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/663296838.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74ca7150b21367048ac263056e8bf782
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/60790338.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75acfa399c1418d44a93575d72c407fa
+    m_Address: Assets/WwiseData/Banks/Windows/Media/798941566.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 767e3d7f24544124aac4bcfb9eff9760
+    m_Address: Assets/WwiseData/Banks/Windows/Event/Player_Footstep.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76b8028816cdc1149922d77f5caa9b4e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/574334117.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7913f08fd1d57294ca7bb435abf28084
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/General.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c154f90ed6d2194e9157f2b832c35f3
+    m_Address: Assets/WwiseData/Banks/Windows/Media/897538720.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c4f1af7af7dea54e841eea82445aa86
+    m_Address: Assets/WwiseData/Banks/Windows/Media/667561842.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7d7e2d7c8f677fd4a98a1699d26f204a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/561416365.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7dee615dab52b7649bb28a56bc21ab80
+    m_Address: Assets/WwiseData/Banks/Windows/Media/929539204.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e7773dd7fa2b1d4bb5b2246baeb261b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/239106325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f21a4e069aae074d8fc8d8a9e3b431e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/701812817.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f4838bc8a330c145a2c050eaf80697c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/442213243.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8013342bda40c9d49a00d2122dbcf87c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/576770370.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80733a85224db0e4dac1405a01445248
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1056788053.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8089d74b53dba634199c1bf1002c9b87
+    m_Address: Assets/WwiseData/Banks/Windows/Media/760983670.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 808bdd8f41ffbee4eaf3b045c6dfb199
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/499136652.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8117968a45ae8d541a741cadca1f0e9d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/686770050.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8119469e825841842a3fb25a84a3bbde
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/955324476.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81ac6987a2d8b0d43a1a44f2638de9f5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/598636424.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82baa8c4e794fed4c905b2e4d8574149
+    m_Address: Assets/WwiseData/Banks/Windows/Media/827321451.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8433e66e46d37874cb8e7828d20e80c0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/506839907.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85d54a8ec218b484995e4fa589eb4b9b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/21620910.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88822e1ab4aa0ee4990726bb4b5129ad
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/533092119.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a0ccca1fc2ca5c43a09eb926dea1373
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/469922254.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f0be5585dbd5d74f800eeed2e55bf9c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/96379148.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9395b98a84305a84ba39e049961e8b55
+    m_Address: Assets/WwiseData/Banks/Windows/Media/219948321.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 943b74ccac24bf24e9cc4530afd36f86
+    m_Address: Assets/WwiseData/Banks/Windows/Media/166328661.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 956373a59b58ba74181507d42adb87d2
+    m_Address: Assets/WwiseData/Banks/Windows/Media/130892503.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 963607063eeec0e41ab6ed3934783d8d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/520076757.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 966ff0fb45930014995abcf75a2b6738
+    m_Address: Assets/WwiseData/Banks/Windows/Media/766973702.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96edbd5e9bb3f724fa09adada60c784d
+    m_Address: Assets/WwiseData/Banks/Windows/Desert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 984dc937e123cc44aac6596b9a63ac3e
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_Core.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98c901500cbaa7040abcee4d39b422ab
+    m_Address: Assets/WwiseData/Banks/Windows/Media/797654782.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 995aaac28caa579489ad90a73f348518
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1030273903.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99815d7a3d2a5de4a808ff14d85f4f4a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/152211720.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99d8da275e86bde4fbebc575fa0c0584
+    m_Address: Assets/WwiseData/Banks/Windows/Media/492864942.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b64d521bc6039140b679043f6396b84
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/1008779655.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a03d4407c287d4b47b4601d697b771c0
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/Quest_07.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a070209c175f9c74587824ebd1da6089
+    m_Address: Assets/WwiseData/Banks/Windows/Media/355999611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2897b415518a004e91489c4ce5924a0
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_Library.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a30e86e79d2c1a845af2512b308e4d42
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/184998337.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a33c1a8f34bc27243a8d134f63c6a7eb
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/226571535.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3402da74ee5c8e45851b24aea157eca
+    m_Address: Assets/WwiseData/Banks/Windows/Media/28925572.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a54663d90a862ec4ca6d265ab3864bdc
+    m_Address: Assets/WwiseData/Banks/Windows/Media/696098400.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5cf48395ec78664ba10571124ec3935
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/330905590.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a67dc47b729641142938e40ce2813bdb
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a696cd5d20914ff45b6fd3a2dd357e83
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/961613579.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7435d4c7a1605e4cb012dccedacba1c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/123174017.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7b6e0ecad467d2479b2356bace5dff0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/405742020.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa5a67d41bdbfb94094fed4cb938910a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/112435967.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac006bea0d2a9354bbb12cc375cc384d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/267519239.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac467472cd161e1458dfa5f9e711e778
+    m_Address: Assets/WwiseData/Banks/Windows/Media/407972354.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac6c04186e2b16a43b575bd3777bf00e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/952108554.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ace3e7e2e07465349bfc6c938f04b41c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/184650763.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af62cbc5f9c195d47bb91ce3620f4a6e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/533835470.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afb71dc53dc252046b27e7e285ff7fe4
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/759193162.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b064e938a37cdd04985f7fbf285a1634
+    m_Address: Assets/WwiseData/Banks/Windows/TitleScreen.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b131ef6af45ef8a4496f9616a4c241de
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/141752377.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b13671a549e4d4b43aa7ca69af468cf5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/808845836.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b256a91ff5364c84fa013d24b6b192a4
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_Library_Statue.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b26e721d34133f24bbab276da2ae7e11
+    m_Address: Assets/WwiseData/Banks/Windows/Woodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b27f9fe5b7337ce4dbdfaa5b56715828
+    m_Address: Assets/WwiseData/Banks/Windows/Media/325773489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b34d5dc503c62874e902dfa9b9f05fde
+    m_Address: Assets/WwiseData/Banks/Windows/Media/663196780.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4bb82a8bcd629f46adfb954a57e7ef5
+    m_Address: Assets/WwiseData/Banks/Windows/Media/221430130.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5282ed08a5224c43bbd5fc75a5c9063
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/PineForest_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b54ba232c43c7bc4d99370b78a0a23c6
+    m_Address: Assets/WwiseData/Banks/Windows/Media/62513828.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b636cefc41647914c9f6f9dafcb78cd1
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/RoadToDesert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6b456be3613658409f9becdd42c2696
+    m_Address: Assets/WwiseData/Banks/Windows/Media/857167900.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6cd018af3136a54db90a48ce07791bf
+    m_Address: Assets/WwiseData/Banks/Windows/Media/9581397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8511d10c92e03f43a4d247fd68470e4
+    m_Address: Assets/WwiseData/Banks/Windows/Media/498345960.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b857e4620d4726542810308649caa137
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1062017509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8c841c57bcdf2741ab6af12d5da2682
+    m_Address: Assets/WwiseData/Banks/Windows/Media/869329067.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8d75a0d89f5b78479197c1636fb9def
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/260687181.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b99c12c068f3daa45b35ff010ea69c1f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/765406834.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd7ec43521b18224bad7816969aa3e35
+    m_Address: Assets/WwiseData/Banks/Windows/Media/487608963.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdf67f02ce95359488c3dfe0afea250b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/578971414.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be5dd345ab16d80439ed9a10e89550ea
+    m_Address: Assets/WwiseData/Banks/Windows/Media/782286748.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be721f52a4b467f44b1acb683af3fab1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/690754834.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf593fdd480df064ab9d494dc8186754
+    m_Address: Assets/WwiseData/Banks/Windows/Media/670673669.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfc11deeaf947b942b8f9610144beef9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/352809797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0ad8f7afcc6e684c81cab191068fb1c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/64488070.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0af3965752ff7f49ad3fbb178365f33
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/367614517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c10854812c43c6c4db4ade7584451fd3
+    m_Address: Assets/WwiseData/Banks/Windows/Media/810217821.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c10ec35d94cd5724ba217037ed0df6e6
+    m_Address: Assets/WwiseData/Banks/Windows/Media/886705235.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c20d86690c2947b41b44c371bc0ad137
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/784864794.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c39a6f76777dd27418b2460b44e6a2a1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/349285968.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c39e4b3ba26deab4f8e84c424c79541e
+    m_Address: Assets/WwiseData/Banks/Windows/Media/489594571.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3b3bc00e16be0a44b818857fd87ec5c
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/1065470308.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c43084f2a3ec7dc4f88a112c6d4abf7f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1047126081.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c472777f35fb5b642bdf7b316aeb8f46
+    m_Address: Assets/WwiseData/Banks/Windows/Media/281391147.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c52f0ab7d0c29d14d9f7eebf9bb19442
+    m_Address: Assets/WwiseData/Banks/Windows/Media/235900600.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c63d66d461da0da45ae97f05093c0db1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/613971765.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8b5db21faac9ba42acfcf1ff2dfd4a6
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_DLC_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8e9c6d14b85ddb45b908a32e8a159fb
+    m_Address: Assets/WwiseData/Banks/Windows/Media/945215000.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9362e9a02bb2b84d9c0a956048bcc79
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/171544410.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca5a03bb5ca855945aa2daddbcf2cccd
+    m_Address: Assets/WwiseData/Banks/Windows/Media/996805326.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cca9cae3cb3ff89499a4de90ab212685
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/489506136.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce1fecbb69588f247ba513ac677c51b4
+    m_Address: Assets/WwiseData/Banks/Windows/Media/342576113.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce6cd7ea4323c5f4d95a31e3cc89ad88
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/466892797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cef76869fda0c964997656fa0a90f540
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/996135909.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d03bfbd692ef13641a02f1a715f1b0d0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/588650531.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1125d527025651479e1e3e45275e928
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/778893805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1786d02b77a03945b15e784352179a1
+    m_Address: Assets/WwiseData/Banks/Windows/Media/53207299.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1d95225592be1a428ff18d3203d67a3
+    m_Address: Assets/WwiseData/Banks/Windows/Media/867802082.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2b487fd6b53cea49bd63e530cf9b104
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/674148759.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3f8fd993038889478c83db80f77099b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/574240802.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d520d6c8f47593242b1ed20c0dc6466a
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Desert_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d574c0c66fc3abb47ace43f8a9f0ae6a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/998674232.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7b3993ef204c784e80ce0df40be0621
+    m_Address: Assets/WwiseData/Banks/Windows/Media/339750059.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd53ce15a3a30ba46a36bbb964852d82
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/839389611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de1c03a1830798b4687fb0bd4028daba
+    m_Address: Assets/WwiseData/Banks/Windows/Media/202341787.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e00d6071016251347be68767d894ef1b
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/161027881.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0db2f179dbedde42aea5d2930bda9f6
+    m_Address: Assets/WwiseData/Banks/Windows/Media/434501617.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e116130552dc36c43b52ffb499f6f653
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/727053417.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e25a6b5bf1bc03d48a1b1a4840ad62b0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/141653825.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3d83f5a9af69a9428f03298770cdb78
+    m_Address: Assets/WwiseData/Banks/Windows/Media/225760600.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e490dda11bbe8eb4aa35c6455a7b8edb
+    m_Address: Assets/WwiseData/Banks/Windows/English(US)/All_In_One.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4fb0895585594743afabb8cfee94d6f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/973984296.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e58d08919e223b148b31737adf675bbf
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Training.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e623b21b0549243428dcf1b4aa204a3e
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/SFX.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6796d62fd18b5648bcdc26a474f2e7a
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/745580301.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e80c37e6fc529424e843c51f6944ef3f
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/130624668.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e94e702ccd30b3449acff2591fb91074
+    m_Address: Assets/WwiseData/Banks/Windows/Media/523055700.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eaac9572c344e514b9de8abda57e01ae
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/506705032.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed854dd397b4eea4b96bef336cbe4b4d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/1050040792.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee66c357b0f18f747a88181e16db5e97
+    m_Address: Assets/WwiseData/Banks/Windows/Media/464874071.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef06d4ba5a96ba045b5bfebbf30b7462
+    m_Address: Assets/WwiseData/Banks/Windows/PineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: efb53346f6c346f4fbc4052f15e4cfcc
+    m_Address: Assets/WwiseData/Banks/Windows/Bus/Dungeon_MezzanineRoomEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f05ae185b081858488b2236c8812f703
+    m_Address: Assets/WwiseData/Banks/Windows/Media/810693566.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0773f3bd290b9a438e108e8eefc33e0
+    m_Address: Assets/WwiseData/Banks/Windows/Media/321633064.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f277b9f8d2c26cc4a88f7214ae87fbdd
+    m_Address: Assets/WwiseData/Banks/Windows/Media/794996938.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2d633354714bdc4a96ca9196a0edcb9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/633287397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2ecfaa66b341bb4a933bbffd10ed019
+    m_Address: Assets/WwiseData/Banks/Windows/Media/869899100.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f60f3adfec88fb34face13888886c812
+    m_Address: Assets/WwiseData/Banks/Windows/Dungeon.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7a2c97dd362e6b4784a0950da11def2
+    m_Address: Assets/WwiseData/Banks/Windows/Media/559811686.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f80665882bca2bd4080cab203c830d2d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/436811808.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f95b06279e5a5b849a2816135add3cf6
+    m_Address: Assets/WwiseData/Banks/Windows/Media/609174261.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9d80df5c06d7f74cb6af6d6b5a30c11
+    m_Address: Assets/WwiseData/Banks/Windows/Media/867309096.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f9f0124bbb9636e459758867230aadb9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/836084269.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: facb8aa0f0aac284d83020a94487d999
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/503906180.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb3cc190b3192d14ba8646b8cd3819eb
+    m_Address: Assets/WwiseData/Banks/Windows/Media/English(US)/501172588.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc7b890ec434ee24b9d8d0b7c507fbd3
+    m_Address: Assets/WwiseData/Banks/Windows/Media/888712339.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: feb04b470ab504e4fbdccd52ae2b39d9
+    m_Address: Assets/WwiseData/Banks/Windows/Media/776655986.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff07aa64bf9697245a2548b97977081d
+    m_Address: Assets/WwiseData/Banks/Windows/Media/900074303.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffb7834f63314c54aa5117fa0748dfc4
+    m_Address: Assets/WwiseData/Banks/Windows/Media/654673517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 83057205c2a207a47a46e168913e29f8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: fcee60e502177f041be8d1e25a3eeea8, type: 2}
+    - {fileID: 11400000, guid: 7d85381a077477e4a9ea8be6839ee025, type: 2}

@@ -1,0 +1,7 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3352684520	CaveEntrance			\Default Work Unit\Main Audio Bus\World\AUX\Region_Cave\CaveEntrance	
+
+Effect plug-ins	ID	Name	Type				Notes
+	381192976	Room_Large (Custom)	Wwise RoomVerb			
+	515435302	Wwise Delay (Custom)	Wwise Delay			
+

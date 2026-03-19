@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3082052254	PineForest_Hut			\Default Work Unit\Main Audio Bus\World\AUX\Region_PineForest\PineForest_Hut	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1883259540	WAG_PineForest_Hut	Wwise Matrix Reverb			
+

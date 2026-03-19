@@ -1,0 +1,7 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3409595365	Cave_AuxBus			\Default Work Unit\Main Audio Bus\World\AUX\Region_Cave\Cave_AuxBus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	825815201	Echoes_Linear (Custom)	Wwise Delay			
+	1783154876	WAG_Cave	Wwise RoomVerb			
+

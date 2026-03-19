@@ -1,0 +1,58 @@
+{
+    "bundle": {
+        "id": "wag.v2025.1.421",
+        "type": "wwise",
+        "name": "",
+        "tag": "",
+        "description": "",
+        "vendor": "",
+        "version": {
+            "year": 2025,
+            "major": 1,
+            "minor": "421",
+            "build": 0
+        },
+        "labels": [],
+        "links": [],
+        "productDependentData": {},
+        "documentation": [],
+        "image": "",
+        "redistributables": [],
+        "eulas": [],
+        "groups": [],
+        "files": []
+    },
+    "targetDir": "C:\\Audiokinetic\\WwiseAdventureGame2025.1.3.421",
+    "installType": "normal",
+    "installed": {
+        "groups": [
+            {
+                "id": "OS",
+                "valueId": "Windows"
+            },
+            {
+                "id": "Packages",
+                "valueId": "WwiseProject"
+            },
+            {
+                "id": "Packages",
+                "valueId": "Binary"
+            },
+            {
+                "id": "Packages",
+                "valueId": "Source"
+            }
+        ],
+        "files": [
+            "WwiseAdventureGame.Source.tar.xz",
+            "WwiseAdventureGame.WwiseProject.tar.xz",
+            "WwiseAdventureGame.Windows.tar.xz",
+            "WwiseAdventureGame.OfflineDocumentation.tar.xz"
+        ],
+        "date": 1773175577798
+    },
+    "children": [],
+    "unpackedFiles": [
+        "images\\wag.v2025.1.421.png"
+    ]
+}

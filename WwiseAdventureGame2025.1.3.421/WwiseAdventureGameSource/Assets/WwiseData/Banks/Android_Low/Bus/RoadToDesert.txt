@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	3497669663	RoadToDesert			\Default Work Unit\Main Audio Bus\World\AUX\Region_Desert\RoadToDesert	
+
+Effect plug-ins	ID	Name	Type				Notes
+	831154295	WAG_Exterior (Custom)	Wwise RoomVerb			
+

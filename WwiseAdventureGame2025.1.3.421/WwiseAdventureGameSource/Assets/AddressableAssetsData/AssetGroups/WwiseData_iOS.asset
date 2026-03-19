@@ -1,0 +1,1048 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: WwiseData_iOS
+  m_EditorClassIdentifier: 
+  m_GroupName: WwiseData_iOS
+  m_GUID: d9e099cd37a54ac468542cabe37f2074
+  m_SerializeEntries:
+  - m_GUID: 00ea8ccbf8e259041921c91dcc835e9f
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/466892797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 018c47b53894bce4582d109e80f98deb
+    m_Address: Assets/WwiseData/Banks/iOS/Media/229113548.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02bbb9a84126e0b4fb86613da65e4b22
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/854494413.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04d00eed3d1aa4e44875b4d2be8d8069
+    m_Address: Assets/WwiseData/Banks/iOS/Media/925553325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 058641ab32a8ef149ac0e9d9dae2594a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1062017509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 09efc702d2161b747a1aa2505519ea29
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/574334117.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c75b71db94e9c646b119a1869a98057
+    m_Address: Assets/WwiseData/Banks/iOS/Village.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1129c0da155361946889361df6e954d3
+    m_Address: Assets/WwiseData/Banks/iOS/Media/59370237.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 115e9c64e4b130440a01ed5c95050ffb
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/239106325.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 124a46a808fafab4d97f2da8c53b51b5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/324689740.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1368045e20a80024fa6ae78a71a6495c
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/169317805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14c2c6188cbeee6419e16532f4c7f684
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_DLC_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 14d4424d3b691824d8405442b72f6a96
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/171544410.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 166223a504cc2804ab9ccaf8bfe65d29
+    m_Address: Assets/WwiseData/Banks/iOS/Media/123174017.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16e2bd3968aaedb4d869f8828ef9576f
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/689306552.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 193574417912f344db4efbddec718dab
+    m_Address: Assets/WwiseData/Banks/iOS/Desert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1b9cddff020892d479638d6894a89ccc
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_02.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ba3648585f4385498a36432b4f78fdd
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_07.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d038a7e7f31e4f4ab6455993f291797
+    m_Address: Assets/WwiseData/Banks/iOS/Media/598636424.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d5f533df669aa7488c11a328d84bbe1
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/613971765.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d8fb870e55279d41a9424130cf11bd2
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/RoadToPineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1da8f749d7e74a940a3bc7f407941202
+    m_Address: Assets/WwiseData/Banks/iOS/Media/434501617.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f135cc6d5ae934468513abe67704b92
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/64488070.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20ffa2909a331b246a29e054aa94821b
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/1072872472.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 222a3a00138a9904bb2552fed71faf32
+    m_Address: Assets/WwiseData/Banks/iOS/Media/561416365.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22b771c4e98416f4a827e4e57747b802
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/338325124.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22dfda1999b468d4791bbae69d1274b3
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1061806185.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23818286861490b46850114dba52be07
+    m_Address: Assets/WwiseData/Banks/iOS/Media/229536716.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23d204bcd3f6e9c48adcce9f68fa467d
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_Core.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25e454ad514b9e546910d6b06a4a7185
+    m_Address: Assets/WwiseData/Banks/iOS/Media/558246075.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25eb45795eed88a4a96ccddf583140ca
+    m_Address: Assets/WwiseData/Banks/iOS/Media/759379745.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2654de2f40b5b9245ac033b3d706f2b4
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/184998337.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27c1ac537842b76459eb6537eb63a6fb
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/All_In_One.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 296580b9d47cd1b4288ab93e6d438b0e
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/957684222.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2996f7be2c8d09841ae0aa2f6ebf00bd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/60790338.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b3dfaea55d97a14fa24f715446b80b6
+    m_Address: Assets/WwiseData/Banks/iOS/Media/506839907.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bf5448ec9e8aee4a82a0142b23cc6b2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/704786839.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ea6b96017c4354489c3a92fb6c4a4f6
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/506705032.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f31c8316eb16e34794cb986878047c8
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/RoadToDesert.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f8456c4e79ead441bffc934368b521b
+    m_Address: Assets/WwiseData/Banks/iOS/Media/9581397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31882c7b35f0aa045b0af6a45929fe36
+    m_Address: Assets/WwiseData/Banks/iOS/Media/474593415.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33c746cb4a19d754b8856a93f012310a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/292620961.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 350bfa70b083e114c9a3616d00f006f2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/202341787.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3551dc7e9fed05a48ba7444bc400f7c7
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/312874557.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 362fd40fda6fca2468d7be0140195a8a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/951050489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 398f82b1c71b8d244b165ae5f78030a9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/141752377.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ad39c523d201504c9b4bb867139deff
+    m_Address: Assets/WwiseData/Banks/iOS/Media/21818885.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ba05c052bdd976449e69095a5fb6bbb
+    m_Address: Assets/WwiseData/Banks/iOS/Media/576812197.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d0c5eb06db55984aa99c486af8a7d60
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/PineForest_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3eb1e74cb8d2eb747a4de47b4d8050e9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/130624668.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f8182197670eda48a801af6414c818e
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1064023420.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fab9e94a258cc94f81bc4469db7a924
+    m_Address: Assets/WwiseData/Banks/iOS/Media/339750059.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 42254cb55f21fa847a390e73b5052621
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/741157044.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 451643c907a95164b8791e48fc3524bd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/745580301.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 489ef3b43acdbdd42bb0af18237bbacf
+    m_Address: Assets/WwiseData/Banks/iOS/Media/999206556.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ab80be1de329dd4f9a0442d54938b22
+    m_Address: Assets/WwiseData/Banks/iOS/Media/979023528.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c1173dc792222a4ebeddce34d538932
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/PineForest_Hut.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cdc7ccac548c174f8a135633729739b
+    m_Address: Assets/WwiseData/Banks/iOS/Media/352809797.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d40404bd16cde1469f5cf81deab4020
+    m_Address: Assets/WwiseData/Banks/iOS/Credits.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f487a992d378e840ba4404f919cff72
+    m_Address: Assets/WwiseData/Banks/iOS/Media/731548434.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4fd963ecaf49c0c498ccb5f619c56a60
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/808845836.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 515cee6a3daaa2b448072a452d8d9838
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/727053417.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5438c164636ba3142b92425ba3b4ec54
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_DLC_CoinRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54ae0512f7ffd21489a7ef595ecd7c32
+    m_Address: Assets/WwiseData/Banks/iOS/Media/509347534.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55322b7232df7bf4e889698479456b0d
+    m_Address: Assets/WwiseData/Banks/iOS/Media/464874071.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55c2cea26ecf07c4eb456d06c2ad286a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/520076757.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55f1183c3d8c4b24fb551d559d59001d
+    m_Address: Assets/WwiseData/Banks/iOS/Media/797654782.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56e984a00d79ac9428bdbd8c01acadaf
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/759193162.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 570df1ce4ff11ce49a56987186d73285
+    m_Address: Assets/WwiseData/Banks/iOS/Media/715406799.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 589d12ad7d319c946b77e996603705e7
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/59818700.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e771b0dbcd38d94187b59f771bbc56e
+    m_Address: Assets/WwiseData/Banks/iOS/Media/293050403.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ea713fc5ef5d86498006fa874fb84ea
+    m_Address: Assets/WwiseData/Banks/iOS/Media/21620910.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60444c7ffcfb574489db7f274246e903
+    m_Address: Assets/WwiseData/Banks/iOS/Media/62513828.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6207198eddbfb154d850b765edfe8053
+    m_Address: Assets/WwiseData/Banks/iOS/Media/766973702.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62825df1b21db4f40a939175863535d6
+    m_Address: Assets/WwiseData/Banks/iOS/Media/53207299.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62b9f1d6a9932a14d8cf492871b0185e
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_PathToForge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 661c947d7e910f940aba2a908538fea2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/4132728.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66d4d753037716642a0c43d4884fc7fb
+    m_Address: Assets/WwiseData/Banks/iOS/Media/633287397.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 671eb41959f5dbd48b929cff9b2c82dc
+    m_Address: Assets/WwiseData/Banks/iOS/Media/753863891.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 69c1a4cd4ab814745934dec9bdf86990
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/368345425.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a3f6a2c0a3392a4d9e1e7cf18588137
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Reflect_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a5aea86b4c345c4389a9205798f0efc
+    m_Address: Assets/WwiseData/Banks/iOS/Media/407972354.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b10a320048f4e7498a9e38de2710d82
+    m_Address: Assets/WwiseData/Banks/iOS/Media/299482527.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6bd712add3211064dbc85849f44be616
+    m_Address: Assets/WwiseData/Banks/iOS/Media/487608963.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7091bd9971c71324a988835d8c1c0cc5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/519995291.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72ce57178e3e09c48bdf309a572e2a83
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/955324476.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 72d4753e886d0fa43a9bbfe47ab38f59
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/424173504.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73e154d1388548542bccf814b0de95c9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/260687181.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 743ded9f1d305b64ba837196692f4094
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/952108554.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74a62b1297aadf747804d4c6df1991d5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/1030148940.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74f5e9439c4d8f248beebae72e125056
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Desert_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75e702ebf9c4f8541a5fcde164187b50
+    m_Address: Assets/WwiseData/Banks/iOS/Media/736232030.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a7ec7f8f2732984cb9f8d5b4b311260
+    m_Address: Assets/WwiseData/Banks/iOS/Media/489594571.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c1f4234c5e7d2747a9eee1af2cd904e
+    m_Address: Assets/WwiseData/Banks/iOS/Media/839142330.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ef00fdccc0a11044916656d0878feaa
+    m_Address: Assets/WwiseData/Banks/iOS/Media/302774978.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7fff5d551a02a6c4b953434140d78bef
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_08.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 80dbd9c1d68acc34bb80ece40a3633d4
+    m_Address: Assets/WwiseData/Banks/iOS/Media/769521575.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81cc63286ec15544bbd5ab37976af5d0
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/161027881.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81ccf5de47e69dc47b6cda30a2ec58c8
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_RoadToCore.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8272d1ef9ea47d94c9487b73ae3a38e2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/356985616.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83216479e9f851246857122d1757f1e1
+    m_Address: Assets/WwiseData/Banks/iOS/Media/117108038.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84693ef4ab2db6b439ac6c332787a834
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/WwizardHouse.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 863d9de6c912bcd488227fb2471c23dd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1021735861.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8733683fda9eee946a201eb933a1a559
+    m_Address: Assets/WwiseData/Banks/iOS/Media/810217821.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87ad50ab7ba11f3489537f7720c9a6b7
+    m_Address: Assets/WwiseData/Banks/iOS/Media/929539204.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87e43d9914722e44290951798f574407
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/405742020.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88c373239ddbeff45b93ed79321ad7fb
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_Entrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b2c1c0e159a60e4599c472f3dee7a9d
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Village_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d3cffa05f82a534da3cc96e3eb6fd59
+    m_Address: Assets/WwiseData/Banks/iOS/Event/Player_Footstep.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 920b3fd10eaa32741bf5b7a597a2ddb9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/267519239.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 922256b9577d6e04f8349a20a16f2aca
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_Library.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 925897a07ad4a2b479b9500248373ec1
+    m_Address: Assets/WwiseData/Banks/iOS/Media/177438976.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93cc0f7d54207094fb36295737c9bf00
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1056788053.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93d363dfa064d5e40826eb5021073b66
+    m_Address: Assets/WwiseData/Banks/iOS/Media/652010598.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 974584bc487dfec4a8ef32b9afa63045
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/836084269.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9993704d78cf52e478b228ed641cf4e6
+    m_Address: Assets/WwiseData/Banks/iOS/Dungeon.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99ad257407a598e468dfb9a2814ed3d0
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_04.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b60aacc8574b464fb0082dd8c79c5bd
+    m_Address: Assets/WwiseData/Banks/iOS/DLC.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c45c946a364db941b6daccb36df9260
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/784864794.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d40cf0f088046349b078542fbefab86
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_06.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f9060936c213a945be048d18a9f0f1a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/489506136.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a1eb702249f80d840bb4a8d39ec26f11
+    m_Address: Assets/WwiseData/Banks/iOS/Media/369256951.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9290434506b4cb489c5c635514ed79c
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/177080104.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9eb12943e286ee45bbc6230ba113cb7
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1047176001.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abf6bf5710dc1f64ebc4581fe533cba9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/144964242.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac64d2a771ddc4f4eb61f571066b8510
+    m_Address: Assets/WwiseData/Banks/iOS/Media/152211720.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: acbfafd93a6fe2a42a3a8f64d5d29d34
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_MezzanineRoom.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aef6fef5cd38ed84da53ef4d481f8c6a
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Training.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af0c3466b66a28540b2de3c8aab93fd8
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/499136652.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: afcfcd0275f2a3140b8df7bf740dd51d
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/501172588.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b076de83003da3b45bde3e86a25032a9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/669867001.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b08fc05df4204cb4798b434a0b2a4e1f
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/961613579.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0e5685257e2af64aa4a4780ed2c489a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/533092119.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b24b2e209d07fb6448e796e39bffe98f
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/765406834.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b395a23cf69df4a449d567d02c53b5b5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/225760600.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b69746ec047c6984eb383e3985e1374e
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/SFX.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb88bcbd6c4c53042ab1b2d5957d34ec
+    m_Address: Assets/WwiseData/Banks/iOS/Media/61633704.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd2654bdce0498d4e8b500388b89f849
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/1058535481.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd93c34855652064f8a024b4fb944168
+    m_Address: Assets/WwiseData/Banks/iOS/Media/867802082.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be12fafb4542f2f4c87f9e5f3002ff3b
+    m_Address: Assets/WwiseData/Banks/iOS/Media/844876209.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be36810375de56b47b279831c0d02fc2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/507405528.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: be4921b70a487544d8ffbf159321d9b2
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Woodlands_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3b1307cf5185df4eac52b12d6360a79
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/RoadToWoodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c408a99bfb02bf04f9d405477deb3344
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/75905970.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5649b0847a81bd46b229a659d828aa5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/528358999.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c571637df57d6a648b5575a316cf18dd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/51080236.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c842d839850471c469421728d4f2e875
+    m_Address: Assets/WwiseData/Banks/iOS/Media/701812817.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c917f5f8340161341a0405190356ac82
+    m_Address: Assets/WwiseData/Banks/iOS/Media/393693165.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c99eccd83486e7d4c818337e70129bdf
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_Library_Statue.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9c7dd809bfd0bc43b7436e14d9912e0
+    m_Address: Assets/WwiseData/Banks/iOS/Media/288556157.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9f114816d710e04bb97e53f48eb0284
+    m_Address: Assets/WwiseData/Banks/iOS/Media/956779705.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca112b9b9443624449059eac5e69fffc
+    m_Address: Assets/WwiseData/Banks/iOS/Media/387841042.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb3fd85b1d2d91846af16b1963ce3907
+    m_Address: Assets/WwiseData/Banks/iOS/Media/661714509.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cb964086586fd524d94c9a91e785f231
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/859741990.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbbfaa39ae6064540a5f408c42b875ac
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_05.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd7990e9b2206864f8016cc96daa2871
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/455178146.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cdaf044c343d4b34eba0b5a98a0ae662
+    m_Address: Assets/WwiseData/Banks/iOS/Media/609174261.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce693e9ec787584488429e246b849721
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/685782540.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d1d569844a8cb60489970a1dfd10f815
+    m_Address: Assets/WwiseData/Banks/iOS/Media/1030273903.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d32ff733d824c114e8d2e6f2cece3853
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/839389611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d33d658ae9c12c24ca92dde9f033d85b
+    m_Address: Assets/WwiseData/Banks/iOS/PineForest.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3ac5ba018dc0324196d7f44ffe4e757
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/367614517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d42a738936adc804aa44c3689f407c2d
+    m_Address: Assets/WwiseData/Banks/iOS/Cave.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d50d47c809fba4945bcf5e05be535261
+    m_Address: Assets/WwiseData/Banks/iOS/Media/154369548.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5cb07a427ce0da468c68f8d10f21664
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_03.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5e56bfc41e74f145a3c7fdbe2a30a01
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_MezzanineRoomEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8bc9826948ed1c449923ebd50c9dea8
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/971196653.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d91bfe7eebde778458d8c56403a670b1
+    m_Address: Assets/WwiseData/Banks/iOS/Woodlands.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: da81d7485d526ff43a30809d21f7dac4
+    m_Address: Assets/WwiseData/Banks/iOS/Media/798941566.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de9f588d50f4dc94688cd13bb48259ca
+    m_Address: Assets/WwiseData/Banks/iOS/Media/355999611.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e06a82a4b49e0cb4c93ec84bbea59a3c
+    m_Address: Assets/WwiseData/Banks/iOS/Media/973984296.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e371481f4a123d64f935fd47c1d6f3bd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/530205856.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e410feb35e79c6c4d918ade6209898b7
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/469922254.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e59eb62c65b4e9b46b588e30a0c80788
+    m_Address: Assets/WwiseData/Banks/iOS/TitleScreen.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6f52efcedbb2a64e9162a7cf72aa46d
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/674148759.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7891f36836237747a8e7c4c7a445f91
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Music_Aux.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e78c10e60da181b48b6b0693913a6180
+    m_Address: Assets/WwiseData/Banks/iOS/Media/547742854.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7a5feee23fe53944a3ec1f2f93b4f83
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/CaveEntrance.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7b0b8917d31c0740bea7a9b220f6921
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/716183293.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebee86add07db414a8e2dba29649d8d6
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/778893805.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eca2e224dc4641c41b5a3cc60eb0eef5
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/503906180.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed1179e1247e2054eb6ca510c2e83a69
+    m_Address: Assets/WwiseData/Banks/iOS/Media/321633064.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edd01bef53b6553429e780bef2be3e4a
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/499607732.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ef4cb4befb092df4fa85eb92052d5dfb
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Cave_AuxBus.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0daab2d822d5634abd061c23dddae29
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/1065470308.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1f827efa7bbbab4a8cc918a5aae1fe9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/325773489.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f29dcc70fa2c76542adc8b68f04d6cb2
+    m_Address: Assets/WwiseData/Banks/iOS/Media/281391147.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f32c4e2efb0944249a338c00d9b04e6d
+    m_Address: Assets/WwiseData/Banks/iOS/Media/340824060.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f34f3d8f2f2a5e4479b1c55289f930f9
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/141653825.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f3c39c90a0fa8a245809ef4e58094a6b
+    m_Address: Assets/WwiseData/Banks/iOS/Media/588650531.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f419ffaf5a1715a4981d29c79af2335a
+    m_Address: Assets/WwiseData/Banks/iOS/Bus/Dungeon_Forge.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f47f09cff70cafe498cdc806412d4e14
+    m_Address: Assets/WwiseData/Banks/iOS/Media/248883937.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4870e9d6bfb5194f9ef617c9b84856c
+    m_Address: Assets/WwiseData/Banks/iOS/Media/561190385.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f594b43c68a613d40b2106037bae43bc
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/Quest_01.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6795c316beac454a844c65d5742d869
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/996135909.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8909c05eb44d884ea188bd400955d94
+    m_Address: Assets/WwiseData/Banks/iOS/Media/551083112.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f90ded872d0f6494a820a620ecaad5dd
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/442213243.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f922ffb61dc77fd47ba6736c40c796bf
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/414569993.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fa86decd395283e45b92822a10c054e6
+    m_Address: Assets/WwiseData/Banks/iOS/Media/847242115.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb1fd508419dc5f4d9a959f5adfb8a75
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/330905590.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc34295f9c1ee814baca1b43529e59f4
+    m_Address: Assets/WwiseData/Banks/iOS/English(US)/General.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd129d168b5a09645bac2d38128bc8aa
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/1008779655.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe6eee7743162e04dad1d47a3c992476
+    m_Address: Assets/WwiseData/Banks/iOS/Media/English(US)/226571535.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe8dc4b516a83a743bd443830bd94c6c
+    m_Address: Assets/WwiseData/Banks/iOS/Media/130892503.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff129285f84f43c4bbd08e12ed7d9008
+    m_Address: Assets/WwiseData/Banks/iOS/Media/749927517.wem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 83057205c2a207a47a46e168913e29f8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 0a1511e116e2a934a89e023cd6a6713b, type: 2}
+    - {fileID: 11400000, guid: ee053db5b80246f4f8e60e358bd9f0ac, type: 2}

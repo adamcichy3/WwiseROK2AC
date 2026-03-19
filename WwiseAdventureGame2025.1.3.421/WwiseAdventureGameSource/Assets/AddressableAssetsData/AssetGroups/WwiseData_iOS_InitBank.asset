@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: WwiseData_iOS_InitBank
+  m_EditorClassIdentifier: 
+  m_GroupName: WwiseData_iOS_InitBank
+  m_GUID: c15900e4ebcf8bd488c69e1c174d1c90
+  m_SerializeEntries:
+  - m_GUID: 65198a65ba993d147a5ddfca6c46b76e
+    m_Address: Assets/WwiseData/Banks/iOS/Init.bnk
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 83057205c2a207a47a46e168913e29f8, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 1c5989956cac3c84fa8ecbf99a9d5cc1, type: 2}
+    - {fileID: 11400000, guid: 10e8d307551a2984d97ed3e5d32b53d1, type: 2}

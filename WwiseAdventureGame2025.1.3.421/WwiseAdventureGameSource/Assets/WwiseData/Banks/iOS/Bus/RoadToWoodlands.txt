@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	1479780851	RoadToWoodlands			\Default Work Unit\Main Audio Bus\World\AUX\Region_Woodlands\RoadToWoodlands	
+
+Effect plug-ins	ID	Name	Type				Notes
+	340577010	WAG_Exterior (Custom)	Wwise RoomVerb			
+

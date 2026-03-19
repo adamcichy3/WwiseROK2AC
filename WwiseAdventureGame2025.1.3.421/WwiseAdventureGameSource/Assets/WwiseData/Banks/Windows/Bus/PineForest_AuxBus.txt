@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	1425793891	PineForest_AuxBus			\Default Work Unit\Main Audio Bus\World\AUX\Region_PineForest\PineForest_AuxBus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	210348734	WAG_Exterior (Custom)	Wwise RoomVerb			
+

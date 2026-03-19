@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	918440440	Dungeon_DLC_CoinRoom			\Default Work Unit\Main Audio Bus\World\AUX\Region_Dungeon\Dungeon_DLC_CoinRoom	
+
+Effect plug-ins	ID	Name	Type				Notes
+	3868582268	WAG_DLC_Room	Wwise Convolution Reverb			Impulse response created by Pinguin ing.büro © 2010 Pinguin ing.büro.  All rights reserved. IR Pre-delay: 10ms 
+

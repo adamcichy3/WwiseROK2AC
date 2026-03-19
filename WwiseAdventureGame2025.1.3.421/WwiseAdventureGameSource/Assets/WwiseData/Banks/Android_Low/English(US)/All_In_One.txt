@@ -1,0 +1,943 @@
+Event	ID	Name			Wwise Object Path	Notes
+	3990952	Enemy_EvilCrawler_Hurt			\Enemies\EvilCrawler\Enemy_EvilCrawler_Hurt	
+	15662850	UI_Button_Up			\UI\Generic\UI_Button_Up	
+	18309885	UI_Button_Enter			\UI\Generic\UI_Button_Enter	
+	100151336	Ambient_Campfire_Stop			\Ambient\General\Ambient_Campfire_Stop	
+	120976108	Ambient_Torch			\Ambient\SoundBankSpecific\Ambient_Torch	
+	135068334	Blacksmith_DialogueLine_Q4b_01			\NPCs\Dialogue\Quest 4\Blacksmith_DialogueLine_Q4b_01	
+	156563189	UI_Button_Down			\UI\Generic\UI_Button_Down	
+	215992295	Player_Health			\Player\General\Player_Health	
+	433441283	Music_Enemies			\Music\General\Music_Enemies	
+	448719855	Destruction_Crystal_Destroy			\Destruction\RegionSpecific\Destruction_Crystal_Destroy	
+	452547817	Stop_All			\Default Work Unit\Stop_All	
+	504652456	Enemy_EvilSpitPlant_Charge			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_Charge	
+	509318909	Pickup_ItemType			\Player\General\Pickup_ItemType	
+	547945861	Object_Rune_Charge_Stop			\Objects\SoundBankSpecific\Object_Rune_Charge_Stop	
+	630311347	Object_ActivateKey_Failed			\Objects\SoundBankSpecific\Object_ActivateKey_Failed	
+	746676127	Music_ArcadeMachine_Stop			\Music\SoundBankSpecific\Music_ArcadeMachine_Stop	
+	750089663	UI_Menu_Teleport			\UI\Menu\UI_Menu_Teleport	
+	808171864	Ambient_Region_PineForest			\Ambient\SoundBankSpecific\Ambient_Region_PineForest	
+	808893336	UI_QuestRoll_Close			\UI\Quest Roll\UI_QuestRoll_Close	
+	812304580	Enemy_EvilSpitPlant_ShootLoop_Play			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_ShootLoop_Play	
+	844130829	Quest_CompleteCollection			\Quest\Quest_CompleteCollection	
+	863080752	Wwizard_DialogueLine_Q6_05			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_05	
+	863080753	Wwizard_DialogueLine_Q6_04			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_04	
+	863080756	Wwizard_DialogueLine_Q6_01			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_01	
+	863080758	Wwizard_DialogueLine_Q6_03			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_03	
+	863080759	Wwizard_DialogueLine_Q6_02			\NPCs\Dialogue\Quest 6\Wwizard_DialogueLine_Q6_02	
+	878619833	Wwizard_DialogueLine_Q5b_01			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_01	
+	878619834	Wwizard_DialogueLine_Q5b_02			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_02	
+	878619835	Wwizard_DialogueLine_Q5b_03			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_03	
+	878619836	Wwizard_DialogueLine_Q5b_04			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5b_04	
+	949395292	UI_QuestRoll_Open			\UI\Quest Roll\UI_QuestRoll_Open	
+	958722912	Blacksmith_DialogueLine_Q3b_04			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_04	
+	958722913	Blacksmith_DialogueLine_Q3b_05			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_05	
+	958722917	Blacksmith_DialogueLine_Q3b_01			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_01	
+	958722918	Blacksmith_DialogueLine_Q3b_02			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_02	
+	958722919	Blacksmith_DialogueLine_Q3b_03			\NPCs\Dialogue\Quest 3\Blacksmith_DialogueLine_Q3b_03	
+	1035173718	NPC_Wwizard_IdleGimmick_Poof			\Magic\General\NPC_Wwizard_IdleGimmick_Poof	
+	1042419433	Enemy_EvilSpitPlant_ShootBullet			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_ShootBullet	
+	1049266392	Ambient_Region_Woodlands			\Ambient\SoundBankSpecific\Ambient_Region_Woodlands	
+	1070022042	Enemy_EvilHead_Movement			\Enemies\EvilHead\Enemy_EvilHead_Movement	
+	1205412814	Ambient_Core_HorribleSound			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_HorribleSound	
+	1230192158	Magic_Blast_Impact			\Magic\SoundBankSpecific\Magic_Blast_Impact	
+	1258303199	Enemy_EvilCrawler_Death			\Enemies\EvilCrawler\Enemy_EvilCrawler_Death	
+	1293226255	Enemy_EvilSpitPlant_Hurt			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_Hurt	
+	1331382810	Ambient_Region_Cave			\Ambient\SoundBankSpecific\Ambient_Region_Cave	
+	1342629461	Ambient_Core_FinalReveal			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_FinalReveal	
+	1378810117	Ambient_Core_Shield_1			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_Shield_1	
+	1378810118	Ambient_Core_Shield_2			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_Shield_2	
+	1378810119	Ambient_Core_Shield_3			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_Shield_3	
+	1389069565	Ambient_Core_Shield_Destroyed			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_Shield_Destroyed	
+	1411895808	Wwizard_DialogueLine_Q8d_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_03	
+	1411895809	Wwizard_DialogueLine_Q8d_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_02	
+	1411895810	Wwizard_DialogueLine_Q8d_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8d_01	
+	1464993479	UI_Menu_Resume			\UI\Menu\UI_Menu_Resume	
+	1499503781	Object_ActivateKey_Success			\Objects\SoundBankSpecific\Object_ActivateKey_Success	
+	1499896846	Pickup_Coins			\Player\General\Pickup_Coins	
+	1532327793	Music_TitleScreen			\Music\SoundBankSpecific\Music_TitleScreen	
+	1603596380	Wwizard_DialogueLine_Q3a_10			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_10	
+	1615265847	Ambient_Core_Shield_Alive			\Ambient\SoundBankSpecific\Dungeon\Core\Ambient_Core_Shield_Alive	
+	1620373958	Wwizard_DialogueLine_Q3a_09			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_09	
+	1620373959	Wwizard_DialogueLine_Q3a_08			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_08	
+	1620373960	Wwizard_DialogueLine_Q3a_07			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_07	
+	1620373961	Wwizard_DialogueLine_Q3a_06			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_06	
+	1620373962	Wwizard_DialogueLine_Q3a_05			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_05	
+	1620373963	Wwizard_DialogueLine_Q3a_04			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_04	
+	1620373964	Wwizard_DialogueLine_Q3a_03			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_03	
+	1620373965	Wwizard_DialogueLine_Q3a_02			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_02	
+	1620373966	Wwizard_DialogueLine_Q3a_01			\NPCs\Dialogue\Quest 3\Wwizard_DialogueLine_Q3a_01	
+	1661129442	Ambient_WoodlandsElements			\Ambient\SoundBankSpecific\Ambient_WoodlandsElements	
+	1702412353	Enemy_EVilSpitPlant_Bullet_Impact			\Enemies\EvilSpitPlant\Enemy_EVilSpitPlant_Bullet_Impact	
+	1795559212	Object_Coin_Drop			\Objects\SoundBankSpecific\Object_Coin_Drop	
+	1817926999	Object_Rune_Charge_Play			\Objects\SoundBankSpecific\Object_Rune_Charge_Play	
+	1880981927	Enemy_EvilHead_SpawnerDestroy			\Enemies\EvilHead\Enemy_EvilHead_SpawnerDestroy	
+	1882971781	Music_Credits			\Music\SoundBankSpecific\Music_Credits	
+	1934835592	Ambient_Waterfall			\Ambient\SoundBankSpecific\Ambient_Waterfall	
+	1999886838	Destruction_Rock_Destroy			\Destruction\RegionSpecific\Destruction_Rock_Destroy	
+	2040456588	Wwizard_DialogueLine_Q8c_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_02	
+	2040456589	Wwizard_DialogueLine_Q8c_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_03	
+	2040456591	Wwizard_DialogueLine_Q8c_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8c_01	
+	2048928861	DLC_Ambient_Heaven			\Ambient\DLC\DLC_Ambient_Heaven	
+	2095238286	Destruction_Core_ShieldBreak			\Destruction\RegionSpecific\Destruction_Core_ShieldBreak	
+	2135810184	Enemy_EvilCrawler_Movement			\Enemies\EvilCrawler\Enemy_EvilCrawler_Movement	
+	2142579352	Wwizard_DialogueLine_Q8b_01			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_01	
+	2142579354	Wwizard_DialogueLine_Q8b_03			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_03	
+	2142579355	Wwizard_DialogueLine_Q8b_02			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_02	
+	2142579356	Wwizard_DialogueLine_Q8b_05			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_05	
+	2142579357	Wwizard_DialogueLine_Q8b_04			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_04	
+	2142579358	Wwizard_DialogueLine_Q8b_07			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_07	
+	2142579359	Wwizard_DialogueLine_Q8b_06			\NPCs\Dialogue\Quest 8\Wwizard_DialogueLine_Q8b_06	
+	2199611969	UI_Inventory_Open			\UI\Inventory\UI_Inventory_Open	
+	2208964750	Ambient_Windmill			\Ambient\SoundBankSpecific\Ambient_Windmill	
+	2258053876	Ambient_River			\Ambient\SoundBankSpecific\Ambient_River	
+	2276042689	Music_DungeonEnemyOnly			\Music\SoundBankSpecific\Music_DungeonEnemyOnly	
+	2278290679	UI_Inventory_Close			\UI\Inventory\UI_Inventory_Close	
+	2283357753	Enemy_EvilHead_Death			\Enemies\EvilHead\Enemy_EvilHead_Death	
+	2325560497	UI_Button_Exit			\UI\Generic\UI_Button_Exit	
+	2340191741	Enemy_EvilHead_Charge			\Enemies\EvilHead\Enemy_EvilHead_Charge	
+	2355650095	Ambient_Crystal_Hum			\Ambient\General\Ambient_Crystal_Hum	
+	2379298625	Door_DLCdoor_Open_Stop			\Objects\SoundBankSpecific\Door_DLCdoor_Open_Stop	
+	2391108228	NPC_Wwizard_Poof			\Magic\General\NPC_Wwizard_Poof	
+	2409105241	Music_ArcadeMachine_Play			\Music\SoundBankSpecific\Music_ArcadeMachine_Play	
+	2541270269	Destruction_VolcanicBoulder_Impact			\Destruction\RegionSpecific\Destruction_VolcanicBoulder_Impact	
+	2622476831	DLC_Button			\Ambient\DLC\DLC_Button	
+	2622623673	Door_TempleDoor_Open_Stop			\Objects\SoundBankSpecific\Door_TempleDoor_Open_Stop	
+	2637251965	Magic_Blast			\Magic\SoundBankSpecific\Magic_Blast	
+	2644063196	Ambient_WaterDrop			\Ambient\SoundBankSpecific\Ambient_WaterDrop	
+	2681420560	Stinger_GetWeapon			\Music\General\Stinger_GetWeapon	
+	2689787085	Magic_Stop			\Magic\SoundBankSpecific\Magic_Stop	
+	2752753183	Ambient_Region_Village			\Ambient\SoundBankSpecific\Ambient_Region_Village	
+	2758258135	Enemy_EvilHead_Bite			\Enemies\EvilHead\Enemy_EvilHead_Bite	
+	2760797504	Wwizard_DialogueLine_Q8a_04			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_04	
+	2760797505	Wwizard_DialogueLine_Q8a_05			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_05	
+	2760797506	Wwizard_DialogueLine_Q8a_06			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_06	
+	2760797509	Wwizard_DialogueLine_Q8a_01			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_01	
+	2760797510	Wwizard_DialogueLine_Q8a_02			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_02	
+	2760797511	Wwizard_DialogueLine_Q8a_03			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q8a_03	
+	2792117052	UI_QuestRoll_Hide			\UI\Quest Roll\UI_QuestRoll_Hide	
+	2857761532	NPC_Wwizard_StaffOnGround			\NPCs\NPC_Wwizard_StaffOnGround	
+	2874568351	DLC_Cannon_Shot			\Ambient\DLC\DLC_Cannon_Shot	
+	2892293322	Enemy_EvilSpitPlant_Death			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_Death	
+	2929281576	Wwizard_DialogueLine_Q7_02			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q7_02	
+	2929281577	Wwizard_DialogueLine_Q7_03			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q7_03	
+	2929281579	Wwizard_DialogueLine_Q7_01			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q7_01	
+	2929281582	Wwizard_DialogueLine_Q7_04			\NPCs\Dialogue\Quest 7\Wwizard_DialogueLine_Q7_04	
+	2934374888	Wwizard_DialogueLine_Q5a_05			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_05	
+	2934374889	Wwizard_DialogueLine_Q5a_04			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_04	
+	2934374890	Wwizard_DialogueLine_Q5a_07			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_07	
+	2934374891	Wwizard_DialogueLine_Q5a_06			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_06	
+	2934374892	Wwizard_DialogueLine_Q5a_01			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_01	
+	2934374894	Wwizard_DialogueLine_Q5a_03			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_03	
+	2934374895	Wwizard_DialogueLine_Q5a_02			\NPCs\Dialogue\Quest 5\Wwizard_DialogueLine_Q5a_02	
+	3012415428	Pickup_WeaponType			\Player\General\Pickup_WeaponType	
+	3083087645	Player_Death			\Player\General\Player_Death	
+	3091829992	Wwizard_DialogueLine_Q2_3			\NPCs\Dialogue\Quest 2\Wwizard_DialogueLine_Q2_3	
+	3091829993	Wwizard_DialogueLine_Q2_2			\NPCs\Dialogue\Quest 2\Wwizard_DialogueLine_Q2_2	
+	3091829994	Wwizard_DialogueLine_Q2_1			\NPCs\Dialogue\Quest 2\Wwizard_DialogueLine_Q2_1	
+	3210335081	Wwizard_DialogueLine_Q4a_01			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_01	
+	3210335082	Wwizard_DialogueLine_Q4a_02			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_02	
+	3210335083	Wwizard_DialogueLine_Q4a_03			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_03	
+	3210335084	Wwizard_DialogueLine_Q4a_04			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_04	
+	3210335085	Wwizard_DialogueLine_Q4a_05			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_05	
+	3210335086	Wwizard_DialogueLine_Q4a_06			\NPCs\Dialogue\Quest 4\Wwizard_DialogueLine_Q4a_06	
+	3237189652	UI_Menu_Pause			\UI\Menu\UI_Menu_Pause	
+	3240473869	Quest_Complete			\Quest\Quest_Complete	
+	3250765487	Destruction_Core_Explosion			\Destruction\RegionSpecific\Destruction_Core_Explosion	
+	3260075118	Enemy_EvilHead_Hover_Play			\Enemies\EvilHead\Enemy_EvilHead_Hover_Play	
+	3324372356	Enemy_EVilSpitPlant_Bullet_NoImpact			\Enemies\EvilSpitPlant\Enemy_EVilSpitPlant_Bullet_NoImpact	
+	3373889173	Magic_Charge			\Magic\General\Magic_Charge	
+	3408705206	Ambient_Region_Desert			\Ambient\SoundBankSpecific\Ambient_Region_Desert	
+	3474566310	UI_Menu_Select			\UI\Menu\UI_Menu_Select	
+	3492604883	Door_TempleDoor_Open_Play			\Objects\SoundBankSpecific\Door_TempleDoor_Open_Play	
+	3556635307	Door_DLCdoor_Open_Play			\Objects\SoundBankSpecific\Door_DLCdoor_Open_Play	
+	3580182562	Enemy_EvilCrawler_Explode			\Enemies\EvilCrawler\Enemy_EvilCrawler_Explode	
+	3584751806	Enemy_EvilSpitPlant_ShootLoop_Stop			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_ShootLoop_Stop	
+	3621593767	Enemy_EvilCrawler_Eat			\Enemies\EvilCrawler\Enemy_EvilCrawler_Eat	
+	3664581270	Ambient_Campfire_Play			\Ambient\General\Ambient_Campfire_Play	
+	3695342915	Player_WeaponImpact			\Player\General\Player_WeaponImpact	
+	3699139167	UI_QuestRoll_Show			\UI\Quest Roll\UI_QuestRoll_Show	
+	3741135221	Music_Region			\Music\General\Music_Region	
+	3749307760	UI_Inventory_Roll			\UI\Inventory\UI_Inventory_Roll	
+	3808743129	Player_WeaponSwing			\Player\General\Player_WeaponSwing	
+	3842195348	Player_Hurt_Vox			\Player\General\Player_Hurt_Vox	
+	3894226844	Blacksmith_InfiniteLoop			\NPCs\Dialogue\Blacksmith_InfiniteLoop	
+	3999192250	Enemy_EvilHead_Hurt			\Enemies\EvilHead\Enemy_EvilHead_Hurt	
+	4037905639	Enemy_EvilHead_Telegraph			\Enemies\EvilHead\Enemy_EvilHead_Telegraph	
+	4077685701	Ambient_Region_Dungeon			\Ambient\SoundBankSpecific\Ambient_Region_Dungeon	
+	4129842532	Enemy_EvilSpitPlant_Death_Headfall			\Enemies\EvilSpitPlant\Enemy_EvilSpitPlant_Death_Headfall	
+	4165450549	Wwizard_DialogueLine_Q1_1			\NPCs\Dialogue\Quest 1\Wwizard_DialogueLine_Q1_1	
+	4165450550	Wwizard_DialogueLine_Q1_2			\NPCs\Dialogue\Quest 1\Wwizard_DialogueLine_Q1_2	
+	4165450551	Wwizard_DialogueLine_Q1_3			\NPCs\Dialogue\Quest 1\Wwizard_DialogueLine_Q1_3	
+	4254124015	Destruction_Container			\Destruction\General\Destruction_Container	
+	4261614160	Enemy_EvilHead_Hover_Stop			\Enemies\EvilHead\Enemy_EvilHead_Hover_Stop	
+	4275106484	Ambient_Lava			\Ambient\SoundBankSpecific\Dungeon\Ambient_Lava	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3219147252	DayOrNight			\General\DayOrNight	
+	3251833556	Player_Weapon_Type			\Player\Player_Weapon_Type	
+	3616336268	Player_Pickup_Type			\Player\Player_Pickup_Type	
+	3639591801	Player_Pickup_ItemType			\Player\Player_Pickup_ItemType	
+	3917897988	Distance_to_Player			\General\Distance_to_Player	
+	4064446173	Surface_Type			\General\Surface_Type	
+
+Switch	ID	Name	Switch Group			Notes
+	311764537	Day	DayOrNight			
+	1011622525	Night	DayOrNight			
+	490825222	PickAxe	Player_Weapon_Type			
+	703486095	Hammer	Player_Weapon_Type			
+	765201635	Axe	Player_Weapon_Type			
+	2454616260	Sword	Player_Weapon_Type			
+	3732162827	Dagger	Player_Weapon_Type			
+	1222624712	Item	Player_Pickup_Type			
+	3893417221	Weapon	Player_Pickup_Type			
+	632653906	PineCone	Player_Pickup_ItemType			
+	1183067778	Key	Player_Pickup_ItemType			
+	1761501022	Book	Player_Pickup_ItemType			
+	1941802987	Mushroom	Player_Pickup_ItemType			
+	2416868231	CrystalShard	Player_Pickup_ItemType			
+	2979801095	EvilEssence	Player_Pickup_ItemType			
+	3062523257	Misc	Player_Pickup_ItemType			
+	1183803292	Far	Distance_to_Player			
+	1451272583	Close	Distance_to_Player			
+	2849147824	Medium	Distance_to_Player			
+	286660663	Rubble	Surface_Type			
+	389757836	Agent	Surface_Type			
+	442447909	Barrel	Surface_Type			
+	582824249	Leaves	Surface_Type			
+	803837735	Sand	Surface_Type			
+	1216965916	Stone	Surface_Type			
+	1647104456	Enemy_EvilCrawler	Surface_Type			
+	2058049674	Wood	Surface_Type			
+	2195636714	Dirt	Surface_Type			
+	2473969246	Metal	Surface_Type			
+	2654748154	Water	Surface_Type			
+	3065846598	Enemy_EvilHead	Surface_Type			
+	3098439042	Crate	Surface_Type			
+	3276966729	Enemy_EvilSpitPlant	Surface_Type			
+	3444057113	Crystal	Surface_Type			
+	4248645337	Grass	Surface_Type			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	326723740	MagicZone			\MusicStates\MagicZone	
+	2106907484	Music_Regions			\MusicStates\Music_Regions	
+	2333396925	Combo			\Player\Combo	
+	3190472332	Effects_LateReverb			\Default Work Unit\Effects_LateReverb	
+	3556213387	SpatialAudio			\Default Work Unit\SpatialAudio	
+	4257092447	VoiceAttenuation			\Default Work Unit\VoiceAttenuation	
+
+State	ID	Name	State Group			Notes
+	748895195	None	MagicZone			
+	975018643	MZ1_OutsideHouse	MagicZone			
+	3530070619	MZ2_InsideHouse	MagicZone			
+	608898761	Dungeon	Music_Regions			
+	748895195	None	Music_Regions			
+	1421251628	Woodlands	Music_Regions			
+	1850388778	Desert	Music_Regions			
+	3132368115	WwizardHouse	Music_Regions			
+	3160623154	Silent	Music_Regions			
+	3424056949	Nowhere	Music_Regions			
+	3945572659	Village	Music_Regions			
+	4122393694	Cave	Music_Regions			
+	748895195	None	Combo			
+	1736510753	RightSwing	Combo			
+	2398785008	LeftSwing	Combo			
+	2416766296	TopSwing	Combo			
+	748895195	None	Effects_LateReverb			
+	768281003	Disable	Effects_LateReverb			When no LateReverb should be applied. 
+	2256756024	Enable	Effects_LateReverb			When no LateReverb should be applied.  * When setting the State level, make sure not to set it to the specific value set in the e.g. RoomVerb, but instead to how much more / less compared to the old value it should be. So if Reverb Level parameter is -27, set the state 'Enable' to 0, not -27.
+	748895195	None	SpatialAudio			
+	3248502869	Disabled	SpatialAudio			
+	4174102348	Enabled	SpatialAudio			
+	748895195	None	VoiceAttenuation			
+	930712164	Off	VoiceAttenuation			
+	1651971902	On	VoiceAttenuation			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	129	MIDI note velocity			\MIDI note velocity	
+	207908541	Time_of_Day			\Ambient\Time_of_Day	
+	215992295	Player_Health			\Player\Player_Health	
+	500836401	Quest_Progress			\Gameplay\Quest_Progress	
+	691349574	Enemy_Music_EvilHead			\Enemies\Enemy_Music_EvilHead	
+	762020526	Distance_to_Camera			\Generic\Distance_to_Camera	
+	1124499852	DopplerEffect			\Generic\DopplerEffect	
+	1744050084	Magic_ChargeIntensity			\Magic\Magic_ChargeIntensity	
+	1756231317	InMenu_LowPass			\Gameplay\InMenu_LowPass	
+	2149718692	Destruction_Level			\Objects\Destruction_Level	
+	2322571464	Enemy_Music_EvilCrawler			\Enemies\Enemy_Music_EvilCrawler	
+	2471758783	Player_MovementSpeed			\Player\Player_MovementSpeed	
+	2947261878	Game_TimeSpeed			\Gameplay\Game_TimeSpeed	
+	3046587051	Enemy_EvilHead_MovementSpeed			\Enemies\Enemy_EvilHead_MovementSpeed	
+	3481128293	Enemy_Music_EviSpitPlant			\Enemies\Enemy_Music_EviSpitPlant	
+	3588190939	Music_EnemyTheme_Volume			\Gameplay\Music_EnemyTheme_Volume	
+	3717648145	Listener_Cone			\Generic\Listener_Cone	
+	3717892141	CombatLevel			\Enemies\CombatLevel	
+
+Modulator LFO	ID	Name			Wwise Object Path	Notes
+	185131821	Modulator LFO (Custom)				
+	397902884	Modulator LFO (Custom)				
+	856353238	Modulator LFO (Custom)				
+
+Modulator Envelope	ID	Name			Wwise Object Path	Notes
+	26088899	Modulator Envelope_MIDI_Output_Volume (Custom)				
+	47269649	Modulator Envelope_MIDI_Output_Volume			\MIDI_Envelopes\Modulator Envelope_MIDI_Output_Volume	
+	105831254	Modulator Envelope_MIDI_Output_Volume (Custom)				
+	360368708	Modulator Envelope (Custom)				
+	634959200	Modulator Envelope_MIDI_Output_Volume (Custom)				
+
+Modulator Time	ID	Name			Wwise Object Path	Notes
+	1014663428	Modulator Time (Custom)				
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	780938204	Music_QuestComplete			\Default Work Unit\Music_QuestComplete	
+	1870078530	Adventuress_Death			\Default Work Unit\Adventuress_Death	
+	2029038382	Music_GetItem			\Default Work Unit\Music_GetItem	
+	3921957830	Music_EnemyTheme			\Default Work Unit\Music_EnemyTheme	
+
+Effect plug-ins	ID	Name	Type				Notes
+	4496003	Dirty_Washing_Machine	Wwise RoomVerb			
+	48620415	Have_U_Ever_Been_Outside	Wwise RoomVerb			
+	59662939	Dialog_Too_Quiet	Wwise Compressor			
+	86245554	Attack_Remover	Wwise Compressor			
+	109045632	Vibrato	Wwise Flanger			
+	125812960	WAG_PitchShift_SlowMotionMode	Wwise Pitch Shifter			
+	131511410	Let_The_Power_Fall	Wwise Stereo Delay			
+	136714882	_500ms_Per_Hour	Wwise Stereo Delay			
+	145028528	Static_Sibilance_Remover_Female	Wwise Parametric EQ			
+	176439046	Caught_in_a_loop	Wwise Stereo Delay			
+	199095971	Dialog_Through_AC_Vents	Wwise Parametric EQ			
+	384632663	WAG_Dungeon_Core	Wwise RoomVerb			
+	385945448	WAG_Music	Wwise RoomVerb			
+	389252396	Next_Room	Wwise Parametric EQ			
+	400317747	Hall_Large_TooBright	Wwise RoomVerb			
+	415841907	Space_Garage	Wwise RoomVerb			
+	418265525	Gentle_Program_Compressor_Minus_14dB_RMS	Wwise Compressor			
+	484890516	Church_Small_Wood	Wwise RoomVerb			
+	506891147	Plate_Small	Wwise RoomVerb			
+	535667444	Bathroom1	Wwise Matrix Reverb			
+	654807232	Chipmunk	Wwise Pitch Shifter			
+	701863527	Inside_My_Head	Wwise RoomVerb			
+	702543456	Tunnel1	Wwise Matrix Reverb			
+	776837744	Born_In_1950	Wwise Parametric EQ			
+	785024900	WAG_Questing_PitchShift (Custom)	Wwise Pitch Shifter			
+	819943492	Fear_no_Evil	Wwise Harmonizer			
+	863110902	WAG_Lava_EQ	Wwise Parametric EQ			
+	880395932	Headphones	Mastering Suite			
+	927250686	Rhythmic_Talk	Wwise Tremolo			
+	930712164	Off	Mastering Suite			
+	949863463	Many_Even_Harm_Notches	Wwise Flanger			
+	992902880	Small_Tiled_Room1	Wwise Matrix Reverb			
+	1008402193	Low_Pass_20KHz	Wwise Parametric EQ			
+	1110677034	Underwater_Echoes	Wwise Stereo Delay			
+	1125262053	Blue_Distant_Echoes	Wwise Stereo Delay			
+	1144018367	Plate_Large	Wwise RoomVerb			
+	1159390747	Room_Medium_Tiled	Wwise RoomVerb			
+	1182561210	Cut_3dB_10KHz	Wwise Parametric EQ			
+	1198215643	Boomerang	Wwise Tremolo			
+	1203617187	Machine_Gun_Hangar	Wwise RoomVerb			
+	1232017842	LR_Slap_with_CrossFeed	Wwise Stereo Delay			
+	1237275451	Octave_Up	Wwise Pitch Shifter			
+	1242019057	WAG_SideChainArcade	Wwise Meter			
+	1252796875	Light_Expander	Wwise Expander			
+	1291433344	Bass	Wwise Flanger			
+	1293178626	In_My_Car	Wwise Parametric EQ			
+	1305889293	WAG_SideChainStinger	Wwise Meter			
+	1396549701	SoundBar	Mastering Suite			
+	1416967478	All_Buttons_IN	Wwise Compressor			
+	1431209347	One_Tap_One_Second	Wwise Delay			
+	1431265797	Monsterize	Wwise Pitch Shifter			
+	1443902288	_1_Second_Delay	Wwise Stereo Delay			
+	1459522457	Brick_Wall_Minus_1dB_Peak_Fast_Release	Wwise Peak Limiter			
+	1520064353	Hall_Medium_Bright	Wwise RoomVerb			
+	1568083719	TV	Mastering Suite			
+	1588715066	Echoes_Linear	Wwise Delay			
+	1590660382	Nearly_Forever	Wwise Delay			
+	1655770832	High_Freq_Cut_11	Wwise Parametric EQ			
+	1655770833	High_Freq_Cut_10	Wwise Parametric EQ			
+	1674078407	Chorus_Like	Wwise Flanger			
+	1675424737	Extreme_Limiting_1	Wwise Peak Limiter			
+	1675424738	Extreme_Limiting_2	Wwise Peak Limiter			
+	1675424739	Extreme_Limiting_3	Wwise Peak Limiter			
+	1706684651	Plate_Medium	Wwise RoomVerb			
+	1711423976	Many_Odd_Harm_Notches	Wwise Flanger			
+	1735130781	Aliasing	Wwise Tremolo			
+	1759944409	Cut_3dB_100Hz	Wwise Parametric EQ			
+	1783154876	WAG_Cave	Wwise RoomVerb			
+	1863245162	Noise_Gate_Slow_Attack	Wwise Expander			
+	1866712626	High_Freq_Cut_8	Wwise Parametric EQ			
+	1866712627	High_Freq_Cut_9	Wwise Parametric EQ			
+	1866712632	High_Freq_Cut_2	Wwise Parametric EQ			
+	1866712633	High_Freq_Cut_3	Wwise Parametric EQ			
+	1866712635	High_Freq_Cut_1	Wwise Parametric EQ			
+	1866712636	High_Freq_Cut_6	Wwise Parametric EQ			
+	1866712637	High_Freq_Cut_7	Wwise Parametric EQ			
+	1866712638	High_Freq_Cut_4	Wwise Parametric EQ			
+	1866712639	High_Freq_Cut_5	Wwise Parametric EQ			
+	1883259540	WAG_PineForest_Hut	Wwise Matrix Reverb			
+	1904434771	Medium_Room1	Wwise Matrix Reverb			
+	1937843064	WAG_Desert	Wwise Convolution Reverb			
+	1976939195	Deep	Wwise Flanger			
+	1990128658	Room_Medium	Wwise RoomVerb			
+	2038996943	Plate_Sizzle	Wwise RoomVerb			
+	2080872166	Brick_Wall_Minus_6dB_Peak_Fast_Release	Wwise Peak Limiter			
+	2098638826	Underground_Parking1	Wwise Matrix Reverb			
+	2135883084	Nasty_Radio	Wwise Peak Limiter			
+	2171127646	Hall_Conversation	Wwise RoomVerb			
+	2171939413	Dialog_Leveler_Hard	Wwise Compressor			
+	2180422931	One_Tap_Quarter_Second	Wwise Delay			
+	2202047219	Few_Even_Notches	Wwise Flanger			
+	2230265344	Very_Bad_Connection	Wwise Tremolo			
+	2258521792	Brick_Wall_Minus_1dB_Peak_Slow_Release	Wwise Peak Limiter			
+	2265839006	Not_A_Yellow_Submarine	Wwise RoomVerb			
+	2301880513	Many_Even_Harm_Peaks	Wwise Flanger			
+	2373712977	WAG_Enemy_EvilHead_MovementSpeed	Wwise Tremolo			
+	2394809124	Very_Slow_Modulation	Wwise Tremolo			
+	2439616960	WAG_Dungeon_Entrance	Wwise RoomVerb			
+	2444352864	NightMode	Mastering Suite			
+	2513915904	Hall_Large	Wwise RoomVerb			
+	2539557199	Treble	Wwise Flanger			
+	2545004126	Wwise_Reflect	Wwise Reflect			
+	2547645744	Boost_3dB_100Hz	Wwise Parametric EQ			
+	2568359573	Secret_message	Wwise Harmonizer			
+	2648499661	Hall_Medium_Dark	Wwise RoomVerb			
+	2652646462	Dialog_Leveler_Soft	Wwise Compressor			
+	2653529179	Three_Voices	Wwise Harmonizer			
+	2656259783	PA_Announcement1	Wwise Matrix Reverb			
+	2662085913	Large_Church1	Wwise Matrix Reverb			
+	2667647788	Single_Band_1Khz_Wide	Wwise Parametric EQ			
+	2755291684	Pumping_and_Breathing_1	Wwise Compressor			
+	2755291686	Pumping_and_Breathing_3	Wwise Compressor			
+	2755291687	Pumping_and_Breathing_2	Wwise Compressor			
+	2781261543	Brick_Wall_Minus_6dB_Peak_Slow_Release	Wwise Peak Limiter			
+	2805769450	Special_Effect_1	Wwise Flanger			
+	2839397017	Noise_Gate	Wwise Expander			
+	2849147824	Medium	Wwise RoomVerb			
+	2891462749	Room_Medium_High_Absorbtion	Wwise RoomVerb			
+	2900412812	Robotic_Trash	Wwise RoomVerb			
+	2943711428	MicrophoneMeter	Wwise Meter			
+	2945072214	My_Closet	Wwise RoomVerb			
+	2949243095	Hall_Small_Bright	Wwise RoomVerb			
+	2952825346	Dual_Filters_Radio_Comm	Wwise Parametric EQ			
+	2995775460	Room_Small	Wwise RoomVerb			
+	2998002419	Boost_3dB_10KHz	Wwise Parametric EQ			
+	3013737254	Bass_Remover_8	Wwise Parametric EQ			
+	3013737255	Bass_Remover_9	Wwise Parametric EQ			
+	3013737256	Bass_Remover_6	Wwise Parametric EQ			
+	3013737257	Bass_Remover_7	Wwise Parametric EQ			
+	3013737258	Bass_Remover_4	Wwise Parametric EQ			
+	3013737259	Bass_Remover_5	Wwise Parametric EQ			
+	3013737260	Bass_Remover_2	Wwise Parametric EQ			
+	3013737261	Bass_Remover_3	Wwise Parametric EQ			
+	3013737263	Bass_Remover_1	Wwise Parametric EQ			
+	3025917178	Standard	Wwise Flanger			
+	3036946058	Inside_Your_Head	Wwise RoomVerb			
+	3043085106	High_Impact	Wwise Compressor			
+	3157398371	Few_Odd_Harm_Notches	Wwise Flanger			
+	3209444191	Static_Sibilance_Remover_Male	Wwise Parametric EQ			
+	3216246379	Space_Dreaming	Wwise RoomVerb			
+	3250156175	Say_what	Wwise Tremolo			
+	3290519051	Aluminium_Tank	Wwise RoomVerb			
+	3314745089	WAG_ReflectSettings	Wwise Reflect			
+	3332138788	Few_Even_Harm_Peaks	Wwise Flanger			
+	3354577677	Fast_LF_Tremolo	Wwise Tremolo			
+	3395979371	Straight_Delay	Wwise Stereo Delay			
+	3407225994	Phone_Booth	Wwise RoomVerb			
+	3442768367	Hall_Large_Dark	Wwise RoomVerb			
+	3451596814	Hall_Medium	Wwise RoomVerb			
+	3487820010	One_Tap_Half_Second	Wwise Delay			
+	3491912472	Club_Music_Distant_02	Wwise Parametric EQ			
+	3491912473	Club_Music_Distant_03	Wwise Parametric EQ			
+	3491912475	Club_Music_Distant_01	Wwise Parametric EQ			
+	3491912478	Club_Music_Distant_04	Wwise Parametric EQ			
+	3497757918	Fast_LF_Tremolo_No_Smoothing	Wwise Tremolo			
+	3546444380	Big_Garage1	Wwise Matrix Reverb			
+	3559982155	Hall_Stop_Screaming	Wwise RoomVerb			
+	3563901164	Halfway_There	Wwise Tremolo			
+	3604890626	High_Pass_60Hz	Wwise Parametric EQ			
+	3614057183	_1_Frame_Delay	Wwise Stereo Delay			
+	3655524903	Wwise_Reflect_Simplified	Wwise Reflect			
+	3673681183	Large_Bright_Chamber1	Wwise Matrix Reverb			
+	3701691487	Hall_Large_Bright	Wwise RoomVerb			
+	3795831770	WAG_Questing_PitchShift	Wwise Pitch Shifter			
+	3796564934	Hard_Knee_Minus_3dB_RMS	Wwise Compressor			
+	3851006675	Secret_message_Distant	Wwise Harmonizer			
+	3868582268	WAG_DLC_Room	Wwise Convolution Reverb			Impulse response created by Pinguin ing.büro © 2010 Pinguin ing.büro.  All rights reserved. IR Pre-delay: 10ms 
+	3900114836	Metal_Hangar	Wwise RoomVerb			
+	3948262040	Octave_Down	Wwise Pitch Shifter			
+	4113267698	Hall_Guns	Wwise RoomVerb			
+	4131355637	HomeCinema	Mastering Suite			
+	4136714357	Few_Odd_Harm_Peaks	Wwise Flanger			
+	4143868620	Bass_Remover_11	Wwise Parametric EQ			
+	4143868621	Bass_Remover_10	Wwise Parametric EQ			
+	4185773483	Dual_Filters_Reset	Wwise Parametric EQ			
+	4190220820	Voice_CenterOnly_Lowered	Wwise Pitch Shifter			
+	4202347640	Repeat_after_me	Wwise Harmonizer			
+	4212217734	Personnel_Advisor	Wwise Stereo Delay			
+	4236290354	Many_Odd_Harm_Peaks	Wwise Flanger			
+	4237026282	WAG_Room_Large	Wwise RoomVerb			
+	4239446561	Dual_Filters_Narrow_Bandwidth	Wwise Parametric EQ			
+	4259739631	WAG_Music_EnemyThemeMeter	Wwise Meter			
+	4269441574	Heavy_Metal	Wwise Flanger			
+	4286906788	Gentle_Program_Compressor_Minus_20dB_RMS	Wwise Compressor			
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	52615721	Wwise Synth One	Wwise Synth One		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\DLC\WAG_Button\Wwise Synth One	
+	79502778	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_crickets\Silence\Wwise Silence	
+	144235066	SoundSeed Wind	SoundSeed Air Wind		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Charge\magic_charge_wind\SoundSeed Wind	
+	274189149	Wwise Synth One_Square_01	Wwise Synth One		\Containers\Default Work Unit\Non_World\Instruments\Arcade Machine\Synth_Square_01\Wwise Synth One_Square_01	
+	279318901	SoundSeed Woosh	SoundSeed Air Woosh		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Type\Weapon_Swing_Dagger\SoundSeed Woosh	Woosh intended for Dagger
+	332159559	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_birds\Silence\Wwise Silence	
+	340076572	SoundSeed Woosh	SoundSeed Air Woosh		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Type\Weapon_Swing_Sword\SoundSeed Woosh	Woosh intended for Sword
+	379941640	SoundSeed Woosh	SoundSeed Air Woosh		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Type\Weapon_Swing_Axe\SoundSeed Woosh	Woosh intended for Axe
+	380065115	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_frog\Silence\Wwise Silence	
+	393638398	SoundSeed Woosh	SoundSeed Air Woosh		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Type\Weapon_Swing_Pickaxe\SoundSeed Woosh	Woosh intended for Axe
+	637350807	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_owl\Silence\Wwise Silence	
+	717069159	Wwise Synth One_Drums	Wwise Synth One		\Containers\Default Work Unit\Non_World\Instruments\Arcade Machine\Synth_Drums\Wwise Synth One_Drums	
+	717943813	Wwise Synth One_Bass	Wwise Synth One		\Containers\Default Work Unit\Non_World\Instruments\Arcade Machine\Synth_Bass\Wwise Synth One_Bass	
+	736681753	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Bullet_NoImpact\EvilSpitPlant_Silence\Wwise Silence	
+	776592709	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_terror\Silence\Wwise Silence	
+	825078784	SoundSeed Woosh	SoundSeed Air Woosh		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Type\Weapon_Swing_Hammer\SoundSeed Woosh	Woosh intended for Axe
+	848453932	Tone Generator	Wwise Tone Generator		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_ShieldBreak_Motion\Tone Generator	
+	944426266	Wwise Silence	Wwise Silence		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_fauna\Silence\Wwise Silence	
+	1057826510	Wwise Synth One_Square_02	Wwise Synth One		\Containers\Default Work Unit\Non_World\Instruments\Arcade Machine\Synth_Square_02\Wwise Synth One_Square_02	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	7478884	Adventuress_damaged_03	.cache\BA\{BABCF5E4-E7CD-BB15-4D7C-AFDAF990BF86}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_03		1394
+	15988685	PinkShield_Impact_01	.cache\B2\{B2064925-957C-3FCD-AB7C-B1FC1891FCB7}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact\PinkShield_Impact_01		30995
+	18622617	BAS_Evil_SpitPlant_Hurt_02	.cache\52\{5237C9F3-093E-D540-43E9-59126E008138}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Hurt\BAS_Evil_SpitPlant_Hurt_02		8917
+	21340349	Pickup_Coin_04	.cache\7B\{7B3E16B5-63D4-3ECD-BC1A-4694B06D58E0}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_Coins\Pickup_Coin_04		7138
+	21620910	Dungeon_Strings_Ostinato	.cache\CE\{CEFA9A27-0D00-BBF8-50B2-E0F5D13C7FD2}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Ostinato		15794
+	24304843	Adventuress_damaged_13	.cache\30\{305535D7-624E-5989-20C6-289882AE9EF4}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_13		2941
+	25679830	DLC_ActivateKey_Success	.cache\7C\{7C8B0262-0721-C8F5-1B36-A4909E060AF1}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\DLC_Key\DLC_ActivateKey_Success		13032
+	26692395	EvilSpitPlant_ImpactPlayer_01	.cache\BA\{BA7EA2E1-2181-ED4F-E875-A76E3F3AE4AE}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Bullet_Impact\EvilSpitPlant_ImpactPlayer_01		9007
+	27824897	Quest_Complete	.cache\D7\{D7CDC288-9815-C1B4-7CD0-AFFFBE0E04E5}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Questing\Quest_Complete		10440
+	31470392	Get Weapon	.cache\98\{981D572D-92A8-2398-A200-FE08237BFA22}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Questing\Get Weapon		23740
+	38322136	EvilSpitPlant_Shoot_01	.cache\CD\{CD756A26-D2B6-CB28-8E95-ABA386EA3770}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Shoot\EvilSpitPlant_Shoot_01		14786
+	39706661	Impact_Axe_Leaves	.cache\5D\{5DB62910-CB42-BDD9-6C85-2F7B95C282F7}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Leaves\Impact_Axe_Leaves		4549
+	51080236	Dungeon_BigPno	.cache\CF\{CF9096B8-637B-E34D-7A52-1BC7249A73B6}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_BigPno		15157
+	51105901	Wwizard_StaffOnGround	.cache\95\{95722767-DED6-6D1E-9A92-F1DB5ABA7294}.wem		\Containers\Default Work Unit\World\NPCs\QuestGivers\Wwizard Misc\Wwizard_StaffOnGround		2533
+	52673629	Impact_Dagger_Dirt	.cache\EC\{EC747DAB-4E08-294D-171C-DB233D0260A1}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Dirt\Impact_Dagger_Dirt		2545
+	54157530	Core_Shield_Impact_Hammer	.cache\63\{63341F68-B6B4-B941-23EA-94D6CA107654}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact_Hammer		20632
+	60150315	EvilHead_Bite_02	.cache\82\{825F4E5A-B785-6984-D756-C3E2C47DC13B}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Bite\EvilHead_Bite_02		7865
+	60580651	EvilHead_Hurt_01	.cache\D3\{D3E26EEF-DDCE-ACF4-65B7-D839DD427898}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Hurt\EvilHead_Hurt_01		6240
+	61321815	EvilSpitPlant_Shoot_LP_01	.cache\20\{20BEA843-9B01-7478-3DB3-6FB2C46EDFAE}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Shoot_Loop\EvilSpitPlant_Shoot_LP_01		37794
+	61633704	Music_NightTime_Woodlands	.cache\1F\{1F67C797-0E37-9AE6-5B84-D40695BCBEA3}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Night\Woodlands_Night_Mix\Music_NightTime_Woodlands		15411
+	62513828	Dungeon_Strings_Sitar	.cache\91\{91971E05-49F8-C22E-3815-DA31C92DC002}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Sitar		16103
+	69206909	Impact_Sword_Leaves	.cache\54\{54BA3263-6451-C925-4FA6-5E92A433ACD2}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Leaves\Impact_Sword_Leaves\Impact_Sword_Leaves		6818
+	70306256	Impact_Axe_Dirt	.cache\9A\{9A1C2C1B-5F28-3A66-D0BB-115530D07A0A}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Dirt\Impact_Axe_Dirt		3528
+	71905540	Heartbeat_Lub2	.cache\E7\{E7D66F13-ABB5-6BC9-EB63-9EC5F9682295}.wem		\Containers\Default Work Unit\World\Player\Player\Health\HeartBeat\HeartBeat\Heartbeat_Lub\Heartbeat_Lub2		650
+	73574320	Ambient_DLC_Cannon	.cache\CA\{CAA16878-F913-9DAA-9788-470EFFE251B4}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\DLC\Cannon_Shot\Ambient_DLC_Cannon		1580
+	76336562	CoinRoom_End	.cache\BB\{BB0A434B-D754-9C9F-8EDC-F65A0724F727}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Doors\CoinRoom_End		21381
+	77938166	waterdrop_04	.cache\54\{541619EA-E9D3-0FFC-068A-CB898AFF036D}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterdrops\waterdrop_04		2515
+	79468423	BAS_Evil_SpitPlant_Hurt_03	.cache\DF\{DF9486F7-D142-84DC-C8E2-F38BB353F008}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Hurt\BAS_Evil_SpitPlant_Hurt_03		9424
+	82713964	Rune_Charge_LP	.cache\29\{29F8B3A9-498F-8C92-80EF-09A5E23C59C1}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_LP		35154
+	82985248	EvilHead_Hover_LP	.cache\FF\{FF07BD90-2F30-D464-0A41-9542B534D445}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Hover_LP		12223
+	84543241	Ambient_Day_Element_01_02	.cache\89\{89346145-D29C-DBA5-FD0D-3CD48C5AB5EA}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_fauna\Ambient_Day_Element_01_02	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	8152
+	86058953	Pickup_Coin_01	.cache\A3\{A3440B6E-EF38-8BDF-6DD9-FC345CDA7821}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_Coins\Pickup_Coin_01		4201
+	87450794	Wizard_Poof_Teleport	.cache\3D\{3DB6D66F-3E38-9C09-1AC5-6A114BECFCD5}.wem		\Containers\Default Work Unit\World\NPCs\QuestGivers\Wwizard Misc\Wizard_Poof_Teleport		18859
+	88360415	PlayerHit_SpitShot	.cache\3D\{3D61CC41-C1FB-CF3A-BD16-0F437C88403F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Dirt\Impact_Sword_Dirt\PlayerHit_SpitShot		5313
+	93186345	Ambient_Crystal_Ringing	.cache\C6\{C69CA2A7-EF78-DCB5-EECE-0822F15A7541}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Crystal_Ringing		43213
+	94640661	Impact_Axe_Wood	.cache\F5\{F5A9422F-4A71-CB31-890B-A9B7F6E1F310}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Wood\Impact_Axe_Wood		4116
+	95415607	Ambient_Night_Element_02_03	.cache\30\{3079C2C4-C1F7-BD25-EBCA-FAEDDFDC78FE}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_owl\Ambient_Night_Element_02_03	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	1865
+	101718933	Impact_SpitPlant_03	.cache\04\{046444DC-EAAD-EC9E-40E1-8F9B6368775F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_EvilSpitPlant\Impact_SpitPlant_03		5840
+	102407192	PinkBall_Impact_01	.cache\A1\{A125DA28-BA51-3B35-AF2C-0F3EAEB7BEAF}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_01		16644
+	108061160	EvilSpitPlant_Shoot_03	.cache\B4\{B4141917-48E0-FCE5-4FA6-FBF6464538D9}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Shoot\EvilSpitPlant_Shoot_03		12429
+	109351989	Impact_Sword_Wood_02	.cache\77\{77CABDAD-A4E9-176F-20B7-40F7F76097E8}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Wood\Impact_Sword_Wood\Impact_Sword_Wood_02		7875
+	113815345	Ambient_Night_Element_02_01	.cache\CD\{CDC92FDF-351C-0383-C041-F6A299793582}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_owl\Ambient_Night_Element_02_01	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	7024
+	115834427	Adventuress_damaged_10	.cache\35\{353A62F3-AD14-94DF-F37E-DD0759E68576}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_10		1685
+	115882410	PinkBall_Impact_02	.cache\F1\{F1041E92-0D04-3882-F99C-B6CDBDE05266}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_02		13932
+	117550963	PinkBall_Impact_03	.cache\C3\{C3037996-DF2B-9DC8-3008-98A95CDE5CD7}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Impact\PinkBall_Impact_03		17508
+	120480038	Impact_PickAxe_Crate	.cache\79\{792B4340-05BF-F61C-56AD-6C70186B9A6E}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_Crate\Impact_PickAxe_Crate		3987
+	125288342	Heartbeat_Dub2	.cache\D0\{D02316DD-7E8A-877E-E238-B4EE0329F163}.wem		\Containers\Default Work Unit\World\Player\Player\Health\HeartBeat\HeartBeat\HeartBeat_Dub\Heartbeat_Dub2		650
+	125579260	Ambient_Core_Shield_Outer	.cache\D4\{D4B15873-4D7A-6B07-BD97-02F165B89492}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Ambient_Core_Shield_Outer		27848
+	132383432	Evil_SpitPlant_Charge_03	.cache\0D\{0D429663-B471-B8D9-190A-639E9B3E74D6}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\Telegraph\EvilHead_Attack_Telegraph\Evil_SpitPlant_Charge_03		4177
+	134654369	Impact_Sword_Dirt	.cache\14\{140E3125-B0BF-4CC9-4770-A233B0AD07DE}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Dirt\Impact_Sword_Dirt\Impact_Sword_Dirt		6150
+	136355781	Impact_Sword_Crate	.cache\E6\{E6182358-E03A-C322-0933-6E7FA7D34287}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Crate\Crate\Impact_Sword_Crate		5409
+	138086648	BAS_Evil_SpitPlant_Death_Headfall_01	.cache\61\{61224E2D-9ED7-9207-159C-6D92EDEB8EAE}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death_Headfall\BAS_Evil_SpitPlant_Death_Headfall_01		5864
+	142147549	Boulder_BigImpact	.cache\FB\{FB38B441-24CC-3417-DC84-DB74639B4B2E}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_BigImpact		8278
+	152211720	EvilSpitPlant_Flutes_Battle	.cache\96\{96872571-966C-30AC-7398-E17C6EDCA28F}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Flutes_Battle		2315
+	155192250	BAS_Evil_Head_Death_02	.cache\76\{76125162-95F8-2FA6-93DB-A8EB3505FAA9}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death\BAS_Evil_Head_Death_02		30070
+	155875358	Impact_Hammer_Barrel	.cache\45\{45803589-0A9F-43BC-4107-8BBACFA9246E}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Barrel\Impact_Sword_Barrel\Impact_Hammer_Barrel		5601
+	161554800	Boulder_Far	.cache\57\{572170D4-3407-8A58-75F8-A1E94A035DB6}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Far\Boulder_Far		7411
+	173466533	Ambient_Night_Element_01_02	.cache\5F\{5FF7CB37-0470-8B24-4F6E-A6F8DA8A232A}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_crickets\Ambient_Night_Element_01_02	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	7216
+	176533674	Pickup_WeaponType_Dagger	.cache\E3\{E3A81667-9719-29C2-40EE-533A4CF2E691}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Dagger		5581
+	180963865	WAG_TitleScreen	.cache\99\{9951D1F4-3E0E-E90D-51D6-57627FC6C5F0}.wem		\Containers\Default Work Unit\Music\Music_TitleScreen\WAG_TitleScreen\WAG_TitleScreen		1478203
+	188686969	Pickup_PineCone	.cache\43\{4357D02E-C849-CFF2-074D-21919F1CDDA8}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_PineCone		3423
+	190170041	Pickup_Book	.cache\4D\{4D96DFA5-2A9F-034E-1A44-773C291973FF}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Book		3393
+	192562240	Button_Enter	.cache\0E\{0E7D471D-0D61-0CE4-F388-BB06D1A04CF7}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Button\Button_Enter		5244
+	196871823	EvilSpitPlant_Shoot_02	.cache\A4\{A4BE087A-B981-5EE1-B28B-B353F33602BF}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Shoot\EvilSpitPlant_Shoot_02		13708
+	197932788	EvilHead_Charge_03	.cache\BA\{BA2ABC40-CD2F-6EB7-4AB8-07291F586C7F}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Charge\EvilHead_Charge_03		24451
+	200941956	Impact_Sword_EvilHead	.cache\CD\{CD0BC013-2808-CE44-BBEB-49DE78F61D8B}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_EvilHead\Impact_Sword_EvilHead\Impact_Sword_EvilHead		5059
+	200954560	waterdrop_02	.cache\3D\{3DE286F9-55A8-54E4-466E-065EAAD6239A}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Close\Waterdrops\waterdrop_02		2528
+	202341787	Perc_Normal_Tamburine_Quick	.cache\D0\{D0755CE7-77B4-1E9E-246D-2F5A3409429B}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Perc_Normal_Tamburine_Quick		3036
+	207450325	Crate_Destroy_05	.cache\ED\{ED230DDF-F526-996F-4EE8-C61F4E5AD203}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_05		7245
+	207768492	Inventory_Open	.cache\99\{9956D883-C058-CBC5-2A3B-86B6FFD346C8}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Inventory\Inventory_Open		2733
+	214462698	Impact_Dagger_Wood	.cache\0D\{0D7B7D14-3D25-916B-C4E8-6769122568E0}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Wood\Impact_Dagger_Wood		1581
+	214711863	Impact_Sword_Wood_01	.cache\69\{691D6531-421C-E280-D502-4FFEC0BDBD27}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Wood\Impact_Sword_Wood\Impact_Sword_Wood_01		6139
+	222577091	Ambient_Core_Shield_Destroyed	.cache\A4\{A4C66C11-562A-3773-ECF3-2FB8D282EFA9}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Ambient_Core_Shield_Destroyed		85727
+	225760600	EvilCrawler_Tuba	.cache\7A\{7A64AAEB-4844-7CB7-3170-B333E337AD86}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Tuba		612
+	228200115	waterdrop_05	.cache\34\{3454F219-0EE0-C89E-FF3A-E3DCCFAC23B6}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Close\Waterdrops\waterdrop_05		918
+	228435873	EvilHead_Charge_01	.cache\FB\{FB5E1B78-6A32-BFEA-521C-BB7E22AA544C}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Charge\EvilHead_Charge_01		17221
+	230048561	Impact_Axe_Grass	.cache\0A\{0AD56CE5-B6C5-8942-8DE0-4AB9DD62353F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Grass\Impact_Axe_Grass		5326
+	239013951	Adventuress_damaged_12	.cache\77\{777A650D-5588-FED8-993B-BDF7A2F2B173}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_12		1765
+	241690857	frog_04	.cache\65\{651286B8-3207-25B5-F863-A78DA13654DE}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_frog\frog_04		1772
+	241752532	Ambient_Day_Element_02_03	.cache\5E\{5E22DFDF-A72A-0D86-DFD2-A11E6730598F}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_birds\Ambient_Day_Element_02_03	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	4488
+	247082657	Impact_PickAxe_Wood	.cache\6B\{6BD90209-34D1-F461-BD77-E36D2C1D2FD3}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_Wood\Impact_PickAxe_Wood		5783
+	247479220	EvilHead_Hurt_02	.cache\69\{69501D72-E0F8-9277-F99F-1763669FD494}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Hurt\EvilHead_Hurt_02		8587
+	248883937	Music_Enemy_EvilCrawler	.cache\C3\{C3C8D44D-06D0-82A1-9B57-020C266DBADF}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilCrawler		686
+	251146730	Ambient_Night_Element_01_04	.cache\4C\{4CF791F2-5F85-3113-FF3D-27483494152F}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_crickets\Ambient_Night_Element_01_04	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	7747
+	263730271	BAS_Evil_SpitPlant_Death_05	.cache\F2\{F2BB6E33-1D4C-498C-170E-A4DC2C0B633A}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death\BAS_Evil_SpitPlant_Death_05		11820
+	265022886	Waterfall_High	.cache\9D\{9DAFE623-0EDA-DF30-8534-20ACF8F10320}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Close\Waterfall_High		19313
+	268338743	Boulder_Explosion	.cache\83\{8358B687-72E9-2822-A3C1-3F54EB3261F3}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Explosion		11570
+	269405603	Ambient_Core_Shield_Middle	.cache\06\{06AE506E-D5CC-775B-3F44-3338DB068D59}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Ambient_Core_Shield_Middle		29202
+	270916331	Pickup_Key	.cache\06\{06B84D2D-232B-E709-9D6F-ED70361D9A61}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Key		6923
+	271810230	Impact_Axe_Barrel	.cache\FE\{FE0E9488-A68C-46BE-0806-3869183556AF}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Barrel\Impact_Axe_Barrel		4332
+	274027457	Impact_Dagger_Stone	.cache\B2\{B20787F5-D16E-C0C1-64C6-F84186CFA167}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Stone\Impact_Dagger_Stone		2330
+	281391147	SilentMusicClip	.cache\AF\{AF89CED4-7B36-43DE-E716-5480A2C56477}.wem		\Containers\Default Work Unit\Music\Music_Regions\Nothing\WPA_Ambient\SilentMusicClip		12096
+	283455833	Ambient_Core_Shield_Alive	.cache\0D\{0D11A558-157D-DCE0-4D1B-EB2BF80C505A}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Ambient_Core_Shield_Alive		76656
+	285115110	Ambient_Water_River	.cache\4C\{4C144347-7638-CA19-4AC9-9C1502CAAC4A}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_River		186735
+	285744333	Crate_Destroy_01	.cache\09\{098B8BCF-306E-2E05-0862-A5B86E621477}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_01		10836
+	287000940	Ambient_Day_Element_02_04	.cache\7A\{7A4EC17D-284E-ACB7-84F1-057A97D85A18}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_birds\Ambient_Day_Element_02_04	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	7925
+	288737095	Adventuress_Death_01	.cache\C8\{C8100D8B-5F87-631A-E619-A144102D8FEB}.wem		\Containers\Default Work Unit\World\Player\Player\Health\Death\Adventuress_Death_01		10131
+	299395336	BAS_Evil_Head_Death_Vox_03	.cache\26\{26B9207D-08D0-C348-6041-CCF3813F182B}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death_Vox\BAS_Evil_Head_Death_Vox_03		27413
+	301231688	Impact_Hammer_Crate	.cache\2F\{2F98BDBB-DEBF-FD91-C943-B09C1506B0C8}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Crate\Crate\Impact_Hammer_Crate		4105
+	302774978	Dungeon_EvilOrgan	.cache\82\{82CD4BDD-E5E5-7389-9CFA-A13A8439BA43}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_EvilOrgan		15853
+	308005468	Boulder_Debris	.cache\48\{48463346-FCA0-A3BB-E31F-BADC45F8DF51}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Debris		11995
+	311624009	Boulder_Debris_HeavyRocks	.cache\06\{06352A83-8634-3402-0631-91DFF8DE6F62}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Debris_HeavyRocks		17699
+	320959230	EvilCrawler_Move_02	.cache\03\{037F0517-6911-CF57-2421-D12F3CF2F1BD}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Move\EvilCrawler_Move_02		11370
+	321633064	Dungeon_Strings_Tremolo	.cache\F1\{F1C93123-3DA2-5B6C-8C27-E8147B9D4D9C}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Tremolo		14737
+	324689740	Dungeon_SoloViolin_1	.cache\64\{64BE7156-F64A-8FA2-72CF-B3C628B52A9E}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_SoloViolin_1		666
+	326650516	Crate_Destroy_03	.cache\0A\{0A4FE595-905F-A302-1B6A-5C11B86073F4}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_03		14484
+	336420779	Crate_Destroy_04	.cache\91\{91062C48-CF20-9A44-523D-BB785FCFD12C}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_04		13379
+	339035677	BigBallFire	.cache\D6\{D635D11D-65E9-75B5-69B9-32DDBCAD5B9F}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\BigBallFire		20696
+	340074122	Adventuress_damaged_05	.cache\E3\{E3697D6D-55BA-5519-00EB-D59E27A6585A}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_05		2851
+	346822129	Impact_Crawler_01	.cache\57\{57B97719-1906-8A29-4D22-3E80B12AD7DB}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_EvilCrawler\Impact_Crawler_01		6793
+	349269179	PlayerHit_SpitShot	.cache\58\{585CD9F2-E7B6-9CDF-D665-1C7477373D7E}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_EvilHead\Impact_Hammer_EvilHead\PlayerHit_SpitShot		5756
+	353842310	Heartbeat_Lub	.cache\ED\{EDA1AB91-AF1F-2B50-D9B2-88FE94565211}.wem		\Containers\Default Work Unit\World\Player\Player\Health\HeartBeat\HeartBeat\Heartbeat_Lub\Heartbeat_Lub		650
+	355999611	Perc_Battle_Timpani	.cache\A6\{A68E62D7-5ADF-5D52-BE0D-4355ADF4FEA3}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Battle_Timpani		608
+	356049012	BAS_Evil_Head_Death_Vox_02	.cache\17\{17AA70B2-0BF3-43F1-FADA-8736E613F244}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death_Vox\BAS_Evil_Head_Death_Vox_02		26348
+	357036992	Creature_FinalReveal	.cache\3D\{3D9E9066-572B-6134-B4C9-1C38ED0B5379}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Creature_FinalReveal		67693
+	361675366	Adventuress_Death_02	.cache\EE\{EE99920F-127E-D1AD-0811-997F3AE73485}.wem		\Containers\Default Work Unit\World\Player\Player\Health\Death\Adventuress_Death_02		3722
+	363110106	Creature_Earthquake_Loop	.cache\6B\{6BEB1E89-E78C-3368-20FC-5B9924137971}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Creature_Earthquake_Loop		19167
+	364736820	Inventory_Select	.cache\4D\{4D02BED6-14AB-DB3E-4054-89A6FF6E9BDE}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Menu\Inventory_Select		6277
+	365731772	Adventuress_damaged_06	.cache\FD\{FD97CB83-C8F0-47E2-6ECB-2DADCA41316F}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_06		1701
+	367076937	Impact_Hammer_Barrel	.cache\15\{15B74A31-8351-91A4-B2DB-8CD0ADEC304B}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Barrel\Impact_Hammer_Barrel		5245
+	370181548	Ambient_Night_Element_02_04	.cache\46\{46913A0E-D8A3-B424-E5FA-C150ADB717C0}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_owl\Ambient_Night_Element_02_04	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	4500
+	395293424	Impact_Dagger_Barrel	.cache\A6\{A6707AC0-D323-1743-80B5-9C049BF36E48}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Barrel\Impact_Dagger_Barrel		5255
+	397519903	Adventuress_damaged_07	.cache\91\{915CD508-ED09-6F40-F60A-AD9B3B686EBA}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_07		2901
+	401846827	BAS_Evil_Crawler_Hurt_Vox_03	.cache\61\{615DD397-3184-3D76-9F3B-663839C93DE5}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Hurt\BAS_Evil_Crawler_Hurt_Vox_03		8281
+	412591648	BAS_Evil_SpitPlant_Death_Headfall_02	.cache\E0\{E0EACB1E-5FF9-D138-14AF-FC85C79FBDC3}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death_Headfall\BAS_Evil_SpitPlant_Death_Headfall_02		6660
+	413261440	Ambient_Night_Element_03_04	.cache\E3\{E36753BE-30A9-2F55-38C5-B5F2161BC9F2}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_terror\Ambient_Night_Element_03_04	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	10539
+	417722590	waterdrop_03	.cache\09\{09571055-BACD-3FD5-0AD7-F2D00624E4C6}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterdrops\waterdrop_03		1035
+	426400611	BAS_Evil_SpitPlant_Death_06	.cache\D7\{D7ED92D6-C72F-036A-BCF0-87472E8E8863}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death\BAS_Evil_SpitPlant_Death_06		14915
+	432872011	MIDI_WAG	.cache\42\{426926EC-C348-87ED-D02F-5AB1F71B3AC4}.wem		\Containers\Default Work Unit\Music\Other\MIDI_WAG\MIDI_WAG_Single_MIDI_Track_Multiple_MIDI_Channels\MIDI_WAG	Audiokinetic Inc. All rights reserved. Audio content provided by Jeff Edward Ball With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2014 Jeff Edward Ball www.jeffedwardball.com  The Audio Content contained in this file is the property of Jeff Edward Ball Your sole right with regard to this MIDI Content is to listen to the Audio Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	2798
+	441591698	Evil_SpitPlant_Charge_01	.cache\BF\{BFED6522-FBD8-DA9B-EC33-AF243750D709}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\Telegraph\EvilHead_Attack_Telegraph\Evil_SpitPlant_Charge_01		4849
+	450221518	Pickup_WeaponType_Axe	.cache\99\{99E066C7-7076-9F45-649E-19C3A742E354}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Axe		7029
+	466737030	Confetti	.cache\AC\{ACCBB360-7FCD-2910-C3B5-B9C1EF6C4041}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\DLC\Cannon_Shot\Confetti		12180
+	467878330	Pickup_WeaponType_Sword	.cache\DB\{DBEB42CC-8136-EF69-43C9-0B5584F69FB2}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Sword		6817
+	468278613	BAS_Evil_SpitPlant_HurtImpact_01	.cache\6B\{6BC1D2AD-AF53-D02F-8A35-366C0F3D125F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_EvilSpitPlant\BAS_Evil_SpitPlant_HurtImpact_01		6605
+	472043901	BAS_Pickup_EvilEssence	.cache\98\{98310A8B-2CD6-AEE9-9274-088B06A12D83}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\BAS_Pickup_EvilEssence		146266
+	473979008	Inventory_Scroll	.cache\E1\{E1391AF8-3928-4A08-1140-30F505826105}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Inventory\Inventory_Scroll		3596
+	474305653	Pickup_Misc	.cache\C9\{C9445234-398D-8BC7-A035-7B95E335B0F3}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Misc		3021
+	476522655	Adventuress_exertion_03	.cache\C8\{C8E62707-8C72-6AB2-C486-33E84FB95727}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Light\Adventuress_exertion_03		2935
+	477947509	frog_05	.cache\5B\{5B580AF1-6D52-8944-8262-F50D0844A36D}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_frog\frog_05		1961
+	485003889	frog_02	.cache\E9\{E9F59E79-DE8B-E085-08B2-985055BC63CD}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_frog\frog_02		2528
+	487608963	Perc_Normal_Tamburine	.cache\93\{93217A7C-EB5E-CB0B-3029-EE2F4B7F4C64}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Normal_Tamburine		3029
+	492838405	EvilCrawler_Eat_03	.cache\11\{113E9DF4-3DE3-F629-0EAA-AEDF8435A6A1}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Eat\EvilCrawler_Eat_03		8308
+	496256198	QuestRoll_Close	.cache\D6\{D64C2971-8185-9011-06BB-1BA25F02E350}.wem		\Containers\Default Work Unit\Non_World\UI\UI\QuestRoll\QuestRoll_Close		4173
+	501305534	Adventuress_exertion_10	.cache\BA\{BA0EAB82-3502-8143-95EB-E1334463F428}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_10		6320
+	504991743	EvilCrawler_Explode_03	.cache\02\{02E0807E-68B4-3554-ED2E-71CC0A4DBA1B}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Explode\EvilCrawler_Explode_03		25088
+	507405528	Music_Desert_Mix	.cache\C6\{C60C741D-297A-526B-B47F-BFD97198DFB2}.wem		\Containers\Default Work Unit\Music\Music_Regions\Desert\Desert_Part1_Mix\Music_Desert_Mix		15733
+	512076338	waterdrop_01	.cache\C0\{C0123131-5CE3-F44E-D0BE-F8D4A7C0BD8A}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Close\Waterdrops\waterdrop_01		3006
+	519995291	Dungeon_Strings_Choir_1	.cache\63\{63D8699A-A7A3-032F-40F1-3328ADCCB859}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Choir_1		762
+	524493448	Impact_CrystalShard_03	.cache\B9\{B9585B16-79F2-52A7-066F-AD7187B4E9E9}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_CrystalShard\Impact_CrystalShard_03		9323
+	527337844	CoinRoom_Open	.cache\68\{68B8B5E3-E447-B8DB-BAD8-44D46AD77A7C}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Doors\CoinRoom_Open		23705
+	528358999	EvilCrawler_Stacc_DoubleBass	.cache\A5\{A5B23544-356D-67CA-52EE-839DDA25AF4F}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Stacc_DoubleBass		612
+	531145738	PlayerHit_SpitShot	.cache\7F\{7F318858-FA08-1A6D-9450-D27E2B4D0F9F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Stone\Impact_Sword_Stone\PlayerHit_SpitShot		5313
+	539203250	EvilSpitPlant_ImpactPlayer_03	.cache\FA\{FA62C9AA-BB6D-B847-04BB-0D7B86712261}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Bullet_Impact\EvilSpitPlant_ImpactPlayer_03		7274
+	540584137	Button_Open	.cache\9C\{9CB0B235-B718-E709-0B56-6A78C93FB6FC}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Menu\Button_Open		3270
+	542995811	Pickup_Coin_03	.cache\23\{2352D3A6-36A3-1703-CCC2-10A1D9B6404B}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_Coins\Pickup_Coin_03		4916
+	543249257	Rune_Charge_End_03	.cache\44\{44D2271E-22DB-F36E-B473-2E14A31603AA}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_03		17002
+	544135728	PlayerHit_SpitShot	.cache\97\{978E448F-EBD2-797A-532D-7B1574BDDA83}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Leaves\Impact_Sword_Leaves\PlayerHit_SpitShot		5313
+	544641944	Destruction_Core_Explosion	.cache\F0\{F0A94F43-259A-0E4C-5A48-4D54D48511FB}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_Explosion		66359
+	547742854	Music_Enemy_EvilSpitPlant	.cache\00\{0030405D-C431-4410-2BE1-06013127CDAE}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilSpitPlant		2570
+	549383379	Ambient_Night_Element_03_03	.cache\1B\{1B5CBEE8-48C5-3F7F-7C82-F19AECFF36E6}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_terror\Ambient_Night_Element_03_03	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	18700
+	551083112	Music_Cave_Mix	.cache\6C\{6C976FAE-4564-E34A-D6F8-B3E2CC3DC640}.wem		\Containers\Default Work Unit\Music\Music_Regions\Village\Village_Mix\Music_Cave_Mix		812
+	558182472	EvilCrawler_Move_01	.cache\FE\{FE070947-C667-96BA-8239-3C655238E810}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Move\EvilCrawler_Move_01		11049
+	558803562	Ambient_Day_Element_01_03	.cache\6F\{6FB50D81-CA78-1CFD-6980-5D4B7FF3A33C}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_fauna\Ambient_Day_Element_01_03	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	3971
+	561190385	Music_Dungeon_Mix	.cache\70\{7049A8D1-8DAD-432E-8D58-0D094F8F8141}.wem		\Containers\Default Work Unit\Music\Music_Regions\Dungeon\Dungeon_Mix\Music_Dungeon_Mix		4749
+	561416365	EvilCrawler_Piano	.cache\5D\{5DAB9AD2-773D-604F-24BA-C43E96B5761C}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Piano		608
+	568476180	Impact_Crawler_03	.cache\E0\{E061B2A3-E3D5-2728-9CAF-B0BBE77C80CB}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_EvilCrawler\Impact_Crawler_03		7738
+	571603281	Destroy_Rock_03	.cache\CC\{CC06DFB0-B604-1C9B-38C4-0511CABA278A}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Rock\Destroy_Rock_03		10335
+	571611364	BAS_Evil_SpitPlant_Hurt_01	.cache\12\{12D72318-7A3A-601E-509C-5E2397CE4889}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Hurt\BAS_Evil_SpitPlant_Hurt_01		10923
+	571682771	Impact_Crawler_02	.cache\20\{200A6FBC-4D24-C92B-F777-8A862B9905FA}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_EvilCrawler\Impact_Crawler_02		8072
+	571801213	Ambient_Night_Element_03_01	.cache\E9\{E964518B-8F4E-29A3-5E7E-E8FEDC35103F}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_terror\Ambient_Night_Element_03_01	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	10589
+	576059042	Button_Over	.cache\EF\{EFA0EDB2-74F4-DFA7-8820-B1BCB0E6888A}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Button\Button_Over		902
+	576804319	Button_Close	.cache\6F\{6FB2533A-5509-0BC1-D24C-5EC02A37CC17}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Menu\Button_Close		3417
+	577806081	Windmill_Machine	.cache\FE\{FEE0AF1B-A189-82C3-6E44-9AFAC3C44969}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Windmill\Windmill_Machine		84876
+	580300220	BAS_Evil_Crawler_Death_Vox_03	.cache\DC\{DC2CCAE6-D482-55DF-56A6-2140CB5E2816}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Die\BAS_Evil_Crawler_Death_Vox_03		19080
+	581193606	BAS_Evil_Crawler_Hurt_Vox_01	.cache\84\{843C8DA5-9F10-3AE7-3F10-7B204A6CB360}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Hurt\BAS_Evil_Crawler_Hurt_Vox_01		5709
+	585246084	EvilCrawler_Eat_01	.cache\59\{59F1519D-6C45-4AA6-CBE8-676377EFFB31}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Eat\EvilCrawler_Eat_01		7535
+	585485659	BAS_Evil_SpitPlant_Death_04	.cache\81\{81AF53F1-8DFC-AA98-C690-2040245210EF}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death\BAS_Evil_SpitPlant_Death_04		15205
+	587958178	Impact_PickAxe_Grass	.cache\E7\{E7D98CFD-E8F0-D9A6-0E82-C8A0DEF26837}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_Grass\Impact_PickAxe_Grass		5575
+	588650531	EvilSpitPlant_Clarinet	.cache\1A\{1A391A08-796D-6926-EC8C-8D248BF04298}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Clarinet		2055
+	590566250	Impact_PickAxe_Stone	.cache\3E\{3E7C47D7-4513-0B17-15B2-F0F7B4297B1C}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_Stone\Impact_PickAxe_Stone		5102
+	591600176	EvilCrawler_Move_03	.cache\01\{01736C9B-3EE5-ED90-A627-CF8C39001085}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Move\EvilCrawler_Move_03		12112
+	592455788	Adventuress_exertion_12	.cache\70\{70F456DC-8524-A8FE-5BAA-E0F89366B954}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_12		5264
+	596945623	Adventuress_exertion_07	.cache\19\{193A6128-7920-BF70-9230-4BEA3B155E70}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Light\Adventuress_exertion_07		2880
+	601886410	Adventuress_exertion_06	.cache\9E\{9E2C7BD1-B91A-93CD-2C62-AF7706D7B44E}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_06		5483
+	606020004	Destruction_Crystals	.cache\30\{305F95FF-9299-B7EF-158C-A933C243F009}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Crystals		9019
+	616098569	Destroy_Wood_01	.cache\D6\{D624EE87-1326-BFBC-9B09-D3EC7056E79D}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Barrel\Destroy_Wood_01		15705
+	616851024	PinkBall_Fire_03	.cache\D9\{D91D398A-F890-A922-0C4C-F7861A8295EB}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_03		14510
+	621670486	Ambient_Lava	.cache\38\{38ADBA4A-F8C2-D59A-22FC-B1B915601DE5}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Lava		27619
+	621816641	Destroy_Rock_02	.cache\5D\{5DC3EE2D-2047-3945-0325-362940DD632C}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Rock\Destroy_Rock_02		12295
+	624605826	BAS_Evil_Crawler_Death_Vox_02	.cache\A6\{A60B1FF1-DAAB-BE5D-9F75-DE76E4A48F17}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Die\BAS_Evil_Crawler_Death_Vox_02		20399
+	625959245	Impact_SpitPlant_02	.cache\5F\{5F0BA635-806F-6690-B471-CD638C0466D8}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_EvilSpitPlant\Impact_SpitPlant_02		2982
+	626030515	Ambient_Night_Element_03_02	.cache\BD\{BDADE62D-5186-E9FB-CB20-4FE0B6F7BC2E}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_terror\Ambient_Night_Element_03_02	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	16051
+	632020663	windMillBlade_003	.cache\A8\{A84D647B-5F52-527D-1369-3384B851D267}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Windmill\Windmill_Swing\windMillBlade_003		7508
+	633287397	EvilSpitPlant_BigPno	.cache\E6\{E6BCBDB9-AD1B-141E-6380-67F14D9D971E}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_BigPno		2364
+	635787326	EvilCrawler_Explode_01	.cache\EB\{EB446D26-9B37-A2B7-8268-2DF6FD2D2BFD}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Explode\EvilCrawler_Explode_01		23959
+	644004411	EvilCrawler_Explode_02	.cache\44\{44870426-DEB3-CD6F-6F82-A3C15E2DFF56}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Explode\EvilCrawler_Explode_02		23579
+	649241323	Impact_Axe_Stone	.cache\B2\{B26F3F7E-A985-8D8F-1E8F-18B1BA261B27}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Stone\Impact_Axe_Stone		4377
+	651734579	EvilSpitPlant_ImpactPlayer_02	.cache\F7\{F750BBBA-66B2-D371-0D2A-E09B0082828C}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit\EvilSpitPlant_ImpactPlayer_02		6555
+	656229177	Impact_Crawler_01	.cache\21\{21F1A56E-47B8-91EB-C936-90DD25C40858}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_EvilCrawler\Impact_Crawler_01		6999
+	659300493	Adventuress_exertion_13	.cache\75\{75230717-5CF8-8106-4B41-93D9F02C84C5}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_13		7893
+	660387120	waterdrop_06	.cache\ED\{EDE0BCD8-D185-FE09-22BF-06167F946154}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterdrops\waterdrop_06		1341
+	661714509	Perc_Battle_Trumpets	.cache\D7\{D710D848-FFE9-FC5A-0A94-02DD72FE7FDD}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Perc_Battle_Trumpets		612
+	662234789	Destroy_Wood	.cache\17\{173F6017-B098-83B1-644F-5244293FE248}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Wood		9123
+	662500466	BAS_Evil_SpitPlant_Charge_01	.cache\40\{4082EA51-1493-BA20-3B58-9A6305E66ABF}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Charge\BAS_Evil_SpitPlant_Charge_01		8787
+	663521142	BAS_Evil_SpitPlant_HurtImpact_03	.cache\F3\{F334B88A-191B-5016-C19D-E0BDC9591020}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_EvilSpitPlant\BAS_Evil_SpitPlant_HurtImpact_03		6354
+	671025963	Adventuress_damaged_01	.cache\24\{24519A2B-884F-502F-A0F7-F8F093E81C5C}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_01		2635
+	673472141	BAS_Evil_SpitPlant_Charge_02	.cache\98\{98AEF038-7277-D138-20A9-2965B648C2BE}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Charge\BAS_Evil_SpitPlant_Charge_02		8260
+	676619034	DLC_AMB_Heaven	.cache\C5\{C5F996D7-ED3C-80A7-7557-260F1D1D2417}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\DLC\DLC_AMB_Heaven		143779
+	681775821	Impact_Dagger_Grass	.cache\48\{48D786DD-C741-8F2C-8123-DA399342D937}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Grass\Impact_Dagger_Grass		5244
+	684463112	Coin	.cache\C8\{C8E27C80-14A4-1317-B265-0D422DF4CDC2}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Coin		576096
+	687190676	Adventuress_exertion_05	.cache\6E\{6E11DC0F-ED0C-D06C-7D1E-67E1D8F0C3C8}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Light\Adventuress_exertion_05		3360
+	689034906	Wizard_Poof_Idle	.cache\5D\{5DD10AE7-18D6-B7AC-7C71-786BE997E461}.wem		\Containers\Default Work Unit\World\NPCs\QuestGivers\Wwizard Misc\Wizard_Poof_Idle		24805
+	690249591	Amb_River	.cache\3C\{3CAA97E7-49C2-3B9B-68B4-CE4277983FD4}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Close\Amb_River		164503
+	701770857	Destroy_Wood_03	.cache\9B\{9BBB91C6-0C54-D2A1-7ECE-6F94595EAD02}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Barrel\Destroy_Wood_03		16971
+	706707052	Adventuress_damaged_11	.cache\F2\{F299A77E-1D1E-5E1F-F31D-72E5B8ED0BAC}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_11		1843
+	714356067	PinkBall_Fire_02	.cache\59\{592CA9D3-359B-87E0-3D04-DC7E053F7060}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_02		14999
+	715406799	Music_Woodlands_Mix	.cache\61\{618733AB-E35B-9885-AECE-B325BF13015B}.wem		\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Mix\Music_Woodlands_Mix		15147
+	728853193	Destroy_Wood_02	.cache\A4\{A483F812-83A2-E5B3-E97A-72E047A3321D}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Barrel\Destroy_Wood_02		11922
+	731548434	EvilHead_Staccato_Cello	.cache\C5\{C52A30E8-12DE-A958-C1C6-4D3CA2D0A9A1}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Staccato_Cello		2335
+	736232030	Music_Ambient_Mix	.cache\D9\{D96070E5-09B7-47BA-929C-A37D3679DA10}.wem		\Containers\Default Work Unit\Music\Music_Regions\Ambient\WAG_Ambient_Mix\Music_Ambient_Mix		11991
+	737856040	Pickup_Mushroom	.cache\D1\{D1F3E2C1-B625-8981-7040-7331B6834BE0}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_Mushroom		3272
+	745897563	EvilHead_Charge_02	.cache\E9\{E9AB6D0C-1F14-6C67-E809-3F0C8B5DB966}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Charge\EvilHead_Charge_02		16951
+	747629416	WAG_QucickStinger_Death	.cache\BB\{BB52305A-9B49-125A-D6C1-1CB332D52FFE}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_Death\WAG_QucickStinger_Death		106405
+	748354478	Heartbeat_Dub	.cache\E6\{E6E680C6-9C5B-6367-A0E5-E2FE4388D7A9}.wem		\Containers\Default Work Unit\World\Player\Player\Health\HeartBeat\HeartBeat\HeartBeat_Dub\Heartbeat_Dub		650
+	748900340	PlayerHit_SpitShot	.cache\5F\{5F14E050-1FC8-D2BF-2A4E-B89BA16041AF}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Leaves\Impact_Hammer_Leaves\PlayerHit_SpitShot		5762
+	749927517	Perc_Battle_Cymbal	.cache\12\{12BE9D13-117A-3A7F-7AC9-D89099BD316C}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Battle_Cymbal		472
+	753863891	Dungeon_Strings_Choir_1	.cache\21\{219F1341-8A7A-9317-45A7-17F3842A8C8F}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Choir_1		738
+	754818586	Pickup_WeaponType_Pickaxe	.cache\09\{093C5118-E9F6-DA74-0EAF-C4AB57FC2AAC}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Pickaxe		7068
+	754920644	Waterfall_Far	.cache\DE\{DE026B28-27C4-9378-67F5-68F1EDB7C3F2}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Water_Waterfall\Waterfall_Far		22114
+	758852917	Crate_Destroy_06	.cache\BE\{BEC16EE2-F249-3A23-DBC8-0D5D981359EE}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_06		14744
+	758933006	Impact_Sword_Grass	.cache\B3\{B3CD4008-3FDF-9DE7-6905-DA48CF1D6445}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Grass\Impact_Sword_Grass\Impact_Sword_Grass		5826
+	765205196	EvilSpitPlant_ImpactPlayer_01	.cache\6E\{6E176ED6-7E1D-CDEC-57AC-8495D30148C4}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit\EvilSpitPlant_ImpactPlayer_01		8430
+	767754403	Pickup_CrystalShard	.cache\45\{45F61DF8-44DA-C630-D3E8-74B861CB5791}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_ItemType\Pickup_CrystalShard		5563
+	768452881	Adventuress_Death_03	.cache\1F\{1F9FF412-3D2C-75E2-DDF3-BD37E5D45465}.wem		\Containers\Default Work Unit\World\Player\Player\Health\Death\Adventuress_Death_03		4035
+	773182616	PlayerHit_SpitShot	.cache\92\{92111E34-1D1E-0553-B15B-E6AA47990A6E}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_EvilHead\Impact_Sword_EvilHead\PlayerHit_SpitShot		5377
+	781460930	Amb_Shield_Core_Center	.cache\8B\{8BA68CDB-A3EA-C027-F606-12BC3E04B99C}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Amb_Shield_Core_Center		28983
+	782804215	Rune_Charge_End_02	.cache\AA\{AAEF050E-E883-82AE-C1C3-5A9B88299BBE}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_02		14296
+	791272135	EvilCrawler_Eat_02	.cache\B6\{B6796403-A821-D15E-248E-C7A6E2ECC9C9}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Eat\EvilCrawler_Eat_02		9454
+	793060160	WAG_QucickStinger_Victory	.cache\6A\{6A27569D-7224-44A9-117A-401AB094133A}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_Victory\WAG_QucickStinger_Victory		119667
+	796603137	Adventuress_exertion_04	.cache\35\{35B5058C-1A75-7279-D25D-197F85849358}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Light\Adventuress_exertion_04		2899
+	799765973	DLC_ActivateKey_Failed	.cache\BB\{BB89C3CC-FD63-28B2-F910-F6AB41F4A56E}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\DLC_Key\DLC_ActivateKey_Failed		7214
+	803103411	Impact_PickAxe_Barrel	.cache\C1\{C1B0C096-25D2-59B1-0A41-48765178CDD9}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_PickAxe_Surface_Type\Impact_PickAxe_Barrel\Impact_PickAxe_Barrel		3890
+	803648538	Impact_CrystalShard_02	.cache\D6\{D60CBD50-9AC3-3736-80A2-678EBBDF5617}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_CrystalShard\Impact_CrystalShard_02		7746
+	808800733	EvilSpitPlant_ImpactPlayer_02	.cache\A5\{A5E2F239-9D67-6CEB-3F79-A95960DF80E9}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Bullet_Impact\EvilSpitPlant_ImpactPlayer_02		6808
+	810217821	EvilHead_Staccato_DoubleBass	.cache\60\{609C1788-A5F8-3201-889B-198AC23DC982}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Staccato_DoubleBass		2441
+	812794088	EvilHead_Bite_03	.cache\E8\{E8291CF1-5328-9C78-4495-F72C18295EFC}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Bite\EvilHead_Bite_03		7824
+	813955928	QuestRoll_Open	.cache\D6\{D6855F54-8D9C-E3C1-8B36-BE79352B1DF9}.wem		\Containers\Default Work Unit\Non_World\UI\UI\QuestRoll\QuestRoll_Open		11121
+	816089490	imp_Hammer_grass	.cache\AA\{AA9D32EC-6A4E-F4AA-5F6C-8565423A6552}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Grass\imp_Hammer_grass		5562
+	824466461	BAS_Evil_Head_Death_01	.cache\E7\{E7DD746B-B95A-217A-08E6-69891DB26B83}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death\BAS_Evil_Head_Death_01		31759
+	835763951	PinkBall_Fire_01	.cache\93\{931DF42F-928E-02E1-987B-748FBD6EBC92}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Blast_Fired\Magic_Blast_Fired\PinkBall_Fire_01		16390
+	837232758	Impact_Hammer_Crate	.cache\A8\{A8ABA248-2B5F-4801-39E9-D80888119BDC}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Crate\Impact_Hammer_Crate		4688
+	838527785	Creature_EarthSweetener_02	.cache\93\{93318E7B-6D64-188B-259B-E84EEE2ABF44}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_HorribleSound\Creature_EarthSweetener_02		62599
+	839142330	Dungeon_LowBrass_Long	.cache\AD\{ADAE3FBD-75B3-A462-9BA6-9D090A39E3B3}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_LowBrass_Long		1931
+	847242115	EvilHead_Clarinet_and_Tuba	.cache\AF\{AF43B8DD-23F3-9A0C-104B-66690AE5CDEA}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Clarinet_and_Tuba		2767
+	852422006	Impact_CrystalShard_01	.cache\62\{62AA8330-B631-80C5-8BDE-14611A70CA2C}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_CrystalShard\Impact_CrystalShard_01		8670
+	855611825	Adventuress_exertion_01	.cache\12\{1203AFA3-8006-68D4-6824-29EA12EE85D4}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_01		5868
+	862899862	Adventuress_damaged_04	.cache\D3\{D3761CC6-69DF-EA84-C460-81271DBA2CA5}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_04		1602
+	864986687	Ambient_Night_Element_02_02	.cache\B5\{B588E9AA-E558-E746-27D2-F3F0B61EE4DC}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_owl\Ambient_Night_Element_02_02	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	6913
+	868044476	PlayerHit_SpitShot	.cache\A2\{A2F250D6-F3F0-BAAB-0C16-10BFB53FE918}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Grass\Impact_Sword_Grass\PlayerHit_SpitShot		5313
+	884177046	Button_Teleport	.cache\EE\{EEF6B1E4-3ACF-38B8-FB58-B0B8C08E3B66}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Menu\Button_Teleport		17564
+	891187179	Adventuress_damaged_02	.cache\D3\{D3081C1D-7A7B-04B8-26DF-611859053218}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit_Dialogue\Adventuress_damaged_02		2847
+	898477822	Evil_SpitPlant_Charge_02	.cache\81\{81587282-42F5-7429-F486-0B9B76C3B848}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\Telegraph\EvilHead_Attack_Telegraph\Evil_SpitPlant_Charge_02		6158
+	902725510	Impact_Dagger_Crate	.cache\B3\{B35E52B5-F5FF-617A-573B-761A67551206}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Crate\Impact_Dagger_Crate		4613
+	908851993	Impact_Dagger_Leaves	.cache\36\{3693A754-3E51-F394-667D-DAD316E4B03F}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Dagger_Surface_Type\Impact_Dagger_Leaves\Impact_Dagger_Leaves		3317
+	917282363	Impact_Hammer_Dirt	.cache\57\{579B219F-BB54-5DCE-C8D5-4487FD1DA2D9}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Dirt\Impact_Hammer_Dirt		3081
+	917888294	Ambient_Night_Element_01_01	.cache\5E\{5EBC4185-7CB8-C679-644C-558840EABE1E}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Night_Elements_sum\Ambient_Night_Element_crickets\Ambient_Night_Element_01_01	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	20078
+	922334387	Adventuress_exertion_02	.cache\73\{73750FC7-6E77-946E-2CA1-EC40DAF32BD7}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_02		4959
+	928123683	BAS_Evil_Crawler_Death_Vox_01	.cache\CA\{CA7A62C5-01DF-DE83-A5DE-BFEAB5B79FF3}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Die\BAS_Evil_Crawler_Death_Vox_01		15732
+	929104052	BAS_Evil_Head_Death_Vox_01	.cache\EC\{EC651F86-E4FF-907E-CD7A-D1F9601E76C1}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death_Vox\BAS_Evil_Head_Death_Vox_01		29357
+	929539204	Dungeon_Timpani	.cache\65\{650F8653-C310-A0ED-6053-20B159A810A0}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Timpani		8036
+	930202647	BAS_Evil_Crawler_Hurt_Vox_02	.cache\17\{170B5DBE-342F-0CE7-ED38-975B07463E73}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilCrawler\EvilCrawler\EvilCrawler_Hurt\BAS_Evil_Crawler_Hurt_Vox_02		6802
+	931042639	PinkShield_Impact_02	.cache\57\{57C8DABD-E5DA-8C92-A98B-FC7045319FCC}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_Shields\Core_Shield_Impact\PinkShield_Impact_02		51825
+	931401541	Rune_Charge_End_01	.cache\84\{840C07B8-1526-F44B-6D94-F01250E37066}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Props\Core\Rune_Charge_End\Rune_Charge_End_01		18469
+	942011354	BAS_Evil_SpitPlant_HurtImpact_02	.cache\EB\{EB253796-ACC3-1FF2-4CC6-CF19DF6B79E0}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_EvilSpitPlant\BAS_Evil_SpitPlant_HurtImpact_02		8575
+	945967359	BAS_Quest_CompleteCollection_02	.cache\AC\{AC168A72-32EB-222E-038E-548E144EBD84}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Questing\Collection Complete\BAS_Quest_CompleteCollection_02		11629
+	947204474	Creature_Wind_Loop	.cache\14\{14D8CA65-6BB5-9F76-49BF-87372E413793}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Creature_Wind_Loop		49110
+	948901730	Ambient_Day_Element_02_02	.cache\D8\{D804F7FC-DCD7-B6A8-0531-CAB7D67EC120}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_birds\Ambient_Day_Element_02_02	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	62120
+	956779705	EvilSpitPlant_Flutes	.cache\3B\{3B3B04C2-B0E3-EC3A-F90F-9A76D702051D}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Flutes		2420
+	971725281	TempleDoor_Open	.cache\66\{66032DEF-EF75-B990-4590-F9C1CF54BD22}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Props\Doors\TempleDoor_Open		44679
+	973984296	EvilHead_Clarinet_and_Tuba	.cache\B6\{B6AED102-CD8C-7D47-A9CB-C110934C660C}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Clarinet_and_Tuba		2245
+	980308778	Adventuress_exertion_08	.cache\DA\{DAEDCA9F-6296-7ABD-B140-908F0F4B9BE4}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_08		4416
+	981622377	Ambient_Fire_Torch	.cache\72\{724A539F-D1FF-16C8-876F-7469AE846DDC}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Fire_Torch		47201
+	987804829	Destroy_Rock_01	.cache\D6\{D6AE5F70-69A7-41E4-589A-523F93E5C86E}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Rock\Destroy_Rock_01		9378
+	998009996	Crate_Destroy_02	.cache\6D\{6D7B92B9-5202-D08D-88BD-70E00EAC0992}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Container\Destroy_Crate\Crate_Destroy_02		15527
+	999206556	EvilCrawler_Clarinet	.cache\5F\{5F06BED2-C8B9-2584-602B-C1914AC8A887}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Clarinet		612
+	1004673027	BAS_Evil_SpitPlant_Death_Headfall_03	.cache\4D\{4DD82C5A-B161-373C-3849-923CD7C0D5B4}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Death_Headfall\BAS_Evil_SpitPlant_Death_Headfall_03		8308
+	1007331327	EvilHead_SpawnerDestroy	.cache\F1\{F12283E4-CABC-FAE3-C35F-473AD6DAB946}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_SpawnerDestroy		13981
+	1007745237	Adventuress_exertion_09	.cache\04\{0482445C-44F7-2964-4C55-6FF33C3D630C}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Light\Adventuress_exertion_09		3074
+	1008264668	Impact_SpitPlant_01	.cache\A8\{A8E1D1C1-57E2-09C3-8B30-529E08B42397}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_EvilSpitPlant\Impact_SpitPlant_01		2776
+	1008309616	Destruction_Core_ShieldBreak	.cache\0B\{0BF4FAC6-BCC0-8661-EAF4-16D1B6755568}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_Core_ShieldBreak		78613
+	1008720031	Pickup_WeaponType_Hammer	.cache\6C\{6C69589B-E3A5-5BF7-C953-8AF4A2D5EFBE}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_WeaponType\Pickup_WeaponType_Hammer		7014
+	1010912770	windMillBlade_004	.cache\3D\{3D6DF2D3-EEF5-3286-A607-485ABA6EBB32}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Emitters\Ambient_Windmill\Windmill_Swing\windMillBlade_004		7397
+	1016342625	Inventory_Close	.cache\0E\{0E4DBADB-5D66-0C1C-5C7F-83DAB9EB7D4F}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Inventory\Inventory_Close		2719
+	1023617453	BAS_Evil_SpitPlant_Charge_03	.cache\B3\{B38D193B-7F2B-0508-F00C-E202797BA11D}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilSpitPlant\EvilSpitPlant\EvilSpitPlant_Charge\BAS_Evil_SpitPlant_Charge_03		7651
+	1024725918	Impact_Sword_Barrel	.cache\CE\{CE327908-8315-561C-F698-1B74872EF945}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Sword_Surface_Type\Impact_Sword_Barrel\Impact_Sword_Barrel\Impact_Sword_Barrel		6242
+	1026572653	magic_charge_debris	.cache\28\{28E35A2B-44A8-D218-1AEF-BD43BCB4571E}.wem		\Containers\Default Work Unit\World\Player\Player\Magic\Magic_Charge\magic_charge_debris		123962
+	1028269556	BAS_Evil_Head_Charge_Bite	.cache\7A\{7A985C8D-59C2-B607-62B0-844C3B5B2114}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\Telegraph\EvilHead_WindUp\BAS_Evil_Head_Charge_Bite		6877
+	1030273903	Dungeon_Tubas	.cache\A9\{A983B1DB-BD54-488E-BC61-5970B528A0D6}.wem		\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Tubas		4698
+	1031283392	WAG_QucickStinger_GetItem	.cache\65\{65CB9AE8-DEBC-07CA-F639-D54A2F6FE34B}.wem		\Containers\Default Work Unit\Music\WAG_QucickStinger_GetItem\WAG_QucickStinger_GetItem		54152
+	1037987212	Impact_Axe_Crate	.cache\4F\{4FDF33D3-EEBE-90F7-8F83-FEE2082086DF}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Axe_Surface_Type\Impact_Axe_Crate\Impact_Axe_Crate		4853
+	1043505733	BAS_Evil_Head_ChargeAhead	.cache\53\{53694534-53D3-D33A-A14E-72DAB7AFF9CA}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\Telegraph\EvilHead_WindUp\BAS_Evil_Head_ChargeAhead		10202
+	1046704186	EvilSpitPlant_ImpactPlayer_03	.cache\1D\{1D670350-E0C0-C0AC-4D6F-271D72B63668}.wem		\Containers\Default Work Unit\World\Player\Player\Health\OnHit\EvilSpitPlant_ImpactPlayer_03		6747
+	1047176001	Music_Enemy_EvilHead	.cache\94\{9401ED60-7148-1C4B-967F-8713AD98EA4C}.wem		\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilHead		2825
+	1050138657	Pickup_Coin_02	.cache\EE\{EE2BF422-1903-CB35-4028-CFEBD067F488}.wem		\Containers\Default Work Unit\World\Player\Player\Player_Pickup\Pickup_Coins\Pickup_Coin_02		6919
+	1055916331	Core_HorribleSound	.cache\11\{1123C5DC-5B92-ED69-7E1F-125B3EA3DABB}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Emitters\Cinematic\Core_HorribleSound\Core_HorribleSound		24661
+	1056851740	BAS_Evil_Head_Death_03	.cache\A3\{A3ADD7FD-C6F7-F01E-9AA5-0582B774EE38}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Death\EvilHead_Death\BAS_Evil_Head_Death_03		34019
+	1057116956	EvilHead_Bite_01	.cache\A8\{A8D91D3F-A32E-AB67-4355-9AD607659CD3}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Attack_Bite\EvilHead_Bite_01		7392
+	1059060228	EvilHead_Hurt_03	.cache\D1\{D13D8785-3F41-8934-3FC4-896A89F52DC9}.wem		\Containers\Default Work Unit\World\Enemies\Enemies\Enemies_EvilHead\EvilHead\EvilHead_Hurt\EvilHead_Hurt_03		10161
+	1067218367	Adventuress_exertion_11	.cache\27\{270F9A7B-C649-B3F7-6210-FFECE0C89159}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Swing_Weapon_Dialogue\Swing_Weapon_Dialogue_Hard\Adventuress_exertion_11		6193
+	1069871293	Button_Close	.cache\42\{422D8D39-C402-1FCE-14E6-1AF35F48FA02}.wem		\Containers\Default Work Unit\Non_World\UI\UI\Button\Button_Close		3098
+	1071263068	Ambient_Day_Element_01_01	.cache\4F\{4F579A33-67C5-CF49-A8A1-BD725D7DFD70}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_fauna\Ambient_Day_Element_01_01	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.	8375
+	1072194896	frog_01	.cache\4E\{4E907386-76D7-4BA2-58CF-9FEA52087F02}.wem		\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Elements_DayAndNight\Ambient_Day_Elements_sum\Ambient_Day_Element_frog\frog_01		2217
+	1072449166	Impact_Hammer_Wood	.cache\0A\{0A76C3DB-7B29-7B96-D085-4345F141C5A2}.wem		\Containers\Default Work Unit\World\Player\Player\Melee\Impact_Weapon_Type\Impact_Hammer_Surface_Type\Impact_Hammer_Wood\Impact_Hammer_Wood		5878
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	4132728	Ambient_Pineforest_Night_Short	.cache\DC\{DC636044-41F0-5A76-A31D-3F025185FAE1}.wem	4132728.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_PineForest\Night\Ambient_Pineforest_Night_Short	
+	21620910	Dungeon_Strings_Ostinato	.cache\CE\{CEFA9A27-0D00-BBF8-50B2-E0F5D13C7FD2}.wem	21620910.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Ostinato	
+	51080236	Dungeon_BigPno	.cache\CF\{CF9096B8-637B-E34D-7A52-1BC7249A73B6}.wem	51080236.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_BigPno	
+	59370237	Ambient_Woodlands_Night_Short	.cache\DC\{DC5E02A4-C38D-6675-1C41-9C2044F8384F}.wem	59370237.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Woodlands\Night\Ambient_Woodlands_Night_Short	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.
+	59818700	Wwizard_DialogueLine_Q8a_03	.cache\13\{134E00BA-3FFD-74A2-8D63-8FF0DEB6D9C4}.wem	59818700.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_03	
+	60790338	Wwizard_DialogueLine_Q5a_03	.cache\22\{22D35A60-8B08-1345-BFF9-CDE6F040CDA1}.wem	60790338.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_03	
+	61633704	Music_NightTime_Woodlands	.cache\1F\{1F67C797-0E37-9AE6-5B84-D40695BCBEA3}.wem	61633704.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Night\Woodlands_Night_Mix\Music_NightTime_Woodlands	
+	62513828	Dungeon_Strings_Sitar	.cache\91\{91971E05-49F8-C22E-3815-DA31C92DC002}.wem	62513828.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Sitar	
+	64488070	Wwizard_DialogueLine_Q5a_07	.cache\A1\{A1711499-DBE4-EC4B-CD7E-4A601D347E41}.wem	64488070.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_07	
+	75905970	Wwizard_DialogueLine_Q8d_01	.cache\8E\{8E7C6274-3D3A-8DEC-5731-38A7456C4F12}.wem	75905970.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_01	
+	130624668	Wwizard_DialogueLine_Q7_01	.cache\4B\{4BF1392D-E282-FC90-6D09-54B0DEA245AC}.wem	130624668.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q7_01	
+	141653825	Blacksmith_DialogueLine_Q3b_01	.cache\A0\{A0A8BAA9-679C-5E10-4ABA-DEE9870C06E0}.wem	141653825.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_01	
+	141752377	Wwizard_DialogueLine_Q3a_03	.cache\BA\{BAC6ECB6-D50B-C1ED-E332-C74E3526DE6E}.wem	141752377.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_03	
+	144964242	Ambient_Village_Day_Short	.cache\5D\{5D595917-F139-F6EC-65E1-723634BA6F08}.wem	144964242.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Village\Day\Ambient_Village_Day_Short	
+	152211720	EvilSpitPlant_Flutes_Battle	.cache\96\{96872571-966C-30AC-7398-E17C6EDCA28F}.wem	152211720.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Flutes_Battle	
+	154369548	Ambient_Woodlands_Day_Short	.cache\9C\{9C2B5B5E-6040-1513-32B8-BDDCCEEA1672}.wem	154369548.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Woodlands\Day\Ambient_Woodlands_Day_Short	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.
+	161027881	Wwizard_DialogueLine_Q6_02	.cache\B2\{B2887769-A800-5414-CBC6-7EB6B6D72851}.wem	161027881.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_02	
+	169317805	Wwizard_DialogueLine_Q8b_04	.cache\00\{0018B93B-8825-2097-B911-FBCD76D81D0E}.wem	169317805.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_04	
+	171544410	Wwizard_DialogueLine_Q8a_05	.cache\FB\{FB1C646B-A7AB-1EA1-A7F7-06D368FC902B}.wem	171544410.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_05	
+	177080104	Wwizard_DialogueLine_Q4a_03	.cache\DA\{DAC944CE-5AE8-8102-0F55-C85F6C807E59}.wem	177080104.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_03	
+	184998337	Blacksmith_DialogueLine_Q3b_02	.cache\43\{43F9469F-29CB-0991-602A-CAC2CBC6E526}.wem	184998337.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_02	
+	202341787	Perc_Normal_Tamburine_Quick	.cache\D0\{D0755CE7-77B4-1E9E-246D-2F5A3409429B}.wem	202341787.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Perc_Normal_Tamburine_Quick	
+	225760600	EvilCrawler_Tuba	.cache\7A\{7A64AAEB-4844-7CB7-3170-B333E337AD86}.wem	225760600.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Tuba	
+	226571535	Wwizard_DialogueLine_Q8d_02	.cache\D7\{D7F7344D-9B7D-46B9-60C7-D68C33D26E93}.wem	226571535.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_02	
+	239106325	Wwizard_DialogueLine_Q4a_01	.cache\77\{770B0C70-0AD8-722A-A785-B8B27AA4E618}.wem	239106325.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_01	
+	248883937	Music_Enemy_EvilCrawler	.cache\C3\{C3C8D44D-06D0-82A1-9B57-020C266DBADF}.wem	248883937.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilCrawler	
+	260687181	Wwizard_DialogueLine_Q6_05	.cache\5A\{5A6A93DA-307D-A454-EEFF-3D6823DA06A9}.wem	260687181.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_05	
+	267519239	Wwizard_DialogueLine_Q2_2	.cache\69\{6940257F-2FFE-66D8-E03F-7C98E2416745}.wem	267519239.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q2_2	
+	281391147	SilentMusicClip	.cache\AF\{AF89CED4-7B36-43DE-E716-5480A2C56477}.wem	281391147.wem	\Containers\Default Work Unit\Music\Music_Regions\Nothing\WPA_Ambient\SilentMusicClip	
+	302774978	Dungeon_EvilOrgan	.cache\82\{82CD4BDD-E5E5-7389-9CFA-A13A8439BA43}.wem	302774978.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_EvilOrgan	
+	312874557	Blacksmith_DialogueLine_Q4b_01	.cache\2E\{2EB98D8E-36AF-952A-2E41-91FC71196AC5}.wem	312874557.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q4b_01	
+	321633064	Dungeon_Strings_Tremolo	.cache\F1\{F1C93123-3DA2-5B6C-8C27-E8147B9D4D9C}.wem	321633064.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Tremolo	
+	324689740	Dungeon_SoloViolin_1	.cache\64\{64BE7156-F64A-8FA2-72CF-B3C628B52A9E}.wem	324689740.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_SoloViolin_1	
+	330905590	Wwizard_DialogueLine_Q8a_01	.cache\E9\{E9892FA3-AD21-AFBD-2ECC-74735AD46A1B}.wem	330905590.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_01	
+	338325124	Wwizard_DialogueLine_Q5a_06	.cache\55\{55F5A01F-73CC-E486-A4F2-95D08483EDE2}.wem	338325124.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_06	
+	355999611	Perc_Battle_Timpani	.cache\A6\{A68E62D7-5ADF-5D52-BE0D-4355ADF4FEA3}.wem	355999611.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Battle_Timpani	
+	367614517	Wwizard_DialogueLine_Q3a_10	.cache\87\{873B71D9-1BDA-0482-D103-454ECF5FDAED}.wem	367614517.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_10	
+	368345425	Wwizard_DialogueLine_Q8d_03	.cache\EF\{EFC35476-05E7-AE2D-616E-C4D71F4FDEA2}.wem	368345425.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8d_03	
+	369256951	Ambient_Forest_Day_Short	.cache\E6\{E6B2C6BA-E23E-01D5-0017-5570658D034A}.wem	369256951.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_PineForest\Day\Ambient_Forest_Day_Short	Audiokinetic Inc. All rights reserved. Audio content provided by Bay Area Sound, Inc. With the help of Damian Kastbauer for Lost Chocolate Lab. (c) 2012 Bay Area Sound, Inc. www.basound.com  The Audio Content contained in this file is the property of Bay Area Sound, Inc. Your sole right with regard to this Audio Content is to listen to the Audio  Content as part of this Sample Project.  This Audio Content cannot be used or modified for a commercial purpose nor for public demonstration.
+	393693165	amb_cave_background_LP_short	.cache\F9\{F90207B7-2624-AB94-A10F-84DDF4E82081}.wem	393693165.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Cave\amb_cave_background_LP_short	
+	405742020	Wwizard_DialogueLine_Q4a_05	.cache\DB\{DB827DA4-D159-DA8B-5544-965DC748FAEB}.wem	405742020.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_05	
+	414569993	Wwizard_DialogueLine_Q6_03	.cache\69\{69B74199-6EC6-32A0-4956-AB535CD0FE4D}.wem	414569993.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_03	
+	424173504	Wwizard_DialogueLine_Q4a_02	.cache\AF\{AFE7DE96-E781-863B-9651-849432FE0E8F}.wem	424173504.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_02	
+	442213243	Wwizard_DialogueLine_Q8a_04	.cache\92\{92BA57A2-4796-6764-87F0-7273C1CA5BB6}.wem	442213243.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_04	
+	455178146	Wwizard_DialogueLine_Q3a_08	.cache\50\{50311171-55A2-1282-30CF-31267019F246}.wem	455178146.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_08	
+	466892797	Wwizard_DialogueLine_Q8b_02	.cache\1C\{1C2D46D4-40AC-F602-083A-4E8EB9E93654}.wem	466892797.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_02	
+	469922254	Wwizard_DialogueLine_Q3a_04	.cache\18\{18EE7B2C-C41A-A3B7-EAD8-20706DE1234B}.wem	469922254.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_04	
+	487608963	Perc_Normal_Tamburine	.cache\93\{93217A7C-EB5E-CB0B-3029-EE2F4B7F4C64}.wem	487608963.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Normal_Tamburine	
+	489506136	Wwizard_DialogueLine_Q8a_06	.cache\D0\{D045DE0A-C546-98B4-3809-E15593872CB3}.wem	489506136.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_06	
+	499136652	Wwizard_DialogueLine_Q6_01	.cache\D1\{D154F9D9-640B-5347-030D-610F82DD4A33}.wem	499136652.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_01	
+	499607732	Wwizard_DialogueLine_Q3a_09	.cache\C2\{C2ADD1C5-5904-259F-604F-AF9808E229CE}.wem	499607732.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_09	
+	501172588	Blacksmith_DialogueLine_Q3b_03	.cache\4F\{4FC144A2-1016-E36F-83B4-7D5BC89A9A5C}.wem	501172588.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_Loop\Blacksmith_DialogueLine_Q3b_03	
+	503906180	Wwizard_DialogueLine_Q4a_04	.cache\47\{477EE72C-600C-C327-9BFD-0BCB323E2A2F}.wem	503906180.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_04	
+	506705032	Wwizard_DialogueLine_Q5a_05	.cache\8A\{8A3AE619-A68C-8D8C-B4EB-07D94418B7C7}.wem	506705032.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_05	
+	507405528	Music_Desert_Mix	.cache\C6\{C60C741D-297A-526B-B47F-BFD97198DFB2}.wem	507405528.wem	\Containers\Default Work Unit\Music\Music_Regions\Desert\Desert_Part1_Mix\Music_Desert_Mix	
+	519995291	Dungeon_Strings_Choir_1	.cache\63\{63D8699A-A7A3-032F-40F1-3328ADCCB859}.wem	519995291.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Choir_1	
+	528358999	EvilCrawler_Stacc_DoubleBass	.cache\A5\{A5B23544-356D-67CA-52EE-839DDA25AF4F}.wem	528358999.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Stacc_DoubleBass	
+	530205856	Wwizard_DialogueLine_Q8b_03	.cache\16\{162CD0FF-0FAD-27BC-AC13-66A892388CBB}.wem	530205856.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_03	
+	533092119	Wwizard_DialogueLine_Q3a_06	.cache\C2\{C2BA4ADA-FB2A-B091-3587-BB90493DFBAC}.wem	533092119.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_06	
+	547742854	Music_Enemy_EvilSpitPlant	.cache\00\{0030405D-C431-4410-2BE1-06013127CDAE}.wem	547742854.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilSpitPlant	
+	551083112	Music_Cave_Mix	.cache\6C\{6C976FAE-4564-E34A-D6F8-B3E2CC3DC640}.wem	551083112.wem	\Containers\Default Work Unit\Music\Music_Regions\Village\Village_Mix\Music_Cave_Mix	
+	561190385	Music_Dungeon_Mix	.cache\70\{7049A8D1-8DAD-432E-8D58-0D094F8F8141}.wem	561190385.wem	\Containers\Default Work Unit\Music\Music_Regions\Dungeon\Dungeon_Mix\Music_Dungeon_Mix	
+	561416365	EvilCrawler_Piano	.cache\5D\{5DAB9AD2-773D-604F-24BA-C43E96B5761C}.wem	561416365.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Piano	
+	574334117	Wwizard_DialogueLine_Q8b_05	.cache\7B\{7B27C7CF-CAFD-CDA5-CF09-8302F49D824B}.wem	574334117.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_05	
+	588650531	EvilSpitPlant_Clarinet	.cache\1A\{1A391A08-796D-6926-EC8C-8D248BF04298}.wem	588650531.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Clarinet	
+	613971765	Wwizard_DialogueLine_Q5b_03	.cache\C3\{C3596CD8-D6FE-196F-F60E-F6908067A8FA}.wem	613971765.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_03	
+	633287397	EvilSpitPlant_BigPno	.cache\E6\{E6BCBDB9-AD1B-141E-6380-67F14D9D971E}.wem	633287397.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_BigPno	
+	652010598	Ambient_Dungeon_Day_Short	.cache\48\{48EF632D-8E90-AF89-096D-D8865A2EAC88}.wem	652010598.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Dungeon\Ambient_Dungeon_Day_Short	
+	661714509	Perc_Battle_Trumpets	.cache\D7\{D710D848-FFE9-FC5A-0A94-02DD72FE7FDD}.wem	661714509.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Perc_Battle_Trumpets	
+	669867001	Blacksmith_DialogueLine_Q3b_05	.cache\EB\{EB594500-309E-4B2F-E2C7-565FD83A24FE}.wem	669867001.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_Loop\Blacksmith_DialogueLine_Q3b_05	
+	674148759	Wwizard_DialogueLine_Q1_1	.cache\50\{50EC4F28-58BF-506A-07F5-5E9A046D5F37}.wem	674148759.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q1_1	
+	685782540	Wwizard_DialogueLine_Q8b_07	.cache\91\{9129A1DC-8983-2FF7-052C-F14B7A79C4D7}.wem	685782540.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_07	
+	689306552	Wwizard_DialogueLine_Q8b_01	.cache\BA\{BA4ACFE6-2B7D-8A9E-029B-3F70CF25D437}.wem	689306552.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_01	
+	704786839	Wwizard_DialogueLine_Q7_02	.cache\6C\{6CB50C11-368F-0903-372C-2BD9C59D8470}.wem	704786839.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q7_02	
+	715406799	Music_Woodlands_Mix	.cache\61\{618733AB-E35B-9885-AECE-B325BF13015B}.wem	715406799.wem	\Containers\Default Work Unit\Music\Music_Regions\Woodlands_Day\Woodlands_Day_Mix\Music_Woodlands_Mix	
+	716183293	Wwizard_DialogueLine_Q2_1	.cache\96\{96B0C536-48D6-AD07-355C-05FBA32625B8}.wem	716183293.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q2_1	
+	727053417	Wwizard_DialogueLine_Q8b_06	.cache\2A\{2AF5CCCD-927B-01D5-2A14-E0530E29B709}.wem	727053417.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8b_06	
+	731548434	EvilHead_Staccato_Cello	.cache\C5\{C52A30E8-12DE-A958-C1C6-4D3CA2D0A9A1}.wem	731548434.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Staccato_Cello	
+	736232030	Music_Ambient_Mix	.cache\D9\{D96070E5-09B7-47BA-929C-A37D3679DA10}.wem	736232030.wem	\Containers\Default Work Unit\Music\Music_Regions\Ambient\WAG_Ambient_Mix\Music_Ambient_Mix	
+	741157044	Wwizard_DialogueLine_Q8c_03	.cache\4E\{4E4001BC-7CB2-B167-1959-117BD767A20D}.wem	741157044.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_03	
+	745580301	Wwizard_DialogueLine_Q5a_02	.cache\A6\{A69038B0-74F8-1374-AB80-A939C57C6387}.wem	745580301.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_02	
+	749927517	Perc_Battle_Cymbal	.cache\12\{12BE9D13-117A-3A7F-7AC9-D89099BD316C}.wem	749927517.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Perc_Battle_Cymbal	
+	753863891	Dungeon_Strings_Choir_1	.cache\21\{219F1341-8A7A-9317-45A7-17F3842A8C8F}.wem	753863891.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Strings_Choir_1	
+	759193162	Wwizard_DialogueLine_Q5b_02	.cache\AD\{ADAAB832-B433-3DBA-1421-2A4AC358F480}.wem	759193162.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_02	
+	759379745	Ambient_Village_Night_Short	.cache\CE\{CE38AF27-F220-5C44-9909-E7332EF51702}.wem	759379745.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Village\Night\Ambient_Village_Night_Short	
+	765406834	Wwizard_DialogueLine_Q5a_01	.cache\36\{36B620AE-9E26-F78F-19F0-D4CE80057927}.wem	765406834.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_01	
+	778893805	Wwizard_DialogueLine_Q4a_06	.cache\9F\{9F26F830-DB61-9DE2-1A44-9FB447CBA512}.wem	778893805.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q4a_06	
+	784864794	Wwizard_DialogueLine_Q3a_07	.cache\33\{333F0945-A242-5E4F-E8FA-5C4256B725CE}.wem	784864794.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_07	
+	808845836	Wwizard_DialogueLine_Q5b_04	.cache\24\{241C8037-63EB-7851-0040-AED0C4D2CEF2}.wem	808845836.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_04	
+	810217821	EvilHead_Staccato_DoubleBass	.cache\60\{609C1788-A5F8-3201-889B-198AC23DC982}.wem	810217821.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Staccato_DoubleBass	
+	836084269	Wwizard_DialogueLine_Q8c_01	.cache\4F\{4F7ADE6E-E0AA-E1EA-7A4F-23B2821678C6}.wem	836084269.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_01	
+	839142330	Dungeon_LowBrass_Long	.cache\AD\{ADAE3FBD-75B3-A462-9BA6-9D090A39E3B3}.wem	839142330.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_LowBrass_Long	
+	839389611	Wwizard_DialogueLine_Q7_03	.cache\BA\{BABF5A18-2BF9-5614-DA32-EC9DE8363D1D}.wem	839389611.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q7_03	
+	847242115	EvilHead_Clarinet_and_Tuba	.cache\AF\{AF43B8DD-23F3-9A0C-104B-66690AE5CDEA}.wem	847242115.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Clarinet_and_Tuba	
+	854494413	Wwizard_DialogueLine_Q7_04	.cache\5E\{5E7D2947-3B7A-0D23-92A7-FB959062F8FD}.wem	854494413.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q7_04	
+	859741990	Wwizard_DialogueLine_Q6_04	.cache\48\{4838D684-5292-A169-93E5-1F53B30E9BC8}.wem	859741990.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q6_04	
+	929539204	Dungeon_Timpani	.cache\65\{650F8653-C310-A0ED-6053-20B159A810A0}.wem	929539204.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Timpani	
+	952108554	Wwizard_DialogueLine_Q1_3	.cache\F0\{F0EC55FC-0041-80D0-3661-A50EB20C000C}.wem	952108554.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q1_3	
+	955324476	Wwizard_DialogueLine_Q3a_01	.cache\7E\{7E9D4E80-A6C6-58B7-2883-0FF9CAC264E6}.wem	955324476.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_01	
+	956779705	EvilSpitPlant_Flutes	.cache\3B\{3B3B04C2-B0E3-EC3A-F90F-9A76D702051D}.wem	956779705.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilSpitPlant_Flutes	
+	957684222	Wwizard_DialogueLine_Q3a_05	.cache\23\{23459CE5-231F-7363-3797-A8148077BDB1}.wem	957684222.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_05	
+	961613579	Wwizard_DialogueLine_Q3a_02	.cache\1F\{1FB6405A-66F1-2FF2-834B-52D54578F36B}.wem	961613579.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q3a_02	
+	971196653	Wwizard_DialogueLine_Q8c_02	.cache\59\{5982E6B3-74EA-3D3B-227A-23FC29F4BA25}.wem	971196653.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8c_02	
+	973984296	EvilHead_Clarinet_and_Tuba	.cache\B6\{B6AED102-CD8C-7D47-A9CB-C110934C660C}.wem	973984296.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilHead_Clarinet_and_Tuba	
+	979023528	Ambient_Day_Desert_Short	.cache\2E\{2E0A5FB1-74E8-2EB4-BA46-4108ADD78B0D}.wem	979023528.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Desert\Ambient_Region_Desert_Day\Ambient_Day_Desert_Short	
+	996135909	Wwizard_DialogueLine_Q8a_02	.cache\31\{31BD94CF-75D3-7772-8B1B-FD2FCBFF0AD2}.wem	996135909.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q8a_02	
+	999206556	EvilCrawler_Clarinet	.cache\5F\{5F06BED2-C8B9-2584-602B-C1914AC8A887}.wem	999206556.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\EvilCrawler_Clarinet	
+	1008779655	Wwizard_DialogueLine_Q1_2	.cache\32\{32309AD4-7FE0-02EC-6590-C72F01F2FBA1}.wem	1008779655.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q1_2	
+	1030148940	Blacksmith_DialogueLine_Q3b_04	.cache\1B\{1B16B16E-D33A-4BBD-F654-E5562DA9F61F}.wem	1030148940.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Blacksmith\Blacksmith_DialogueLine_Q3b_04	
+	1030273903	Dungeon_Tubas	.cache\A9\{A983B1DB-BD54-488E-BC61-5970B528A0D6}.wem	1030273903.wem	\Containers\Default Work Unit\Music\Other\Music_DungeonAndEnemies\DungeonAndEnemies\Dungeon_Tubas	
+	1047176001	Music_Enemy_EvilHead	.cache\94\{9401ED60-7148-1C4B-967F-8713AD98EA4C}.wem	1047176001.wem	\Containers\Default Work Unit\Music\Music_Enemies\Music_Enemies_Mix\Music_Enemy_EvilHead	
+	1058535481	Wwizard_DialogueLine_Q5a_04	.cache\20\{2057FD5E-BC48-6AE9-7CBB-A4FFC2B87964}.wem	1058535481.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5a_04	
+	1061806185	Ambient_Desert_Night_Short	.cache\83\{8329A7A6-256B-F989-E1CE-FC81D77C10FE}.wem	1061806185.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Desert\Ambient_Region_Desert_Night\Ambient_Desert_Night_Short	
+	1065470308	Wwizard_DialogueLine_Q2_3	.cache\C3\{C3E2A1B5-DFDD-1946-7C99-F448E71A4893}.wem	1065470308.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q2_3	
+	1072872472	Wwizard_DialogueLine_Q5b_01	.cache\1D\{1DEE782D-A732-93AA-B35F-0BA85CB50AA9}.wem	1072872472.wem	\Containers\Default Work Unit\World\NPCs\QuestGivers\Dialogue Wwizard\Wwizard_DialogueLine_Q5b_01	
+
+Plug-in Media	ID	Name	Source file	Type	Wwise Object Path	Notes	Data Size
+	299482527	WAG_Desert	.cache\EB\{EBC793B5-D535-7CFA-4B5C-4E87B8564B5D}.wem	Wwise Convolution Reverb (Shared)	\Effects\Default Work Unit\Reverbs\WAG_Desert		239872
+	609174261	WAG_DLC_Room	.cache\F0\{F0C07F31-E434-232B-59BF-85D97D257DBC}.wem	Wwise Convolution Reverb (Shared)	\Effects\Default Work Unit\Reverbs\WAG_DLC_Room	Impulse response created by Pinguin ing.büro © 2010 Pinguin ing.büro.  All rights reserved. IR Pre-delay: 10ms 	212416
+

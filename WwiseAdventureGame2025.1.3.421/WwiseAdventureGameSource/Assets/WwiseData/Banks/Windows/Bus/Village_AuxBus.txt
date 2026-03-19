@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	2955974246	Village_AuxBus			\Default Work Unit\Main Audio Bus\World\AUX\Region_Village\Village_AuxBus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	286374244	WAG_Exterior (Custom)	Wwise RoomVerb			
+

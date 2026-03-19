@@ -1,0 +1,67 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2541270269	Destruction_VolcanicBoulder_Impact			\Destruction\RegionSpecific\Destruction_VolcanicBoulder_Impact	
+	3408705206	Ambient_Region_Desert			\Ambient\SoundBankSpecific\Ambient_Region_Desert	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	3917897988	Distance_to_Player			\General\Distance_to_Player	
+
+Switch	ID	Name	Switch Group			Notes
+	1183803292	Far	Distance_to_Player			
+	1451272583	Close	Distance_to_Player			
+	2849147824	Medium	Distance_to_Player			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	207908541	Time_of_Day			\Ambient\Time_of_Day	
+	762020526	Distance_to_Camera			\Generic\Distance_to_Camera	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1937843064	WAG_Desert	Wwise Convolution Reverb			
+
+Metadata plug-ins	ID	Name	Type				Notes
+	1309482125	Same_As_PassthroughMix	Wwise System Output Settings			
+	2198414564	Same_As_MainMix	Wwise System Output Settings			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	9581397	Player_Footstep_dirt_walk_01	.cache\D9\{D9034B85-DCDB-639C-C531-8D1D2DDE4E1D}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_01		4790
+	21818885	Player_Footstep_sand_run_02	.cache\B9\{B96FB707-DD0F-4632-2166-7328D759B19C}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_02		3472
+	117108038	Player_Footstep_water_walk_01	.cache\0A\{0A556ED6-C7BB-260A-2D89-6B845A41977C}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_walk\Player_Footstep_water_walk_01		6045
+	123174017	Player_Footstep_sand_run_03	.cache\E4\{E4F1FCED-E10E-2F8F-1E11-4F79676ABD5E}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_03		3549
+	130892503	Player_Footstep_water_run_02	.cache\9E\{9ECE9A82-437C-2A49-BB38-E73314783B56}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_run\Player_Footstep_water_run_02		4051
+	142147549	Boulder_BigImpact	.cache\43\{4388DF7D-A4C9-0B59-7B7D-2D8E93BDEE04}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_BigImpact		9423
+	161554800	Boulder_Far	.cache\06\{066AC42B-25DB-68A3-E82E-C694B43C3A4E}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Far\Boulder_Far		7796
+	177438976	Player_Footstep_stone_walk_03	.cache\7C\{7CEAD717-67F8-E3BD-5152-8698F7755E7C}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_03		3859
+	229113548	Player_Footstep_water_run_03	.cache\7C\{7C0BC705-B42B-0F46-97B3-AABB37B35053}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_run\Player_Footstep_water_run_03		4444
+	229536716	Player_Footstep_wood_run_02	.cache\6F\{6F47B123-BB91-8B93-FCDB-DC8735A54278}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_run\Player_Footstep_wood_run_02		1185
+	268338743	Boulder_Explosion	.cache\44\{44180AF2-1405-4996-ABD7-1114D23952B8}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Explosion		13189
+	288556157	Player_Footstep_water_run_01	.cache\B9\{B9950DE9-27F3-4487-AEC2-117C5EB4CD43}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_run\Player_Footstep_water_run_01		4197
+	308005468	Boulder_Debris	.cache\24\{24694960-AA44-160A-6D21-94FA2A0B30BF}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Debris		12575
+	311624009	Boulder_Debris_HeavyRocks	.cache\74\{74F930CE-5B3F-A69F-3DF9-C5D4ACC7C8BF}.wem		\Containers\Default Work Unit\World\Objects\Objects\Object_Destruction\Object_Destruction\Destruction_VolcanicBoulder\Boulder_Near\Boulder_Debris_HeavyRocks		18173
+	325773489	Player_Footstep_sand_walk_02	.cache\11\{11DBB7F6-A5E7-0ED9-A939-44F17DC47C4E}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_02		4087
+	339750059	Player_Footstep_dirt_run_01	.cache\3C\{3C11AAF9-E3E5-C6DE-283D-411B2DCCC796}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_01		2941
+	352809797	Player_Footstep_water_walk_03	.cache\B1\{B1E6510E-9839-019A-C95E-8B83A105F100}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_walk\Player_Footstep_water_walk_03		6351
+	356985616	Player_Footstep_wood_walk_03	.cache\A4\{A4737744-D88E-8D9B-EBD7-55A1B54E0CFE}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_walk\Player_Footstep_wood_walk_03		3806
+	407972354	Player_Footstep_dirt_walk_03	.cache\24\{242FFD18-82D2-25EA-BDB2-3315D427F37E}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_03		5246
+	434501617	Player_Footstep_stone_run_02	.cache\B7\{B7C6F743-1524-8295-45B0-5C054F645231}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_02		3349
+	464874071	Player_Footstep_wood_run_01	.cache\FE\{FE928127-A900-F669-E854-1D3E0BB7E9A5}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_run\Player_Footstep_wood_run_01		1069
+	489594571	Player_Footstep_stone_run_01	.cache\F6\{F6C9AC9A-CDB9-D054-03D1-0A4DC7B35FA1}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_01		3755
+	506839907	Player_Footstep_wood_walk_01	.cache\12\{12F794C5-BBA7-ADCB-5459-6E0503A36BFC}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_walk\Player_Footstep_wood_walk_01		1608
+	558246075	Player_Footstep_stone_run_03	.cache\07\{0740583A-C8B0-998F-EF21-A70183F58FC0}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_run\Player_Footstep_stone_run_03		3585
+	598636424	Player_Footstep_dirt_walk_02	.cache\A2\{A2234FA9-6D05-42F9-5CA8-A30C94958B72}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_walk\Player_Footstep_dirt_walk_02		3788
+	769521575	Player_Footstep_dirt_run_02	.cache\DC\{DC385705-0515-B697-9AF5-4FE828C9505B}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_02		2173
+	797654782	Player_Footstep_wood_run_03	.cache\42\{422EA8BA-14C9-15E3-B933-246A182E649F}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_run\Player_Footstep_wood_run_03		1272
+	798941566	Player_Footstep_stone_walk_01	.cache\B2\{B2176DC7-4368-1B3E-B2D4-5F841C169E89}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_01		5211
+	844876209	Player_Footstep_stone_walk_02	.cache\83\{833B136A-C24B-63C2-C430-29306A4EB602}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Stone\Player_Footstep_stone_walk\Player_Footstep_stone_walk_02		3214
+	867802082	Player_Footstep_sand_walk_03	.cache\B0\{B00C9F25-C648-3743-B305-4690ABD61143}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_03		4210
+	925553325	Player_Footstep_dirt_run_03	.cache\E5\{E5295230-44ED-8C21-4795-C98E32D1B36B}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Dirt\Player_Footstep_dirt_run\Player_Footstep_dirt_run_03		3004
+	951050489	Player_Footstep_water_walk_02	.cache\96\{96B37FFA-9912-A245-E931-76E99E00D6D1}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Water\Player_Footstep_water_walk\Player_Footstep_water_walk_02		6232
+	1021735861	Player_Footstep_sand_run_01	.cache\AE\{AE2A2593-2077-F2C0-1A45-FF628CDBD7B3}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_run\Player_Footstep_sand_run_01		3436
+	1056788053	Player_Footstep_sand_walk_01	.cache\8C\{8CA5C930-11C3-26AB-5A62-3F680201A5B5}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Sand\Player_Footstep_sand_walk\Player_Footstep_sand_walk_01		4744
+	1062017509	Player_Footstep_wood_walk_02	.cache\62\{62D0E8D4-A743-E4DE-2F1F-55F1820E812D}.wem		\Containers\Default Work Unit\World\Player\Player\Movement\Footstep_Surface\Player_Footstep_Wood\Player_Footstep_wood_walk\Player_Footstep_wood_walk_02		1715
+
+Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
+	979023528	Ambient_Day_Desert_Short	.cache\A2\{A2FEE72D-A966-69F1-6D99-E4B4878B542E}.wem	979023528.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Desert\Ambient_Region_Desert_Day\Ambient_Day_Desert_Short	
+	1061806185	Ambient_Desert_Night_Short	.cache\79\{7973D0D6-EFF5-D48F-BAC2-9AE81F9568DC}.wem	1061806185.wem	\Containers\Default Work Unit\World\Ambient\Ambiences\Ambiences_Background\Ambient_Regions\Ambient_Region_Desert\Ambient_Region_Desert_Night\Ambient_Desert_Night_Short	
+
+Plug-in Media	ID	Name	Source file	Type	Wwise Object Path	Notes	Data Size
+	299482527	WAG_Desert	.cache\F0\{F0EE6340-53CE-B582-6EFE-0698764E44EE}.wem	Wwise Convolution Reverb (Shared)	\Effects\Default Work Unit\Reverbs\WAG_Desert		239872
+
